@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: Night Lords</name>
-		<update version="0.0.4">
+		<update version="0.0.5">
 			<file name="subclass-space-marine-night-lords.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-night-lords.xml" />
 		</update>
 	</info>
@@ -83,7 +83,7 @@
 			<ul><li>Once per short rest, when you would drop to 0 hit points while you have Rage Points, you drop to 1 hit point instead.</li><li>Blood Surge can be used once per turn without RP.</li><li>When you spend 3+ RP in a single turn, you gain resistance to B/P/S until your next turn.</li><li>If you begin your turn at maximum RP, you regain 1 RP at end of turn if you dealt damage.</li></ul>
 		</description>
 		<sheet>
-			<description>Rage Points (RP) replace Doctrine Points. Max: proficiency bonus + Con (min 2). Gain 1 RP: kill a creature; a hostile damages you (once/round); a hostile within 5 ft at your turn start. Lose at end of turn: 1 RP if you dealt no damage, 2 RP if no hostile visible. Blood Surge (1): weapon hit +1d8 (1d10 below half HP). Brutal Advance (1): after a hit move 10 ft toward another hostile. Ignore Pain (1, reaction): reduce damage by 1d10 + Con, no reactions until your next turn. Frenzied Assault (2): extra weapon attack; attacks against you have advantage until your next turn. Savage Break (1): melee hit, Str save or prone; +PB damage if already prone. Gore-Fueled Vigor (1): on kill, temp HP = PB and +1 RP. Reckless Momentum (2): after moving 15+ ft toward a hostile, next melee hit +PB damage; attacks against you have advantage until your next turn. Lv 7: Blood Surge 1d10, Ignore Pain 2d10 + Con, free 10 ft move on kill, +10 ft speed at 3+ RP. Lv 13: Frenzied Assault two extra attacks, Savage Break free once/turn, Vigor temp HP 2xPB, advantage on Str saves at 4+ RP. Lv 17: 1/short rest drop to 1 HP instead of 0 while you have RP; Blood Surge free once/turn; spending 3+ RP in a turn gives B/P/S resistance until your next turn; at max RP regain 1 RP at end of turn if you dealt damage.</description>
+			<description>RP replace DP. Max PB + Con (min 2). Gain 1 RP: you reduce a creature to 0 HP; a hostile damages you (1/round); you start your turn with a hostile within 5 ft. Lose at end of turn: 1 RP if you dealt no damage, 2 RP if no hostile is visible. Blood Surge (1 RP): weapon hit deals +1d8 (1d10 below half HP). Brutal Advance (1): after a hit, move 10 ft toward another hostile. Ignore Pain (1, reaction): reduce damage by 1d10 + Con; no reactions until your next turn. Frenzied Assault (2): 1 extra weapon attack; attacks against you have advantage until your next turn. Savage Break (1): melee hit; Str save or prone, +PB damage if already prone. Gore-Fueled Vigor (1): on a kill, temp HP = PB and +1 RP. Reckless Momentum (2): after moving 15+ ft toward a hostile, next melee hit +PB damage; attacks against you have advantage until your next turn. Lv 7: Blood Surge 1d10; Ignore Pain 2d10 + Con; free 10 ft move on a kill; +10 ft speed at 3+ RP. Lv 13: Frenzied Assault gives 2 extra attacks; Savage Break free once/turn; Vigor temp HP 2x PB; advantage on Str saves at 4+ RP. Lv 17: once/short rest, drop to 1 HP instead of 0 while you have RP; Blood Surge free once/turn; spending 3+ RP in a turn gives B/P/S resistance until your next turn; at max RP, regain 1 RP at end of turn if you dealt damage.</description>
 		</sheet>
 	</element>
 	<element name="Terror Strike" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_TERROR_STRIKE">
@@ -94,7 +94,7 @@
 			<p class="indent">A creature that succeeds on this saving throw is immune to this feature until the start of your next turn.</p>
 		</description>
 		<sheet>
-			<description>When you hit a creature with a weapon attack, it must succeed on a Wisdom saving throw or be frightened of you until the start of your next turn. Save DC {{terror strike save dc}} (8 + proficiency bonus + Strength or Dexterity modifier). A creature that succeeds is immune to this feature until the start of your next turn.</description>
+			<description>On a weapon hit, target makes a Wisdom save or is frightened of you until your next turn. DC {{terror strike save dc}} (8 + PB + Str or Dex). On a success it is immune until your next turn.</description>
 		</sheet>
 		<rules>
 			<stat name="terror strike save dc" value="8" />
@@ -111,7 +111,7 @@
 			<ul><li>When a creature within <strong>10 feet</strong> of you becomes frightened, its speed is reduced by <strong>10 feet</strong> until the end of its next turn.</li><li>When a creature within <strong>10 feet</strong> of you fails a saving throw against being frightened, you regain <strong>1 Rage Point</strong> (once per round).</li></ul>
 		</description>
 		<sheet>
-			<description>Creatures within 5 ft of you have disadvantage on saving throws against being frightened. When a creature within 10 ft of you becomes frightened, its speed is reduced by 10 ft until the end of its next turn. When a creature within 10 ft of you fails a saving throw against being frightened, you regain 1 Rage Point (once per round).</description>
+			<description>Creatures within 5 ft have disadvantage on saves vs frightened. When a creature within 10 ft becomes frightened, its speed is -10 ft until end of its next turn. When one within 10 ft fails a save vs frightened, regain 1 RP (1/round).</description>
 		</sheet>
 	</element>
 	<element name="Punish the Weak" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_PUNISH_THE_WEAK">
@@ -123,7 +123,7 @@
 			<p class="indent">Night Lords accelerate the collapse of morale.</p>
 		</description>
 		<sheet>
-			<description>Once per turn, when you hit a creature with a weapon attack, you deal extra damage equal to twice your proficiency bonus if it is frightened, is below half its hit point maximum, or has taken damage since the end of its last turn.</description>
+			<description>Once/turn on a weapon hit against a creature that is frightened, below half HP, or has taken damage since the end of its last turn: +2x PB damage.</description>
 		</sheet>
 	</element>
 	<element name="Terror Unbound" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_TERROR_UNBOUND">
@@ -134,7 +134,7 @@
 			<p class="indent">Additionally when a frightened creature within <strong>10 feet</strong> of you drops to <strong>0 hit points</strong>, you gain <strong>1 Rage Point</strong>.</p>
 		</description>
 		<sheet>
-			<description>While you have 2 or more Rage Points, creatures frightened of you can't take reactions and attack rolls against them have advantage. When a frightened creature within 10 ft of you drops to 0 hit points, you gain 1 Rage Point.</description>
+			<description>With 2+ RP: creatures frightened of you can't take reactions and attacks against them have advantage. Gain 1 RP when a frightened creature within 10 ft drops to 0 HP.</description>
 		</sheet>
 	</element>
 	<element name="Living Nightmare" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_LIVING_NIGHTMARE">
@@ -147,7 +147,7 @@
 			<p class="indent">Once you use this feature, you cannot use it again until you finish a <strong>long rest</strong>.</p>
 		</description>
 		<sheet usage="{{living nightmare:count}}/Long Rest">
-			<description>At the start of combat, you gain 2 Rage Points. During the first round of combat, each creature of your choice that can see you must succeed on a Wisdom saving throw or be frightened of you until the end of its next turn. When you would be reduced to 0 hit points while at least one creature is frightened of you, you instead drop to 1 hit point and regain 1d10 hit points for each creature frightened of you; those creatures are then no longer frightened of you. Once per long rest.</description>
+			<description>Combat start: gain 2 RP. Round 1: creatures of your choice that see you make a Wisdom save or are frightened until end of their next turn. Once/long rest, at 0 HP with a frightened creature: drop to 1 HP, regain 1d10 HP per frightened creature, and they stop being frightened.</description>
 		</sheet>
 		<rules>
 			<stat name="living nightmare:count" value="1" />

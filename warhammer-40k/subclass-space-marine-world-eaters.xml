@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: World Eaters</name>
-		<update version="0.0.4">
+		<update version="0.0.5">
 			<file name="subclass-space-marine-world-eaters.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-world-eaters.xml" />
 		</update>
 	</info>
@@ -84,7 +84,7 @@
 			<ul><li>Once per short rest, when you would drop to 0 hit points while you have Rage Points, you drop to 1 hit point instead.</li><li>Blood Surge can be used once per turn without RP.</li><li>When you spend 3+ RP in a single turn, you gain resistance to B/P/S until your next turn.</li><li>If you begin your turn at maximum RP, you regain 1 RP at end of turn if you dealt damage.</li></ul>
 		</description>
 		<sheet>
-			<description>Rage Points (RP) replace Doctrine Points. Max: proficiency bonus + Con (min 2). Gain 1 RP: kill a creature; a hostile damages you (once/round); a hostile within 5 ft at your turn start. Lose at end of turn: 1 RP if you dealt no damage, 2 RP if no hostile visible. Blood Surge (1): weapon hit +1d8 (1d10 below half HP). Brutal Advance (1): after a hit move 10 ft toward another hostile. Ignore Pain (1, reaction): reduce damage by 1d10 + Con, no reactions until your next turn. Frenzied Assault (2): extra weapon attack; attacks against you have advantage until your next turn. Savage Break (1): melee hit, Str save or prone; +PB damage if already prone. Gore-Fueled Vigor (1): on kill, temp HP = PB and +1 RP. Reckless Momentum (2): after moving 15+ ft toward a hostile, next melee hit +PB damage; attacks against you have advantage until your next turn. Lv 7: Blood Surge 1d10, Ignore Pain 2d10 + Con, free 10 ft move on kill, +10 ft speed at 3+ RP. Lv 13: Frenzied Assault two extra attacks, Savage Break free once/turn, Vigor temp HP 2xPB, advantage on Str saves at 4+ RP. Lv 17: 1/short rest drop to 1 HP instead of 0 while you have RP; Blood Surge free once/turn; spending 3+ RP in a turn gives B/P/S resistance until your next turn; at max RP regain 1 RP at end of turn if you dealt damage.</description>
+			<description>RP replace DP. Max PB + Con (min 2). Gain 1 RP: you reduce a creature to 0 HP; a hostile damages you (1/round); you start your turn with a hostile within 5 ft. Lose at end of turn: 1 RP if you dealt no damage, 2 RP if no hostile is visible. Blood Surge (1 RP): weapon hit deals +1d8 (1d10 below half HP). Brutal Advance (1): after a hit, move 10 ft toward another hostile. Ignore Pain (1, reaction): reduce damage by 1d10 + Con; no reactions until your next turn. Frenzied Assault (2): 1 extra weapon attack; attacks against you have advantage until your next turn. Savage Break (1): melee hit; Str save or prone, +PB damage if already prone. Gore-Fueled Vigor (1): on a kill, temp HP = PB and +1 RP. Reckless Momentum (2): after moving 15+ ft toward a hostile, next melee hit +PB damage; attacks against you have advantage until your next turn. Lv 7: Blood Surge 1d10; Ignore Pain 2d10 + Con; free 10 ft move on a kill; +10 ft speed at 3+ RP. Lv 13: Frenzied Assault gives 2 extra attacks; Savage Break free once/turn; Vigor temp HP 2x PB; advantage on Str saves at 4+ RP. Lv 17: once/short rest, drop to 1 HP instead of 0 while you have RP; Blood Surge free once/turn; spending 3+ RP in a turn gives B/P/S resistance until your next turn; at max RP, regain 1 RP at end of turn if you dealt damage.</description>
 		</sheet>
 	</element>
 	<element name="The Butcher's Nails" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_THE_BUTCHERS_NAILS">
@@ -95,7 +95,7 @@
 			<ul><li>When you reduce a creature to 0 hit points, you gain 1 additional Rage Point.</li><li>When you take damage from a hostile creature, you gain 1 additional Rage Point (once per round).</li></ul>
 		</description>
 		<sheet>
-			<description>Once per turn, when you hit with a melee weapon attack, it deals extra damage equal to your proficiency bonus if you took damage since the start of your last turn. If you end your turn without having dealt damage to a hostile creature while one is visible to you, you take psychic damage equal to your proficiency bonus (can't be reduced). From 2nd level, you gain 1 additional Rage Point when you reduce a creature to 0 hit points and when you take damage from a hostile creature (once per round).</description>
+			<description>Once/turn on a melee weapon hit: +PB damage if you took damage since your last turn started. If you end your turn without damaging a hostile while one is visible, take PB psychic (can't be reduced). From 2nd level: +1 extra RP when you reduce a creature to 0 HP and when a hostile damages you (1/round).</description>
 		</sheet>
 	</element>
 	<element name="Unstoppable Onslaught" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_UNSTOPPABLE_ONSLAUGHT">
@@ -105,7 +105,7 @@
 			<p class="indent">If you begin your turn with 0 Rage Points while hostile creatures are visible, you have disadvantage on the first attack roll you make that turn.</p>
 		</description>
 		<sheet>
-			<description>While you have 3 or more Rage Points: +10 ft speed; advantage on Strength checks and Strength saving throws; Reckless Momentum costs 1 Rage Point instead of 2. If you begin your turn with 0 Rage Points while hostile creatures are visible, you have disadvantage on the first attack roll you make that turn.</description>
+			<description>With 3+ RP: +10 ft speed; advantage on Str checks and saves; Reckless Momentum costs 1 RP. Starting your turn at 0 RP with a hostile visible: disadvantage on your first attack roll.</description>
 		</sheet>
 	</element>
 	<element name="Blood Madness" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_BLOOD_MADNESS">
@@ -115,7 +115,7 @@
 			<p class="indent">However, attack rolls against you have advantage.</p>
 		</description>
 		<sheet>
-			<description>While you have 4 or more Rage Points: your melee weapon attacks deal extra damage equal to your proficiency bonus, and when you reduce a creature to 0 hit points you can make one additional melee weapon attack (once per turn). However, attack rolls against you have advantage.</description>
+			<description>With 4+ RP: melee weapon attacks +PB damage; when you reduce a creature to 0 HP, make 1 extra melee weapon attack (once/turn). Attacks against you have advantage.</description>
 		</sheet>
 	</element>
 	<element name="Slaughter Cascade" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_SLAUGHTER_CASCADE">
@@ -125,7 +125,7 @@
 			<p class="indent">Slaughter rewards blood. Hesitation punishes.</p>
 		</description>
 		<sheet>
-			<description>When you spend 3 or more Rage Points in a single turn, you enter Slaughter Cascade until the start of your next turn and gain temporary hit points equal to your proficiency bonus. While in it, when you hit a creature with a melee attack you can push it 5 ft. If you haven't dealt damage to a creature by the end of your turn, you take psychic damage equal to twice your proficiency bonus (can't be reduced).</description>
+			<description>Spending 3+ RP in a turn starts Slaughter Cascade until your next turn: temp HP = PB; melee hits may push 5 ft. If you haven't damaged a creature by end of turn, take 2x PB psychic (can't be reduced).</description>
 		</sheet>
 	</element>
 	<element name="Incarnate of War" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_INCARNATE_OF_WAR">
@@ -136,7 +136,7 @@
 			<p class="indent">You are sustained by violence. Without it, the Nails tear at your mind.</p>
 		</description>
 		<sheet>
-			<description>At the start of combat, you gain 3 Rage Points. While you have 5 or more Rage Points: resistance to all damage except psychic; you can't be charmed or frightened; you can use Blood Surge one additional time each turn without spending Rage Points. If you end your turn with 0 Rage Points while hostile creatures are visible, you take psychic damage equal to twice your proficiency bonus (can't be reduced).</description>
+			<description>Combat start: gain 3 RP. With 5+ RP: resistance to all damage except psychic; can't be charmed or frightened; 1 extra free Blood Surge each turn. End of turn at 0 RP with a hostile visible: take 2x PB psychic (can't be reduced).</description>
 		</sheet>
 	</element>
 </elements>

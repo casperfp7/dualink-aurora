@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: Death Guard</name>
-		<update version="0.0.4">
+		<update version="0.0.5">
 			<file name="subclass-space-marine-death-guard.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-death-guard.xml" />
 		</update>
 	</info>
@@ -83,7 +83,7 @@
 			<ul><li>Once per short rest, when you would drop to 0 hit points while you have Rage Points, you drop to 1 hit point instead.</li><li>Blood Surge can be used once per turn without RP.</li><li>When you spend 3+ RP in a single turn, you gain resistance to B/P/S until your next turn.</li><li>If you begin your turn at maximum RP, you regain 1 RP at end of turn if you dealt damage.</li></ul>
 		</description>
 		<sheet>
-			<description>Rage Points (RP) replace Doctrine Points. Max: proficiency bonus + Con (min 2). Gain 1 RP: kill a creature; a hostile damages you (once/round); a hostile within 5 ft at your turn start. Lose at end of turn: 1 RP if you dealt no damage, 2 RP if no hostile visible. Blood Surge (1): weapon hit +1d8 (1d10 below half HP). Brutal Advance (1): after a hit move 10 ft toward another hostile. Ignore Pain (1, reaction): reduce damage by 1d10 + Con, no reactions until your next turn. Frenzied Assault (2): extra weapon attack; attacks against you have advantage until your next turn. Savage Break (1): melee hit, Str save or prone; +PB damage if already prone. Gore-Fueled Vigor (1): on kill, temp HP = PB and +1 RP. Reckless Momentum (2): after moving 15+ ft toward a hostile, next melee hit +PB damage; attacks against you have advantage until your next turn. Lv 7: Blood Surge 1d10, Ignore Pain 2d10 + Con, free 10 ft move on kill, +10 ft speed at 3+ RP. Lv 13: Frenzied Assault two extra attacks, Savage Break free once/turn, Vigor temp HP 2xPB, advantage on Str saves at 4+ RP. Lv 17: 1/short rest drop to 1 HP instead of 0 while you have RP; Blood Surge free once/turn; spending 3+ RP in a turn gives B/P/S resistance until your next turn; at max RP regain 1 RP at end of turn if you dealt damage.</description>
+			<description>RP replace DP. Max PB + Con (min 2). Gain 1 RP: you reduce a creature to 0 HP; a hostile damages you (1/round); you start your turn with a hostile within 5 ft. Lose at end of turn: 1 RP if you dealt no damage, 2 RP if no hostile is visible. Blood Surge (1 RP): weapon hit deals +1d8 (1d10 below half HP). Brutal Advance (1): after a hit, move 10 ft toward another hostile. Ignore Pain (1, reaction): reduce damage by 1d10 + Con; no reactions until your next turn. Frenzied Assault (2): 1 extra weapon attack; attacks against you have advantage until your next turn. Savage Break (1): melee hit; Str save or prone, +PB damage if already prone. Gore-Fueled Vigor (1): on a kill, temp HP = PB and +1 RP. Reckless Momentum (2): after moving 15+ ft toward a hostile, next melee hit +PB damage; attacks against you have advantage until your next turn. Lv 7: Blood Surge 1d10; Ignore Pain 2d10 + Con; free 10 ft move on a kill; +10 ft speed at 3+ RP. Lv 13: Frenzied Assault gives 2 extra attacks; Savage Break free once/turn; Vigor temp HP 2x PB; advantage on Str saves at 4+ RP. Lv 17: once/short rest, drop to 1 HP instead of 0 while you have RP; Blood Surge free once/turn; spending 3+ RP in a turn gives B/P/S resistance until your next turn; at max RP, regain 1 RP at end of turn if you dealt damage.</description>
 		</sheet>
 	</element>
 	<element name="Aura of Contagion" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_AURA_OF_CONTAGION">
@@ -94,7 +94,7 @@
 			<p class="indent">In addition, once you gain Rage Points at 2nd level, when you use Ignore Pain, you regain hit points equal to your Constitution modifier.</p>
 		</description>
 		<sheet>
-			<description>Contagion save DC {{contagion save dc}} (8 + proficiency bonus + Constitution modifier). A hostile creature that starts its turn within 5 ft of you has its speed reduced by 10 ft until the end of that turn. A creature that hits you with a melee attack takes necrotic damage equal to your proficiency bonus. From 2nd level, when you use Ignore Pain you regain hit points equal to your Constitution modifier.</description>
+			<description>Contagion DC {{contagion save dc}} (8 + PB + Con). Hostiles starting their turn within 5 ft have speed -10 ft until end of turn. Creatures hitting you in melee take PB necrotic. From 2nd level, Ignore Pain also heals you Con modifier HP.</description>
 		</sheet>
 		<rules>
 			<stat name="contagion save dc" value="8" />
@@ -110,7 +110,7 @@
 			<ul><li>When you reduce a creature to 0 hit points, you may force one creature within 10 feet of it to make a Constitution saving throw against your Contagion save DC. On a failed save, it has disadvantage on its next attack roll.</li><li>Once per turn, when your Rage Points increase to 4 or more, you may force one creature you can see within 10 feet of you to make a Constitution saving throw against your Contagion save DC. On a failed save, it is poisoned until the end of its next turn.</li></ul>
 		</description>
 		<sheet>
-			<description>While you have 3 or more Rage Points: your speed can't be reduced below 20 ft; you have advantage on saving throws against being knocked prone, restrained, or moved against your will; and when you move at least 10 ft toward a hostile creature, difficult terrain costs no extra movement. In addition: when you reduce a creature to 0 hit points, one creature within 10 ft of it must succeed on a Constitution saving throw against your Contagion save DC or have disadvantage on its next attack roll; and once per turn, when your Rage Points increase to 4 or more, one creature you can see within 10 ft must succeed on a Constitution saving throw against your Contagion save DC or be poisoned until the end of its next turn.</description>
+			<description>With 3+ RP: speed can't drop below 20 ft; advantage on saves vs prone, restrained, forced movement; moving 10+ ft toward a hostile ignores difficult terrain. Also: when you reduce a creature to 0 HP, a creature within 10 ft of it makes a Con save (Contagion DC) or has disadvantage on its next attack roll. Once/turn, when RP rise to 4+, a creature you see within 10 ft makes a Con save (Contagion DC) or is poisoned until end of its next turn.</description>
 		</sheet>
 	</element>
 	<element name="Blessed Rot" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_BLESSED_ROT">
@@ -122,7 +122,7 @@
 			<ul><li>When you spend Rage Points, you may choose to regain 1 hit point per Rage Point spent.</li></ul>
 		</description>
 		<sheet>
-			<description>When a hostile creature starts its turn within 5 ft of you and you have at least 2 Rage Points, it takes necrotic damage equal to your proficiency bonus and its hit point maximum is reduced by the same amount until it finishes a long rest (it can't be reduced below half its normal maximum). When you spend Rage Points, you can regain 1 hit point per Rage Point spent.</description>
+			<description>With 2+ RP: a hostile starting its turn within 5 ft takes PB necrotic and its HP maximum drops by that amount until a long rest (not below half). When you spend RP, regain 1 HP per RP spent.</description>
 		</sheet>
 	</element>
 	<element name="Unclean Resilience" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_UNCLEAN_RESILIENCE">
@@ -131,7 +131,7 @@
 			<ul><li>You have resistance to necrotic damage and immunity to poison damage and the poisoned condition.</li><li>When you take damage, you may reduce it by your proficiency bonus (once per turn).</li></ul>
 		</description>
 		<sheet>
-			<description>While you have 4 or more Rage Points: you have resistance to necrotic damage and immunity to poison damage and the poisoned condition, and when you take damage you can reduce it by your proficiency bonus (once per turn).</description>
+			<description>With 4+ RP: resistance to necrotic; immune to poison damage and poisoned; reduce damage you take by PB (once/turn).</description>
 		</sheet>
 	</element>
 	<element name="Harbinger of Decay" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_HARBINGER_OF_DECAY">
@@ -141,7 +141,7 @@
 			<p class="indent">In addition, once per long rest, when you would be reduced to 0 hit points, you instead drop to 1 hit point and immediately regain Rage Points equal to your proficiency bonus.</p>
 		</description>
 		<sheet usage="{{harbinger of decay:count}}/Long Rest">
-			<description>At the start of combat, you gain 2 Rage Points. While you have 5 or more Rage Points: hostile creatures within 10 ft have disadvantage on Constitution saving throws; when a hostile creature within 10 ft drops to 0 hit points you regain 1 Rage Point; and you regain hit points equal to your proficiency bonus at the start of your turn. Once per long rest, when you would be reduced to 0 hit points, you instead drop to 1 hit point and regain Rage Points equal to your proficiency bonus.</description>
+			<description>Combat start: gain 2 RP. With 5+ RP: hostiles within 10 ft have disadvantage on Con saves; regain 1 RP when one drops to 0 HP; regain PB HP at start of your turn. Once/long rest, at 0 HP: drop to 1 HP and regain PB RP.</description>
 		</sheet>
 		<rules>
 			<stat name="harbinger of decay:count" value="1" />

@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: Black Templars</name>
-		<update version="0.0.4">
+		<update version="0.0.5">
 			<file name="subclass-space-marine-black-templars.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-black-templars.xml" />
 		</update>
 	</info>
@@ -82,7 +82,7 @@
 			<ul><li>You cannot willingly retreat from combat.</li><li>You cannot take the Dodge action.</li><li>You cannot benefit from magical healing unless you expend 1 Doctrine Point.</li></ul>
 		</description>
 		<sheet>
-			<description>At the start of combat, choose one Sacred Vow; it lasts until combat ends and can't be changed during combat. Each Vow has a restriction. Relentless: +10 ft speed, and the first time you hit a creature each turn it takes extra damage equal to your proficiency bonus; you can't Disengage. Abjuration: advantage on saving throws against spells, and when you succeed on one you regain 1 Doctrine Point (once per round); you can't willingly end your turn farther from the nearest hostile creature than you began it. Martyr: while below half your hit point maximum you have +2 AC and advantage on death saving throws; you can't benefit from magical healing unless you expend 1 Doctrine Point. Duelist (5th level): while within 5 ft of only one hostile creature you have +1 to attack rolls and +1 AC, and once per turn when you hit it you deal extra damage equal to your proficiency bonus; if two or more hostile creatures are within 5 ft of you, your speed is reduced by 10 ft. Purifier (5th level): you may change your damage type to radiant, creatures you hit can't benefit from invisibility until the start of your next turn, and you have advantage on saving throws against poison and disease; you can't Hide and have disadvantage on Dexterity (Stealth) checks. Unyielding (5th level): advantage on saving throws against being pushed, knocked prone, or restrained, and a creature that hits you with a melee attack has its speed reduced by 10 ft until the end of its turn; your speed is reduced by 10 ft and you can't benefit from magical increases to your speed. Condemned (10th level): at the start of combat choose a creature you can see within 60 ft as your Condemned Foe; you have +1 to attack rolls against it, resistance to its damage, and once per turn when you hit it you deal extra damage equal to your proficiency bonus; you can't willingly end your turn farther from it than you began it, and if it drops to 0 hit points and you didn't damage it that round, you take psychic damage equal to twice your proficiency bonus. Unquestioning Faith (14th level): advantage on saving throws against being charmed, frightened, or stunned; once per combat you may choose to succeed on a failed saving throw; while below half your hit point maximum, your weapon attacks deal extra damage equal to your proficiency bonus; you can't willingly retreat from combat, can't Dodge, and can't benefit from magical healing unless you expend 1 Doctrine Point.</description>
+			<description>Start of combat: choose a Vow until combat ends (no changing). Each has a restriction. Relentless: +10 ft speed; first hit each turn +PB damage. R: no Disengage. Abjuration: advantage on saves vs spells; on a success regain 1 DP (1/round). R: can't end your turn farther from the nearest hostile than you started. Martyr: below half HP, +2 AC and advantage on death saves. R: no magical healing unless you spend 1 DP. Duelist (5th): within 5 ft of only one hostile, +1 attack and +1 AC; once/turn a hit on it deals +PB. R: 2+ hostiles within 5 ft: speed -10 ft. Purifier (5th): change your damage to radiant; hit creatures can't use invisibility until your next turn; advantage on saves vs poison and disease. R: no Hide; disadvantage on Stealth. Unyielding (5th): advantage on saves vs pushed, prone, restrained; creatures hitting you in melee have speed -10 ft until end of their turn. R: your speed -10 ft; no magical speed increases. Condemned (10th): at combat start pick a creature within 60 ft: +1 attack, resistance to its damage, once/turn +PB on a hit. R: can't end your turn farther from it than you started; if it drops to 0 HP and you didn't damage it that round, take 2x PB psychic. Unquestioning Faith (14th): advantage on saves vs charmed, frightened, stunned; once/combat turn a failed save into a success; below half HP, weapon attacks +PB. R: no retreating, no Dodge, no magical healing unless you spend 1 DP.</description>
 		</sheet>
 	</element>
 	<element name="Zealous Onslaught" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_ZEALOUS_ONSLAUGHT">
@@ -94,7 +94,7 @@
 			<ul><li>You are immune to being frightened</li><li>You have advantage on saving throws against being charmed</li></ul>
 		</description>
 		<sheet>
-			<description>When you reduce a creature to 0 hit points, you may move up to half your speed and make one weapon attack as a bonus action. While your Vow is active, you are immune to being frightened and have advantage on saving throws against being charmed.</description>
+			<description>On reducing a creature to 0 HP: move up to half speed and make 1 weapon attack as a bonus action. While your Vow is active: immune to frightened; advantage on saves vs charmed.</description>
 		</sheet>
 	</element>
 	<element name="Righteous Fury" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_RIGHTEOUS_FURY">
@@ -107,7 +107,7 @@
 			<p class="indent">You may use this feature a number of times equal to your proficiency bonus per long rest.</p>
 		</description>
 		<sheet usage="{{righteous fury:count}}/Long Rest">
-			<description>Once per turn, when you hit a creature that has cast a spell since the start of its last turn, you may treat the attack roll as a natural 20 for determining whether it hits (not a critical hit), and the creature can't cast spells until the end of its next turn. If it is concentrating on a spell, it automatically fails the concentration check. After using this, you can't benefit from your Vow’s damage bonus until the start of your next turn. You can use this a number of times equal to your proficiency bonus per long rest.</description>
+			<description>Once/turn, when you hit a creature that cast a spell since the start of its last turn: treat the roll as a natural 20 to hit (not a crit); it can't cast spells until the end of its next turn; if concentrating, it fails the check. Your Vow's damage bonus is off until your next turn. PB uses/long rest.</description>
 		</sheet>
 		<rules>
 			<stat name="righteous fury:count" value="proficiency" />
@@ -120,7 +120,7 @@
 			<p class="indent">If this attack hits, the creature has disadvantage on the next saving throw it forces before the end of its next turn.</p>
 		</description>
 		<sheet>
-			<description>You have resistance to damage from spells. When a creature within 10 ft casts a spell, you can use your reaction and expend 1 Doctrine Point to make a weapon attack against it. If it hits, the creature has disadvantage on the next saving throw it forces before the end of its next turn.</description>
+			<description>Resistance to spell damage. When a creature within 10 ft casts a spell, spend 1 DP and your reaction to make a weapon attack against it; if it hits, the creature has disadvantage on the next save it forces before the end of its next turn.</description>
 		</sheet>
 	</element>
 	<element name="Eternal Crusade" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_ETERNAL_CRUSADE">
@@ -132,7 +132,7 @@
 			<p class="indent">If you fail to reduce a creature to 0 hit points with this action, you suffer one level of exhaustion.</p>
 		</description>
 		<sheet usage="{{eternal crusade:count}}/Long Rest">
-			<description>At the start of combat, you gain temporary hit points equal to twice your proficiency bonus and may activate two Sacred Vows at once (you must obey both restrictions). Once per long rest, when you would be reduced to 0 hit points, you instead drop to 1 hit point and immediately take a full Attack action. If you fail to reduce a creature to 0 hit points with it, you suffer one level of exhaustion.</description>
+			<description>Combat start: temp HP = 2x PB; you may have two Vows active (obey both restrictions). Once/long rest, at 0 HP: drop to 1 HP and take a full Attack action; if it doesn't reduce a creature to 0 HP, gain 1 exhaustion.</description>
 		</sheet>
 		<rules>
 			<stat name="eternal crusade:count" value="1" />

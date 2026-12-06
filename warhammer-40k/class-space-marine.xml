@@ -3,7 +3,7 @@
 	<info>
 		<name>Space Marine</name>
 		<description>The Space Marine class.</description>
-		<update version="0.0.4">
+		<update version="0.0.5">
 			<file name="class-space-marine.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/class-space-marine.xml" />
 		</update>
 	</info>

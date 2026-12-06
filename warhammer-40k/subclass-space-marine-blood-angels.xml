@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: Blood Angels</name>
-		<update version="0.0.4">
+		<update version="0.0.5">
 			<file name="subclass-space-marine-blood-angels.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-blood-angels.xml" />
 		</update>
 	</info>
@@ -53,7 +53,7 @@
 			<ul><li>Your movement speed increases by <strong>10 feet</strong></li><li>You have advantage on your <strong>first melee attack</strong> each turn</li><li>Your melee attacks deal additional damage equal to your Fury.</li></ul>
 		</description>
 		<sheet>
-			<description>You gain 1 Fury when you hit a creature with a melee weapon attack on your turn and when you reduce a creature to 0 hit points (maximum Fury equals your proficiency bonus). While you have Fury, you can't take the Dodge action and have disadvantage on Wisdom (Insight) checks. At the end of each of your turns, if you have Fury and didn't hit a hostile creature with a melee attack this turn, you lose all Fury and suffer Blood Backlash: psychic damage equal to twice your proficiency bonus (can't be reduced or prevented) and disadvantage on your next attack roll before the end of your next turn. While you have at least 1 Fury: +10 ft speed, advantage on your first melee attack each turn, and your melee attacks deal extra damage equal to your Fury.</description>
+			<description>Gain 1 Fury when you hit with a melee weapon attack on your turn or reduce a creature to 0 HP (max = PB). With Fury: no Dodge; disadvantage on Wisdom (Insight). End of turn, with Fury and no melee hit on a hostile this turn: lose all Fury and take Blood Backlash: 2x PB psychic damage (can't be reduced or prevented) and disadvantage on your next attack roll before the end of your next turn. With 1+ Fury: +10 ft speed; advantage on your first melee attack each turn; melee attacks +Fury damage.</description>
 		</sheet>
 	</element>
 	<element name="Savage Momentum" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_SAVAGE_MOMENTUM">
@@ -64,7 +64,7 @@
 			<ul><li>When you suffer <strong>Blood Backlash</strong> less than 3 rounds after using <strong>Overcomit</strong>, hostile creatures have advantage on attack rolls against you until the start of your next turn</li></ul>
 		</description>
 		<sheet>
-			<description>While you have Fury: when you use Overcommit, you may spend 1 Fury to ignore the advantage it grants against you, and when you hit with a melee attack, you may move 5 ft without provoking opportunity attacks. If you suffer Blood Backlash less than 3 rounds after using Overcommit, hostile creatures have advantage on attack rolls against you until the start of your next turn.</description>
+			<description>With Fury: when you use Overcommit, spend 1 Fury to ignore the advantage it gives against you; on a melee hit, move 5 ft without opportunity attacks. If you suffer Blood Backlash less than 3 rounds after Overcommit, attacks against you have advantage until your next turn.</description>
 		</sheet>
 	</element>
 	<element name="Angelic Assault" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_ANGELIC_ASSAULT">
@@ -73,7 +73,7 @@
 			<ul><li><strong>Sundering Blow:</strong> Deal additional damage equal to <strong>your Fury</strong></li><li><strong>Driving Impact:</strong> The target must succeed on a Strength saving throw or be <strong>knocked prone</strong></li><li><strong>Relentless Pursuit:</strong> Move up to <strong>half your speed</strong> toward another hostile creature you can see</li></ul>
 		</description>
 		<sheet>
-			<description>Once per turn, when you hit with a melee weapon attack while you have Fury, choose one: Sundering Blow (extra damage equal to your Fury); Driving Impact (the target must succeed on a Strength saving throw or be knocked prone); Relentless Pursuit (move up to half your speed toward another hostile creature you can see).</description>
+			<description>Once/turn, on a melee weapon hit with Fury, choose: Sundering Blow, +Fury damage; Driving Impact, Str save or prone; Relentless Pursuit, move up to half speed toward another hostile you can see.</description>
 		</sheet>
 	</element>
 	<element name="Black Rage" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_BLACK_RAGE">
@@ -99,7 +99,7 @@
 			<p class="indent">When you would be reduced to 0 hit points while you have Fury, you may instead drop to <strong>1 hit point</strong>, retain all Fury, and immediately enter <strong>Black Rage</strong> (no action required). After this combat ends, you gain <strong>one level of exhaustion</strong>, even if Black Rage did not end naturally.</p>
 		</description>
 		<sheet>
-			<description>While you have Fury: you regain 1 Doctrine Point at the start of your turn, and when you reduce a creature to 0 hit points you can make one melee weapon attack as a reaction. Once per combat, when you would be reduced to 0 hit points while you have Fury, you instead drop to 1 hit point, keep all Fury, and enter Black Rage (no action required). After this combat you gain one level of exhaustion, even if Black Rage did not end naturally.</description>
+			<description>With Fury: regain 1 DP at the start of your turn; on reducing a creature to 0 HP, make 1 melee weapon attack as a reaction. Once/combat, at 0 HP with Fury: drop to 1 HP instead, keep all Fury, and enter Black Rage (no action). After combat gain 1 exhaustion, even if Black Rage didn't end naturally.</description>
 		</sheet>
 	</element>
 </elements>

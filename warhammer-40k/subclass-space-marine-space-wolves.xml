@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: Space Wolves</name>
-		<update version="0.0.4">
+		<update version="0.0.5">
 			<file name="subclass-space-marine-space-wolves.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-space-wolves.xml" />
 		</update>
 	</info>
@@ -47,7 +47,7 @@
 			<ul><li>Deal damage per stack equal to your proficiency bonus. This attack will no longer grant you a Hunt Stack.</li><li>Knock it prone, unless they succeed on a Strength Saving Throw (DC = 8 + Proficiency + Wisdom) (2 stacks).</li><li>Force it to make a Constitution save or be frightened until the end of next turn (3 stacks).</li></ul>
 		</description>
 		<sheet action="Bonus Action">
-			<description>Mark a creature you can see within 60 ft as your Prey for 1 minute (ends if it drops to 0 hit points or you mark another; only one at a time). Against your Prey: advantage on Wisdom (Perception) and (Survival) checks to track or locate it, +10 ft speed while moving toward it, and once per turn a weapon hit deals extra damage equal to your proficiency bonus. You regain 1 Doctrine Point when it drops to 0 hit points. Each time you hit your Prey on your turn you gain 1 Hunt stack (maximum proficiency bonus + 1); stacks reset if it drops to 0 hit points or you end a turn without hitting it. When you hit it, you can expend all stacks: damage per stack equal to your proficiency bonus (that attack grants no Hunt stack); knock it prone unless it succeeds on a Strength saving throw (2 stacks); or force a Constitution saving throw or be frightened until the end of its next turn (3 stacks). Save DC {{hunt save dc}}.</description>
+			<description>Mark a creature within 60 ft as Prey for 1 minute (ends at 0 HP or when you mark another; one at a time). Against it: advantage on Perception and Survival to track; +10 ft speed toward it; once/turn a weapon hit deals +PB. Regain 1 DP when it drops to 0 HP. Each hit on your turn gives 1 Hunt stack (max PB + 1); reset if it drops to 0 HP or you end a turn without hitting it. On a hit, expend all stacks: +PB damage per stack (that attack gives no stack); prone unless it passes a Str save (2 stacks); Con save or frightened until end of its next turn (3 stacks). Save DC {{hunt save dc}}.</description>
 		</sheet>
 		<rules>
 			<stat name="hunt save dc" value="8" />
@@ -61,7 +61,7 @@
 			<p class="indent">If this attack hits, you gain 1 Doctrine Point.</p>
 		</description>
 		<sheet>
-			<description>When you expend 3 Hunt stacks on an attack, you have advantage on the next weapon attack you make against your Prey before the end of your next turn. If it hits, you gain 1 Doctrine Point.</description>
+			<description>Expending 3 Hunt stacks gives advantage on your next weapon attack against your Prey before end of your next turn; if it hits, gain 1 DP.</description>
 		</sheet>
 	</element>
 	<element name="Relentless Pursuit" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_RELENTLESS_PURSUIT">
@@ -72,7 +72,7 @@
 			<p class="indent">If two or more allies are adjacent to your Prey, your Hunt stacks do not reset unless you do not hit it for 2 consecutive turns.</p>
 		</description>
 		<sheet>
-			<description>Against your Prey, your opportunity attacks have advantage, and when it moves out of your reach you can move up to 10 ft following it as part of the same reaction. When it ends its turn more than 30 ft from you, you can expend 1 Doctrine Point to move up to half your speed toward it (no action). If two or more allies are adjacent to it, your Hunt stacks don't reset unless you fail to hit it for 2 consecutive turns.</description>
+			<description>Against your Prey: opportunity attacks have advantage; when it leaves your reach, move up to 10 ft after it as part of the same reaction. When it ends its turn 30+ ft away, spend 1 DP to move up to half speed toward it (no action). With 2+ allies adjacent to it, Hunt stacks only reset after 2 consecutive turns without hitting it.</description>
 		</sheet>
 	</element>
 	<element name="Feral Instincts" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_FERAL_INSTINCTS">
@@ -82,7 +82,7 @@
 			<p class="indent">In addition, when you roll initiative, you may immediately move up to half your speed toward a hostile creature you can see.</p>
 		</description>
 		<sheet>
-			<description>You have advantage on initiative rolls, and on the first round of combat you have advantage on melee attacks. If you move at least 15 ft toward a hostile creature on your turn, opportunity attacks against you are made at disadvantage until the end of that turn. When you roll initiative, you can move up to half your speed toward a hostile creature you can see.</description>
+			<description>Advantage on initiative. Round 1: advantage on melee attacks. Moving 15+ ft toward a hostile gives disadvantage on opportunity attacks against you until end of turn. On rolling initiative, move up to half speed toward a hostile you can see.</description>
 		</sheet>
 	</element>
 	<element name="Pack Tactics" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_PACK_TACTICS">
@@ -93,7 +93,7 @@
 			<p class="indent">In addition, when you mark a new Prey, you may choose one ally. That ally also benefits from the movement speed bonus toward the Prey.</p>
 		</description>
 		<sheet>
-			<description>While you are within 5 ft of an ally and your Prey is within 5 ft of you or that ally, you have advantage on melee attack rolls against your Prey, and when you hit it one ally within 5 ft of it can use their reaction to move 5 ft or make a weapon attack. When you mark a new Prey, you can choose one ally who also gets the speed bonus toward it.</description>
+			<description>When you're within 5 ft of an ally and your Prey is within 5 ft of you or that ally: advantage on melee attacks against it; when you hit it, one ally within 5 ft of it uses a reaction to move 5 ft or make a weapon attack. Marking new Prey: one chosen ally also gets the speed bonus toward it.</description>
 		</sheet>
 	</element>
 	<element name="Alpha of the Pack" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_ALPHA_OF_THE_PACK">
@@ -104,7 +104,7 @@
 			<p class="indent">Once per long rest, when you would be reduced to 0 hit points while your Prey is alive, you instead drop to <strong>1 hit point</strong> and may immediately move up to your speed toward your Prey and make one weapon attack.</p>
 		</description>
 		<sheet usage="{{alpha of the pack:count}}/Long Rest">
-			<description>At the start of combat, you can mark a creature you can see as your Prey (no action). While it lives: you and allies within 10 ft have +2 to damage rolls against it; your speed can't be reduced below half while moving toward it; and when it drops to 0 hit points, you and allies within 10 ft can move up to half your speed without provoking opportunity attacks. Once per long rest, when you would be reduced to 0 hit points while it lives, you instead drop to 1 hit point and can move up to your speed toward it and make one weapon attack.</description>
+			<description>Combat start: mark Prey (no action). While it lives: you and allies within 10 ft get +2 damage against it; your speed can't drop below half toward it; when it drops to 0 HP, you and allies within 10 ft move up to half speed without opportunity attacks. Once/long rest, at 0 HP while it lives: drop to 1 HP, move up to your speed toward it, and make 1 weapon attack.</description>
 		</sheet>
 		<rules>
 			<stat name="alpha of the pack:count" value="1" />

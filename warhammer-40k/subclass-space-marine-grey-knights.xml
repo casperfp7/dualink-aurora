@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: Grey Knights</name>
-		<update version="0.0.4">
+		<update version="0.0.5">
 			<file name="subclass-space-marine-grey-knights.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-grey-knights.xml" />
 		</update>
 	</info>
@@ -96,7 +96,7 @@
 			<ul><li>Aura of Purity</li><li>Banishment</li><li>Death Ward</li><li>Dimension Door</li><li>Freedom of Movement</li><li>Otilukeʼs Resilient Sphere</li></ul>
 		</description>
 		<sheet>
-			<description>Intelligence is your spellcasting ability for Grey Knights spells (spell save DC 8 + proficiency bonus + Intelligence modifier; spell attack modifier proficiency bonus + Intelligence modifier). You know two Grey Knights cantrips (a third at 10th level) and three 1st-level spells from the Grey Knights spell list; the Grey Knights Spellcasting table gives your spell slots and spells known. You regain all slots on a long rest, and can replace one known spell when you gain a level. A holy symbol works as a spellcasting focus. This feature does not grant ritual casting. For multiclass spell slots, add one-third of your Space Marine levels, rounded down.</description>
+			<description>Int is your spellcasting ability for Grey Knights spells (DC 8 + PB + Int; attack PB + Int). Know 2 cantrips (3 at 10th) and three 1st-level spells from the Grey Knights list; the Spellcasting table gives slots and spells known. Slots return on a long rest; swap 1 spell per level gained. Holy symbol is a focus. No ritual casting. Multiclass slots: 1/3 of Space Marine levels, rounded down.</description>
 		</sheet>
 		<spellcasting name="Grey Knights" ability="Intelligence" allowReplace="true">
 			<list>(ID_PHB_SPELL_BLADE_WARD||ID_PHB_SPELL_LIGHT||ID_WOTC_TCOE_SPELL_MIND_SLIVER||ID_PHB_SPELL_SACRED_FLAME||ID_PHB_SPELL_THAUMATURGY||ID_XGTE_SPELL_TOLL_THE_DEAD||ID_PHB_SPELL_BLESS||ID_PHB_SPELL_COMMAND||ID_PHB_SPELL_COMPELLED_DUEL||ID_PHB_SPELL_DETECT_EVIL_AND_GOOD||ID_PHB_SPELL_DETECT_MAGIC||ID_PHB_SPELL_HEROISM||ID_PHB_SPELL_MAGIC_MISSILE||ID_PHB_SPELL_PROTECTION_FROM_EVIL_AND_GOOD||ID_PHB_SPELL_SANCTUARY||ID_PHB_SPELL_SHIELD||ID_PHB_SPELL_AID||ID_PHB_SPELL_LESSER_RESTORATION||ID_PHB_SPELL_MAGIC_WEAPON||ID_PHB_SPELL_MISTY_STEP||ID_PHB_SPELL_SEE_INVISIBILITY||ID_PHB_SPELL_WARDING_BOND||ID_PHB_SPELL_ZONE_OF_TRUTH||ID_PHB_SPELL_COUNTERSPELL||ID_PHB_SPELL_DISPEL_MAGIC||ID_PHB_SPELL_MAGIC_CIRCLE||ID_PHB_SPELL_PROTECTION_FROM_ENERGY||ID_PHB_SPELL_REMOVE_CURSE||ID_PHB_SPELL_REVIVIFY||ID_WOTC_TCOE_SPELL_SPIRIT_SHROUD||ID_PHB_SPELL_AURA_OF_PURITY||ID_PHB_SPELL_BANISHMENT||ID_PHB_SPELL_DEATH_WARD||ID_PHB_SPELL_DIMENSION_DOOR||ID_PHB_SPELL_FREEDOM_OF_MOVEMENT||ID_PHB_SPELL_OTILUKES_RESILIENT_SPHERE)</list>
@@ -139,7 +139,7 @@
 			<p class="indent">You cannot apply both Nemesis Strike and Tactical Surge to the same attack.</p>
 		</description>
 		<sheet>
-			<description>Nemesis Strike is a Doctrine option: once on each of your turns, when you hit with a melee weapon attack, expend 1 Doctrine Point to deal an extra 1d8 radiant damage plus your Intelligence modifier (minimum +1); the die is a d10 against a fiend or aberration. It counts toward your limit of one Doctrine option per turn, and can't be applied together with Tactical Surge on the same attack.</description>
+			<description>Nemesis Strike (Doctrine option): once/turn on a melee weapon hit, spend 1 DP for +1d8 radiant + Int (min +1); d10 vs fiends and aberrations. Counts toward your one Doctrine option per turn; not combinable with Tactical Surge on the same attack.</description>
 		</sheet>
 	</element>
 	<element name="Aegis of Titan" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_AEGIS_OF_TITAN">
@@ -149,7 +149,7 @@
 			<ul><li>You have advantage on saving throws against spells.</li><li>You have resistance to psychic damage.</li></ul>
 		</description>
 		<sheet>
-			<description>You have advantage on saving throws against spells and resistance to psychic damage.</description>
+			<description>Advantage on saves vs spells. Resistance to psychic damage.</description>
 		</sheet>
 	</element>
 	<element name="Nemesis Discipline" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_NEMESIS_DISCIPLINE">
@@ -164,7 +164,7 @@
 			<p class="indent">You can use this feature a number of times equal to your proficiency bonus. You regain all expended uses when you finish a long rest.</p>
 		</description>
 		<sheet usage="{{nemesis discipline:count}}/Long Rest">
-			<description>Once on each of your turns, when you hit a fiend or aberration with a melee weapon attack, you can expend a use to force it to make a Charisma saving throw against your Grey Knights spell save DC after the damage. On a failure, it is banished to a harmless demiplane, incapacitated, until the start of your next turn (you must concentrate, as on a spell); it then returns to the space it left or the nearest unoccupied space and is immune to this feature for 1 minute. On a success, it takes radiant damage equal to your proficiency bonus. Uses equal your proficiency bonus; all return on a long rest.</description>
+			<description>Once/turn, on a melee weapon hit against a fiend or aberration, spend a use: Cha save against your Grey Knights spell DC (after damage). Fail: banished and incapacitated until your next turn (concentration); it returns to its space or the nearest free one and is immune for 1 minute. Success: PB radiant damage. PB uses/long rest.</description>
 		</sheet>
 		<rules>
 			<stat name="nemesis discipline:count" value="proficiency" />
@@ -178,7 +178,7 @@
 			<p class="indent">In addition, once on each of your turns, when you expend a spell slot to cast a Grey Knights spell of 2nd level or higher, you can gain temporary hit points equal to <strong>your proficiency bonus + your Intelligence modifier</strong>, with a minimum of 1 temporary hit point.</p>
 		</description>
 		<sheet>
-			<description>You have resistance to necrotic damage. While you have at least 2 Doctrine Points, you can't be charmed or frightened (existing conditions are suppressed, but their duration still elapses). Once on each of your turns, when you expend a spell slot of 2nd level or higher to cast a Grey Knights spell, you gain temporary hit points equal to your proficiency bonus + Intelligence modifier (minimum 1).</description>
+			<description>Resistance to necrotic. With 2+ DP, can't be charmed or frightened (existing ones are suppressed; duration still runs). Once/turn, when you spend a 2nd-level or higher slot on a Grey Knights spell: temp HP = PB + Int (min 1).</description>
 		</sheet>
 	</element>
 	<element name="Grand Master of Titan" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_GRAND_MASTER_OF_TITAN">
@@ -198,7 +198,7 @@
 			<p class="indent">If both this feature and Gene Wrought Resilience are available when you would drop to 0 hit points, you choose which feature to use. Using one does not expend the other.</p>
 		</description>
 		<sheet>
-			<description>Psychic Readiness: when you roll initiative with fewer than 2 Doctrine Points, you have 2. Grand Master’s Discipline: when you cast a Grey Knights spell that forces saving throws, you can expend 2 Doctrine Points before anyone rolls and choose one affected creature; it has disadvantage on its first save against that casting (proficiency bonus uses per long rest). Last Ward of Titan: once per long rest, when damage would reduce you to 0 hit points without killing you outright, you instead drop to 1 hit point and immediately cast one Grey Knights spell you know of 3rd level or lower (normal casting time of one action or bonus action) without a slot and without using an action, at its lowest level. You must still provide its components, including costly or consumed ones, and it requires concentration as normal. If this and Gene Wrought Resilience are both available, choose one; using one doesn't expend the other.</description>
+			<description>Psychic Readiness: on initiative with under 2 DP, set to 2. Grand Master’s Discipline: casting a Grey Knights spell that forces saves, spend 2 DP before rolls; one affected creature has disadvantage on its first save (PB uses/long rest). Last Ward of Titan: once/long rest, damage that would drop you to 0 HP without killing outright instead leaves you at 1 HP and casts a known Grey Knights spell of 3rd level or lower (1 action or bonus action casting time) free, no action, at lowest level; you provide components, including costly ones; concentration as normal. If Gene Wrought Resilience is also available, choose one; the other isn't used.</description>
 		</sheet>
 	</element>
 </elements>

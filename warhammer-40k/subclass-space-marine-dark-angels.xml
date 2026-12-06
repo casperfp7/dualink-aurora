@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: Dark Angels</name>
-		<update version="0.0.4">
+		<update version="0.0.5">
 			<file name="subclass-space-marine-dark-angels.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-dark-angels.xml" />
 		</update>
 	</info>
@@ -40,7 +40,7 @@
 			<p class="indent">Starting at 2nd level, when your Judged creature is reduced to 0 hit points, you regain 1 Doctrine Point.</p>
 		</description>
 		<sheet action="Bonus Action">
-			<description>Choose a creature you can see within 60 ft; it is Judged by you (only one at a time). The mark lasts until it drops to 0 hit points, you mark a new creature, or you are incapacitated. Against it you have +1 to attack rolls and advantage on Wisdom (Insight) checks, and once per turn when you hit it with a weapon attack it takes extra damage equal to your proficiency bonus. From 2nd level, you regain 1 Doctrine Point when it drops to 0 hit points.</description>
+			<description>Mark a creature you can see within 60 ft as Judged (one at a time) until it drops to 0 HP, you mark another, or you're incapacitated. Against it: +1 attack; once/turn a weapon hit deals +PB; advantage on Wisdom (Insight). From 2nd level, regain 1 DP when it drops to 0 HP.</description>
 		</sheet>
 	</element>
 	<element name="Implacable Pursuit" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DARK_ANGELS_IMPLACABLE_PURSUIT">
@@ -50,7 +50,7 @@
 			<p class="indent">In addition, once per turn, when your Judged creature makes a saving throw, you can expend 1 Doctrine Point to give it disadvantage on the save. You must do so before it rolls.</p>
 		</description>
 		<sheet>
-			<description>Against your Judged creature, your opportunity attacks have advantage. If you have hit it since the start of your last turn, it has disadvantage on attack rolls against creatures other than you. Once per turn, when it makes a saving throw, you can expend 1 Doctrine Point before it rolls to give it disadvantage on the save.</description>
+			<description>Against your Judged creature: your opportunity attacks have advantage; if you hit it since your last turn started, it has disadvantage on attacks against anyone but you. Once/turn, spend 1 DP before it rolls a save to give it disadvantage.</description>
 		</sheet>
 	</element>
 	<element name="Sentence of Ruin" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DARK_ANGELS_SENTENCE_OF_RUIN">
@@ -60,7 +60,7 @@
 			<ul><li>The attack deals additional damage equal to your proficiency bonus.</li><li>The target's speed becomes 0 until the end of its next turn.</li><li>The target has disadvantage on its next saving throw.</li><li>The target cannot take reactions until the end of its next turn.</li></ul>
 		</description>
 		<sheet>
-			<description>At the end of each of your turns in which you hit your Judged creature, it gains 1 Sentence stack (maximum 3). Stacks are lost if you mark a different creature, are incapacitated, or it drops to 0 hit points. When you hit it with a weapon attack, you can expend all stacks and choose one effect per stack (repeats allowed): extra damage equal to your proficiency bonus; its speed becomes 0 until the end of its next turn; it has disadvantage on its next saving throw; it can't take reactions until the end of its next turn.</description>
+			<description>At end of your turn, if you hit your Judged creature, it gains 1 Sentence stack (max 3); lost if you mark another, are incapacitated, or it drops to 0 HP. On a weapon hit against it, expend all stacks, one effect per stack (repeats allowed): +PB damage; speed 0 until end of its next turn; disadvantage on its next save; no reactions until end of its next turn.</description>
 		</sheet>
 	</element>
 	<element name="Absolution or Death" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DARK_ANGELS_ABSOLUTION_OR_DEATH">
@@ -70,7 +70,7 @@
 			<p class="indent">In addition, once per long rest, when your Judged creature would be reduced to 0 hit points, you may instead leave it at 1 hit point and immediately make one additional weapon attack against it with advantage.</p>
 		</description>
 		<sheet usage="{{absolution or death:count}}/Long Rest">
-			<description>When you reduce your Judged creature to 0 hit points, choose one. Absolution: regain hit points equal to twice your proficiency bonus and mark a new creature as Judged (no action). Death: regain all expended Doctrine Points, but have disadvantage on saving throws until the end of your next turn; you can't choose Death again until you finish a short or long rest. Once per long rest, when your Judged creature would be reduced to 0 hit points, you can leave it at 1 hit point and make one additional weapon attack against it with advantage.</description>
+			<description>When your Judged creature drops to 0 HP, choose: Absolution: regain 2x PB HP and mark a new creature (no action). Death: regain all DP, but disadvantage on saves until end of your next turn (not again until a short or long rest). Once/long rest, when it would drop to 0 HP, leave it at 1 HP and make 1 extra weapon attack against it with advantage.</description>
 		</sheet>
 		<rules>
 			<stat name="absolution or death:count" value="1" />
@@ -84,7 +84,7 @@
 			<p class="indent">Once per long rest, when you would be reduced to 0 hit points while your Judged creature is alive, you instead drop to 1 hit point and may immediately move up to your speed toward it and make one weapon attack.</p>
 		</description>
 		<sheet usage="{{the unforgiven:count}}/Long Rest">
-			<description>Dark Angels save DC {{dark angels save dc}} (8 + proficiency bonus + Strength or Constitution modifier). At the start of combat, you can mark one creature you can see as Judged (no action). While it lives: you have resistance to its damage, your weapon attacks against it score a critical hit on a 19 or 20, and when it is reduced to 0 hit points, enemies of your choice within 10 ft must succeed on a Wisdom saving throw or be frightened of you until the end of their next turn. Once per long rest, when you would be reduced to 0 hit points while it lives, you instead drop to 1 hit point and can move up to your speed toward it and make one weapon attack.</description>
+			<description>Save DC {{dark angels save dc}} (8 + PB + Str or Con). Combat start: mark a creature as Judged (no action). While it lives: resistance to its damage; crit on 19-20 against it; when it drops to 0 HP, enemies of your choice within 10 ft make a Wisdom save or are frightened until end of their next turn. Once/long rest, at 0 HP while it lives: drop to 1 HP, move up to your speed toward it, and make 1 weapon attack.</description>
 		</sheet>
 		<rules>
 			<stat name="the unforgiven:count" value="1" />
