@@ -3,7 +3,7 @@
 	<info>
 		<name>Space Marine</name>
 		<description>The Space Marine class.</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="class-space-marine.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/class-space-marine.xml" />
 		</update>
 	</info>
@@ -139,7 +139,7 @@
 			<p class="indent">You expend Doctrine Points to fuel <strong>Doctrine Options</strong>, detailed at the end of the class.</p>
 		</description>
 		<sheet usage="{{doctrine points:count}}/Long Rest">
-			<description>At 2nd level, you learn to actively apply your Combat Doctrine in battle. You gain a pool of Doctrine Points, representing tactical discipline and combat authority. Your maximum number of Doctrine Points equals your proficiency bonus + your Constitution modifier (minimum of 2). You regain DP as follows: All expended Doctrine Points when you finish a long rest Half your expended Doctrine Points (rounded down) when you finish a short rest 1 Doctrine Point once per round when a hostile creature you damaged since the start of your last turn is reduced to 0 hit points You expend Doctrine Points to fuel Doctrine Options, detailed at the end of the class.</description>
+			<description>Maximum equals your proficiency bonus + Constitution modifier. Regain all on a long rest, half (rounded down) on a short rest, and 1 once per round when a hostile creature you damaged since the start of your last turn drops to 0 hit points. Spend them on Doctrine Options.</description>
 		</sheet>
 		<rules>
 			<stat name="doctrine points:count" value="proficiency" />
@@ -152,7 +152,7 @@
 			<ul><li>You have advantage on saving throws against being charmed or frightened</li><li>You cannot be magically put to sleep</li><li>Once per short rest, when you would be reduced to 0 hit points, you instead drop to <strong>1 hit point</strong></li></ul>
 		</description>
 		<sheet usage="{{gene wrought resilience:count}}/Short Rest">
-			<description>At 3rd level, your physiology resists weakness that would fell lesser warriors. You gain the following benefits: You have advantage on saving throws against being charmed or frightened You cannot be magically put to sleep Once per short rest, when you would be reduced to 0 hit points, you instead drop to 1 hit point</description>
+			<description>Advantage on saving throws against being charmed or frightened. You cannot be magically put to sleep. Once per short rest, when reduced to 0 hit points, you drop to 1 hit point instead.</description>
 		</sheet>
 		<rules>
 			<stat name="gene wrought resilience:count" value="1" />

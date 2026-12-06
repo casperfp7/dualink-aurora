@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: Blood Angels</name>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="subclass-space-marine-blood-angels.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-blood-angels.xml" />
 		</update>
 	</info>
@@ -85,7 +85,7 @@
 			<p class="indent">You may enter Black Rage <strong>once per long rest</strong>.</p>
 		</description>
 		<sheet action="Bonus Action" usage="{{black rage:count}}/Long Rest">
-			<description>At 14th level, you can enter a state of Black Rage. When you have maximum Fury, you may enter Black Rage as a bonus action. The state lasts for 1 minute or until you are incapacitated. While in Black Rage: You gain resistance to all damage except psychic Your melee weapon attacks deal additional damage equal to your proficiency bonus You must move toward the nearest hostile creature you can see each turn if possible You cannot take the Disengage action You have disadvantage on all saving throws against charm and fear When Black Rage ends: You immediately lose all Fury You gain one level of exhaustion You automatically suffer Blood Backlash, ignoring immunity or resistance You may enter Black Rage once per long rest.</description>
+			<description>When you have maximum Fury, enter Black Rage as a bonus action for 1 minute (ends if you are incapacitated). While in it: resistance to all damage except psychic; melee weapon attacks deal extra damage equal to your proficiency bonus; you must move toward the nearest hostile creature you can see if possible; you cannot Disengage; disadvantage on saving throws against charm and fear. When it ends: lose all Fury, gain one level of exhaustion, and suffer Blood Backlash (ignoring immunity or resistance).</description>
 		</sheet>
 		<rules>
 			<stat name="black rage:count" value="1" />

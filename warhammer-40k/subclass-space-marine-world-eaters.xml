@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: World Eaters</name>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="subclass-space-marine-world-eaters.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-world-eaters.xml" />
 		</update>
 	</info>
