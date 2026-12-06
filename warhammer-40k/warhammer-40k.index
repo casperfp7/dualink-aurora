@@ -4,7 +4,7 @@
 		<name>Dualink: Warhammer 40K</name>
 		<description>Warhammer 40K player options by Dualink.</description>
 		<author url="https://du4l1nk.com">Dualink</author>
-		<update version="0.0.1">
+		<update version="0.0.3">
 			<file name="warhammer-40k.index" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/warhammer-40k.index" />
 		</update>
 	</info>

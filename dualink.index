@@ -4,7 +4,7 @@
 		<name>Dualink</name>
 		<description>Homebrew content by Dualink.</description>
 		<author url="https://du4l1nk.com">Dualink</author>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="dualink.index" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/dualink.index" />
 		</update>
 	</info>

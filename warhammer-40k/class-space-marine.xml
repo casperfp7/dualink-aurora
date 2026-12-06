@@ -3,7 +3,7 @@
 	<info>
 		<name>Space Marine</name>
 		<description>The Space Marine class.</description>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="class-space-marine.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/class-space-marine.xml" />
 		</update>
 	</info>
@@ -114,7 +114,7 @@
 			<p class="indent">Heavy armor worn by you is considered <strong>integrated</strong>. While you are conscious, it cannot be forcibly removed.</p>
 		</description>
 		<sheet>
-			<description>At 1st level, you undergo the final stages of transhuman conditioning and induction into your Chapter. Your enhanced physiology and war-plate training grant the following benefits: While wearing heavy armor: Your speed is not reduced (if you do not meet the Strength prerequisites) You ignore disadvantage on Dexterity (Stealth) checks imposed by armor Heavy armor worn by you is considered integrated. While you are conscious, it cannot be forcibly removed.</description>
+			<description>In heavy armor: speed isn't reduced and no Stealth disadvantage. Heavy armor you wear can't be removed while you're conscious.</description>
 		</sheet>
 	</element>
 	<element name="Combat Doctrine" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_COMBAT_DOCTRINE">
@@ -179,7 +179,7 @@
 			<p class="indent">The number of attacks increases to three when you reach 11th level in this class</p>
 		</description>
 		<sheet>
-			<description>Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn. The number of attacks increases to three when you reach 11th level in this class</description>
+			<description>Attack twice when you take the Attack action (three times at 11th level).</description>
 		</sheet>
 		<rules>
 			<stat name="extra attack:count" value="2" level="5" bonus="extra attack" />
@@ -193,7 +193,7 @@
 			<p class="indent">You can change your choice whenever you finish a rest.</p>
 		</description>
 		<sheet>
-			<description>At 6th level, when you finish a short or long rest, choose one Tactical Conditioning option from the following: Bastion: You gain a +1 bonus to AC Assault: Your movement speed increases by 10 feet Bulwark: You gain a +1 bonus to all saving throws You can change your choice whenever you finish a rest.</description>
+			<description>After a rest choose one: Bastion +1 AC; Assault +10 ft speed; Bulwark +1 to all saving throws.</description>
 		</sheet>
 	</element>
 	<element name="Doctrine Escalation I" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_ESCALATION_I">
@@ -202,7 +202,7 @@
 			<ul><li>Tactical Surge damage increases to <strong>1d10</strong></li><li>Armor Lock reduces damage by <strong>2d10 + your Constitution modifier</strong></li><li>Suppressive Advance also imposes disadvantage on Dexterity saving throws until the end of the targetʼs next turn.</li></ul>
 		</description>
 		<sheet>
-			<description>At 7th level, your Combat Doctrine improves: Tactical Surge damage increases to 1d10 Armor Lock reduces damage by 2d10 + your Constitution modifier Suppressive Advance also imposes disadvantage on Dexterity saving throws until the end of the targetʼs next turn.</description>
+			<description>Tactical Surge 1d10. Armor Lock 2d10 + Con. Suppressive Advance also gives disadvantage on Dex saves until the end of the target’s next turn.</description>
 		</sheet>
 	</element>
 	<element name="Relentless Advance" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_RELENTLESS_ADVANCE">
@@ -211,7 +211,7 @@
 			<ul><li>Opportunity attacks against you are made at disadvantage</li><li>If you move at least 10 feet on your turn, the first weapon attack that hits that turn deals an additional <strong>1d8 damage</strong></li></ul>
 		</description>
 		<sheet>
-			<description>Starting at 9th level, you gain the following benefits: Opportunity attacks against you are made at disadvantage If you move at least 10 feet on your turn, the first weapon attack that hits that turn deals an additional 1d8 damage</description>
+			<description>Opportunity attacks against you have disadvantage. If you moved 10+ ft this turn, your first weapon hit deals +1d8.</description>
 		</sheet>
 	</element>
 	<element name="Doctrine Escalation II" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_ESCALATION_II">
@@ -220,7 +220,7 @@
 			<ul><li>Tactical Surge damage increases to <strong>1d12</strong></li><li>When you use Overcommit, you may spend 4 Doctrine Points instead of 3 to make two additional weapon attacks instead of one.</li><li>Tactical Reposition allows you to move up to <strong>your full speed</strong></li></ul>
 		</description>
 		<sheet>
-			<description>At 13th level, your doctrine becomes more lethal: Tactical Surge damage increases to 1d12 When you use Overcommit, you may spend 4 Doctrine Points instead of 3 to make two additional weapon attacks instead of one. Tactical Reposition allows you to move up to your full speed</description>
+			<description>Tactical Surge 1d12. Overcommit may cost 4 DP for two extra attacks. Tactical Reposition moves your full speed.</description>
 		</sheet>
 	</element>
 	<element name="Unyielding Physiology" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_UNYIELDING_PHYSIOLOGY">
@@ -229,7 +229,7 @@
 			<ul><li>You gain resistance to bludgeoning, piercing, and slashing damage</li><li>Once per long rest, at the start of your turn, you may end one condition affecting you</li></ul>
 		</description>
 		<sheet usage="{{unyielding physiology:count}}/Long Rest">
-			<description>At 15th level, your physical prowess reaches the peaks of human perfection. You gain the following benefits: You gain resistance to bludgeoning, piercing, and slashing damage Once per long rest, at the start of your turn, you may end one condition affecting you</description>
+			<description>Resistance to bludgeoning, piercing and slashing damage. At the start of your turn, end one condition on you.</description>
 		</sheet>
 		<rules>
 			<stat name="unyielding physiology:count" value="1" />
@@ -241,7 +241,7 @@
 			<ul><li>Armor Lock can be used <strong>once per round without expending Doctrine Points</strong></li><li>Suppressive Advance can be used as a <strong>bonus action</strong></li></ul>
 		</description>
 		<sheet>
-			<description>At 17th level, your doctrine reaches its apex, granting you the following improvements: Armor Lock can be used once per round without expending Doctrine Points Suppressive Advance can be used as a bonus action</description>
+			<description>Armor Lock once per round without spending DP. Suppressive Advance as a bonus action.</description>
 		</sheet>
 	</element>
 	<element name="Angel of War" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ANGEL_OF_WAR">
@@ -250,7 +250,7 @@
 			<ul><li>At the start of combat, you regain <strong>2 Doctrine Points</strong></li><li>Whenever you expend a Doctrine Point, roll a d6. On a 6, the point is not expended</li><li>You are immune to being charmed, frightened, or stunned</li></ul>
 		</description>
 		<sheet>
-			<description>At 20th level, you are a living instrument of war. At the start of combat, you regain 2 Doctrine Points Whenever you expend a Doctrine Point, roll a d6. On a 6, the point is not expended You are immune to being charmed, frightened, or stunned</description>
+			<description>Regain 2 DP at the start of combat. When you spend a DP, roll a d6: on a 6 it is not spent. Immune to charmed, frightened and stunned.</description>
 		</sheet>
 	</element>
 	<element name="Doctrine Options" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_OPTIONS">
@@ -275,7 +275,7 @@
 			<ul><li>You make <strong>one additional weapon attack</strong></li><li>Until the start of your next turn, attack rolls against you have <strong>advantage</strong></li></ul>
 		</description>
 		<sheet>
-			<description>You gain access to the following options when you have Doctrine Points available. Unless stated otherwise, you can use only one Doctrine option per turn. Tactical Surge When you hit with a weapon attack for 1 DP you apply disciplined follow-through to the strike. Choose one effect: The attack deals an additional 1d8 damage of the weaponʼs type The target must succeed on a Strength saving throw or be pushed 10 feet The targetʼs speed becomes 0 until the start of your next turn Armor Lock When you take damage, for 1 DP, as a reaction, you brace and lock your armorʼs servos, reducing the damage by 1d10 + your Constitution modifier. Controlled Strike When you miss with a weapon attack, if you use 2 DP, you reroll the attack roll and must use the new result. Tactical Reposition As a bonus action by expending 1 DP, you move up to half your speed. This movement provokes opportunity attacks. However, the first opportunity attack made against you during this movement is made at disadvantage Suppressive Advance As an action expending 2 DP, you project overwhelming threat while advancing or holding ground. Choose one of the following areas originating from you: A 20-foot cone A 30-foot-long, 5-foot-wide line Creatures of your choice in the area must make a Wisdom saving throw. On a failure: Their speed is halved until the end of their next turn They have disadvantage on the first attack roll they make before then Overcommit When you take the Attack action for 3 DP, you push beyond safe engagement limits. You make one additional weapon attack Until the start of your next turn, attack rolls against you have advantage</description>
+			<description>One option per turn. Tactical Surge (1 DP, on weapon hit): +1d8, or Str save or pushed 10 ft, or speed 0 until your next turn. Armor Lock (1 DP, reaction): reduce damage by 1d10 + Con. Controlled Strike (2 DP): reroll a missed weapon attack. Tactical Reposition (1 DP, bonus action): move half speed; provokes, first opportunity attack at disadvantage. Suppressive Advance (2 DP, action): 20 ft cone or 30x5 ft line, Wis save or speed halved and disadvantage on first attack. Overcommit (3 DP, Attack action): one extra attack; attacks against you have advantage until your next turn.</description>
 		</sheet>
 	</element>
 	<element name="Ability Score Improvement" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ASI_4">

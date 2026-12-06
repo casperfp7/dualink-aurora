@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: Salamanders</name>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="subclass-space-marine-salamanders.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-salamanders.xml" />
 		</update>
 	</info>

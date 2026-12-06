@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Dualink: Warhammer 40K Source</name>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="source.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/source.xml" />
 		</update>
 	</info>
