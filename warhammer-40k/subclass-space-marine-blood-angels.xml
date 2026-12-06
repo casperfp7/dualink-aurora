@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: Blood Angels</name>
-		<update version="0.0.3">
+		<update version="0.0.4">
 			<file name="subclass-space-marine-blood-angels.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-blood-angels.xml" />
 		</update>
 	</info>
@@ -53,7 +53,7 @@
 			<ul><li>Your movement speed increases by <strong>10 feet</strong></li><li>You have advantage on your <strong>first melee attack</strong> each turn</li><li>Your melee attacks deal additional damage equal to your Fury.</li></ul>
 		</description>
 		<sheet>
-			<description>At 1st level, your Chapterʼs curse manifests as volatile, escalating aggression. You gain access to Fury and Blood Backlash, as described below. In addition, while you have Fury: You cannot take the Dodge action You have disadvantage on Wisdom (Insight) checks Fury You gain Fury under the following conditions: When you hit a creature with a melee weapon attack on your turn, you gain 1 Fury When you reduce a creature to 0 hit points, you gain 1 Fury You can have a maximum number of Fury equal to your proficiency bonus. Maintaining Fury At the end of each of your turns, if you have Fury, you must hit a hostile creature with a melee attack this turn. If you do not, you immediately lose all Fury and suffer the effects of Blood Backlash (see below). Blood Backlash When you lose all Fury unwillingly, you suffer the Red Thirstʼs backlash: You take psychic damage equal to twice your proficiency bonus You have disadvantage on your next attack roll before the end of your next turn This damage cannot be reduced or prevented. Fury Benefits While you have at least 1 Fury: Your movement speed increases by 10 feet You have advantage on your first melee attack each turn Your melee attacks deal additional damage equal to your Fury.</description>
+			<description>You gain 1 Fury when you hit a creature with a melee weapon attack on your turn and when you reduce a creature to 0 hit points (maximum Fury equals your proficiency bonus). While you have Fury, you can't take the Dodge action and have disadvantage on Wisdom (Insight) checks. At the end of each of your turns, if you have Fury and didn't hit a hostile creature with a melee attack this turn, you lose all Fury and suffer Blood Backlash: psychic damage equal to twice your proficiency bonus (can't be reduced or prevented) and disadvantage on your next attack roll before the end of your next turn. While you have at least 1 Fury: +10 ft speed, advantage on your first melee attack each turn, and your melee attacks deal extra damage equal to your Fury.</description>
 		</sheet>
 	</element>
 	<element name="Savage Momentum" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_SAVAGE_MOMENTUM">
@@ -64,7 +64,7 @@
 			<ul><li>When you suffer <strong>Blood Backlash</strong> less than 3 rounds after using <strong>Overcomit</strong>, hostile creatures have advantage on attack rolls against you until the start of your next turn</li></ul>
 		</description>
 		<sheet>
-			<description>At 6th level, your fury fuels motion, but failure is painful. While you have Fury: When you use Overcommit, you may spend 1 Fury to ignore the advantage granted to attacks against you When you hit a creature with a melee attack, you may move 5 feet without provoking opportunity attacks In addition: When you suffer Blood Backlash less than 3 rounds after using Overcomit, hostile creatures have advantage on attack rolls against you until the start of your next turn</description>
+			<description>While you have Fury: when you use Overcommit, you may spend 1 Fury to ignore the advantage it grants against you, and when you hit with a melee attack, you may move 5 ft without provoking opportunity attacks. If you suffer Blood Backlash less than 3 rounds after using Overcommit, hostile creatures have advantage on attack rolls against you until the start of your next turn.</description>
 		</sheet>
 	</element>
 	<element name="Angelic Assault" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_ANGELIC_ASSAULT">
@@ -73,7 +73,7 @@
 			<ul><li><strong>Sundering Blow:</strong> Deal additional damage equal to <strong>your Fury</strong></li><li><strong>Driving Impact:</strong> The target must succeed on a Strength saving throw or be <strong>knocked prone</strong></li><li><strong>Relentless Pursuit:</strong> Move up to <strong>half your speed</strong> toward another hostile creature you can see</li></ul>
 		</description>
 		<sheet>
-			<description>At 10th level, once per turn, when you hit a creature with a melee weapon attack while you have Fury, choose one effect: Sundering Blow: Deal additional damage equal to your Fury Driving Impact: The target must succeed on a Strength saving throw or be knocked prone Relentless Pursuit: Move up to half your speed toward another hostile creature you can see</description>
+			<description>Once per turn, when you hit with a melee weapon attack while you have Fury, choose one: Sundering Blow (extra damage equal to your Fury); Driving Impact (the target must succeed on a Strength saving throw or be knocked prone); Relentless Pursuit (move up to half your speed toward another hostile creature you can see).</description>
 		</sheet>
 	</element>
 	<element name="Black Rage" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_BLACK_RAGE">
@@ -99,7 +99,7 @@
 			<p class="indent">When you would be reduced to 0 hit points while you have Fury, you may instead drop to <strong>1 hit point</strong>, retain all Fury, and immediately enter <strong>Black Rage</strong> (no action required). After this combat ends, you gain <strong>one level of exhaustion</strong>, even if Black Rage did not end naturally.</p>
 		</description>
 		<sheet>
-			<description>At 18th level, the Blood Angel is barely contained. While you have Fury you gain the following benefits: At the start of your turn, you regain 1 Doctrine Point When you reduce a creature to 0 hit points, you may immediately make one melee weapon attack as a reaction In addition, once per combat: When you would be reduced to 0 hit points while you have Fury, you may instead drop to 1 hit point, retain all Fury, and immediately enter Black Rage (no action required). After this combat ends, you gain one level of exhaustion, even if Black Rage did not end naturally.</description>
+			<description>While you have Fury: you regain 1 Doctrine Point at the start of your turn, and when you reduce a creature to 0 hit points you can make one melee weapon attack as a reaction. Once per combat, when you would be reduced to 0 hit points while you have Fury, you instead drop to 1 hit point, keep all Fury, and enter Black Rage (no action required). After this combat you gain one level of exhaustion, even if Black Rage did not end naturally.</description>
 		</sheet>
 	</element>
 </elements>

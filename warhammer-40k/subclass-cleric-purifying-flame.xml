@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Domain of the Purifying Flame</name>
-		<update version="0.0.3">
+		<update version="0.0.4">
 			<file name="subclass-cleric-purifying-flame.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-cleric-purifying-flame.xml" />
 		</update>
 	</info>

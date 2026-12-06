@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: Death Guard</name>
-		<update version="0.0.3">
+		<update version="0.0.4">
 			<file name="subclass-space-marine-death-guard.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-death-guard.xml" />
 		</update>
 	</info>
@@ -94,7 +94,7 @@
 			<p class="indent">In addition, once you gain Rage Points at 2nd level, when you use Ignore Pain, you regain hit points equal to your Constitution modifier.</p>
 		</description>
 		<sheet>
-			<description>Starting at 1st level, you carry the rot of Nurgle into every engagement. Some of your Death Guard features require a saving throw. Your Contagion save DC equals 8 + your proficiency bonus + your Constitution modifier. You gain the following benefits: A hostile creature that starts its turn within 5 feet of you has its speed reduced by 10 feet until the end of that turn. When a creature hits you with a melee attack, it takes necrotic damage equal to your proficiency bonus. In addition, once you gain Rage Points at 2nd level, when you use Ignore Pain, you regain hit points equal to your Constitution modifier. Save DC: {{contagion save dc}}.</description>
+			<description>Contagion save DC {{contagion save dc}} (8 + proficiency bonus + Constitution modifier). A hostile creature that starts its turn within 5 ft of you has its speed reduced by 10 ft until the end of that turn. A creature that hits you with a melee attack takes necrotic damage equal to your proficiency bonus. From 2nd level, when you use Ignore Pain you regain hit points equal to your Constitution modifier.</description>
 		</sheet>
 		<rules>
 			<stat name="contagion save dc" value="8" />
@@ -110,7 +110,7 @@
 			<ul><li>When you reduce a creature to 0 hit points, you may force one creature within 10 feet of it to make a Constitution saving throw against your Contagion save DC. On a failed save, it has disadvantage on its next attack roll.</li><li>Once per turn, when your Rage Points increase to 4 or more, you may force one creature you can see within 10 feet of you to make a Constitution saving throw against your Contagion save DC. On a failed save, it is poisoned until the end of its next turn.</li></ul>
 		</description>
 		<sheet>
-			<description>Starting at 6th level, you do not rush. You arrive. While you have 3 or more Rage Points: Your speed cannot be reduced below 20 feet. You have advantage on saving throws against being knocked prone, restrained, or moved against your will. When you move at least 10 feet toward a hostile creature, difficult terrain does not cost extra movement. In addition: When you reduce a creature to 0 hit points, you may force one creature within 10 feet of it to make a Constitution saving throw against your Contagion save DC. On a failed save, it has disadvantage on its next attack roll. Once per turn, when your Rage Points increase to 4 or more, you may force one creature you can see within 10 feet of you to make a Constitution saving throw against your Contagion save DC. On a failed save, it is poisoned until the end of its next turn.</description>
+			<description>While you have 3 or more Rage Points: your speed can't be reduced below 20 ft; you have advantage on saving throws against being knocked prone, restrained, or moved against your will; and when you move at least 10 ft toward a hostile creature, difficult terrain costs no extra movement. In addition: when you reduce a creature to 0 hit points, one creature within 10 ft of it must succeed on a Constitution saving throw against your Contagion save DC or have disadvantage on its next attack roll; and once per turn, when your Rage Points increase to 4 or more, one creature you can see within 10 ft must succeed on a Constitution saving throw against your Contagion save DC or be poisoned until the end of its next turn.</description>
 		</sheet>
 	</element>
 	<element name="Blessed Rot" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_BLESSED_ROT">
@@ -122,7 +122,7 @@
 			<ul><li>When you spend Rage Points, you may choose to regain 1 hit point per Rage Point spent.</li></ul>
 		</description>
 		<sheet>
-			<description>Starting at 10th level, your presence weakens enemies over time. When a hostile creature starts its turn within 5 feet of you and you have at least 2 Rage Points: It takes necrotic damage equal to your proficiency bonus. Its hit point maximum is reduced by the same amount until it finishes a long rest. This reduction cannot reduce a creature below half its normal maximum. Additionally: When you spend Rage Points, you may choose to regain 1 hit point per Rage Point spent.</description>
+			<description>When a hostile creature starts its turn within 5 ft of you and you have at least 2 Rage Points, it takes necrotic damage equal to your proficiency bonus and its hit point maximum is reduced by the same amount until it finishes a long rest (it can't be reduced below half its normal maximum). When you spend Rage Points, you can regain 1 hit point per Rage Point spent.</description>
 		</sheet>
 	</element>
 	<element name="Unclean Resilience" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_UNCLEAN_RESILIENCE">
@@ -131,7 +131,7 @@
 			<ul><li>You have resistance to necrotic damage and immunity to poison damage and the poisoned condition.</li><li>When you take damage, you may reduce it by your proficiency bonus (once per turn).</li></ul>
 		</description>
 		<sheet>
-			<description>Starting at 14th level, your body no longer responds normally to injury. While you have 4 or more Rage Points: You have resistance to necrotic damage and immunity to poison damage and the poisoned condition. When you take damage, you may reduce it by your proficiency bonus (once per turn).</description>
+			<description>While you have 4 or more Rage Points: you have resistance to necrotic damage and immunity to poison damage and the poisoned condition, and when you take damage you can reduce it by your proficiency bonus (once per turn).</description>
 		</sheet>
 	</element>
 	<element name="Harbinger of Decay" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_HARBINGER_OF_DECAY">
@@ -141,7 +141,7 @@
 			<p class="indent">In addition, once per long rest, when you would be reduced to 0 hit points, you instead drop to 1 hit point and immediately regain Rage Points equal to your proficiency bonus.</p>
 		</description>
 		<sheet usage="{{harbinger of decay:count}}/Long Rest">
-			<description>Starting at 18th level, you are an epicenter of corruption. At the start of combat, you gain 2 Rage Points. While you have 5 or more Rage Points: Hostile creatures within 10 feet of you have disadvantage on Constitution saving throws. When a hostile creature within 10 feet of you drops to 0 hit points, you regain 1 Rage Point. You regain hit points equal to your proficiency bonus at the start of your turn. In addition, once per long rest, when you would be reduced to 0 hit points, you instead drop to 1 hit point and immediately regain Rage Points equal to your proficiency bonus.</description>
+			<description>At the start of combat, you gain 2 Rage Points. While you have 5 or more Rage Points: hostile creatures within 10 ft have disadvantage on Constitution saving throws; when a hostile creature within 10 ft drops to 0 hit points you regain 1 Rage Point; and you regain hit points equal to your proficiency bonus at the start of your turn. Once per long rest, when you would be reduced to 0 hit points, you instead drop to 1 hit point and regain Rage Points equal to your proficiency bonus.</description>
 		</sheet>
 		<rules>
 			<stat name="harbinger of decay:count" value="1" />

@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: World Eaters</name>
-		<update version="0.0.3">
+		<update version="0.0.4">
 			<file name="subclass-space-marine-world-eaters.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-world-eaters.xml" />
 		</update>
 	</info>
@@ -95,7 +95,7 @@
 			<ul><li>When you reduce a creature to 0 hit points, you gain 1 additional Rage Point.</li><li>When you take damage from a hostile creature, you gain 1 additional Rage Point (once per round).</li></ul>
 		</description>
 		<sheet>
-			<description>Starting at 1st level, the implants in your skull demand slaughter. Once per turn, when you hit a creature with a melee weapon attack, it takes extra damage equal to your proficiency bonus if you took damage since the start of your last turn. If you end your turn without having dealt damage to a hostile creature while a hostile creature is visible to you, you take psychic damage equal to your proficiency bonus. This damage cannot be reduced. Starting at 2nd level, the Nails also feed your Rage: When you reduce a creature to 0 hit points, you gain 1 additional Rage Point. When you take damage from a hostile creature, you gain 1 additional Rage Point (once per round).</description>
+			<description>Once per turn, when you hit with a melee weapon attack, it deals extra damage equal to your proficiency bonus if you took damage since the start of your last turn. If you end your turn without having dealt damage to a hostile creature while one is visible to you, you take psychic damage equal to your proficiency bonus (can't be reduced). From 2nd level, you gain 1 additional Rage Point when you reduce a creature to 0 hit points and when you take damage from a hostile creature (once per round).</description>
 		</sheet>
 	</element>
 	<element name="Unstoppable Onslaught" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_UNSTOPPABLE_ONSLAUGHT">
@@ -105,7 +105,7 @@
 			<p class="indent">If you begin your turn with 0 Rage Points while hostile creatures are visible, you have disadvantage on the first attack roll you make that turn.</p>
 		</description>
 		<sheet>
-			<description>Starting at 6th level, while you have 3 or more Rage Points: Your speed increases by 10 feet. You have advantage on Strength checks and Strength saving throws. When you use Reckless Momentum, it costs 1 Rage Point instead of 2. If you begin your turn with 0 Rage Points while hostile creatures are visible, you have disadvantage on the first attack roll you make that turn.</description>
+			<description>While you have 3 or more Rage Points: +10 ft speed; advantage on Strength checks and Strength saving throws; Reckless Momentum costs 1 Rage Point instead of 2. If you begin your turn with 0 Rage Points while hostile creatures are visible, you have disadvantage on the first attack roll you make that turn.</description>
 		</sheet>
 	</element>
 	<element name="Blood Madness" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_BLOOD_MADNESS">
@@ -115,7 +115,7 @@
 			<p class="indent">However, attack rolls against you have advantage.</p>
 		</description>
 		<sheet>
-			<description>Starting at 10th level, while you have 4 or more Rage Points: Your melee weapon attacks deal additional damage equal to your proficiency bonus. When you reduce a creature to 0 hit points, you may make one additional melee weapon attack (once per turn). However, attack rolls against you have advantage.</description>
+			<description>While you have 4 or more Rage Points: your melee weapon attacks deal extra damage equal to your proficiency bonus, and when you reduce a creature to 0 hit points you can make one additional melee weapon attack (once per turn). However, attack rolls against you have advantage.</description>
 		</sheet>
 	</element>
 	<element name="Slaughter Cascade" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_SLAUGHTER_CASCADE">
@@ -125,7 +125,7 @@
 			<p class="indent">Slaughter rewards blood. Hesitation punishes.</p>
 		</description>
 		<sheet>
-			<description>Starting at 14th level, when you spend 3 or more Rage Points in a single turn, you enter Slaughter Cascade until the start of your next turn. When you enter it, you gain temporary hit points equal to your proficiency bonus. While in this state, when you hit a creature with a melee attack, you may push it 5 feet. If you haven't dealt damage to a creature by the end of your turn, you take psychic damage equal to twice your proficiency bonus. This damage cannot be reduced. Slaughter rewards blood. Hesitation punishes.</description>
+			<description>When you spend 3 or more Rage Points in a single turn, you enter Slaughter Cascade until the start of your next turn and gain temporary hit points equal to your proficiency bonus. While in it, when you hit a creature with a melee attack you can push it 5 ft. If you haven't dealt damage to a creature by the end of your turn, you take psychic damage equal to twice your proficiency bonus (can't be reduced).</description>
 		</sheet>
 	</element>
 	<element name="Incarnate of War" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_INCARNATE_OF_WAR">
@@ -136,7 +136,7 @@
 			<p class="indent">You are sustained by violence. Without it, the Nails tear at your mind.</p>
 		</description>
 		<sheet>
-			<description>Starting at 18th level, at the start of combat, you gain 3 Rage Points. While you have 5 or more Rage Points: You have resistance to all damage except psychic. You cannot be charmed or frightened. You can use Blood Surge one additional time each turn without spending Rage Points. If you end your turn with 0 Rage Points while hostile creatures are visible, you take psychic damage equal to twice your proficiency bonus. This damage cannot be reduced. You are sustained by violence. Without it, the Nails tear at your mind.</description>
+			<description>At the start of combat, you gain 3 Rage Points. While you have 5 or more Rage Points: resistance to all damage except psychic; you can't be charmed or frightened; you can use Blood Surge one additional time each turn without spending Rage Points. If you end your turn with 0 Rage Points while hostile creatures are visible, you take psychic damage equal to twice your proficiency bonus (can't be reduced).</description>
 		</sheet>
 	</element>
 </elements>

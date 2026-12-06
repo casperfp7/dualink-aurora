@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Space Marine Chapter: Salamanders</name>
-		<update version="0.0.3">
+		<update version="0.0.4">
 			<file name="subclass-space-marine-salamanders.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-salamanders.xml" />
 		</update>
 	</info>
@@ -43,7 +43,7 @@
 			<ul><li>You have resistance to <strong>fire damage</strong></li><li>When you take fire damage, you regain <strong>hit point</strong> equal to your proficiency bonus divided by two, rounded up, for each hit die of damage.</li></ul>
 		</description>
 		<sheet>
-			<description>You interpose yourself without hesitation. At 1st level, when a creature you can see within 10 feet of you takes damage, you may use your reaction to protect them. You reduce the damage taken by the creature by an amount equal to your proficiency bonus You take the remaining damage instead (this damage cannot be reduced or redirected) In addition: You have resistance to fire damage When you take fire damage, you regain hit point equal to your proficiency bonus divided by two, rounded up, for each hit die of damage.</description>
+			<description>When a creature you can see within 10 ft takes damage, you can use your reaction to reduce that damage by your proficiency bonus; you take the remaining damage instead (it can't be reduced or redirected). You have resistance to fire damage, and when you take fire damage you regain hit points equal to half your proficiency bonus (rounded up) for each hit die of damage.</description>
 		</sheet>
 	</element>
 	<element name="Forge-Hardened" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_FORGE_HARDENED">
@@ -56,7 +56,7 @@
 			<p class="indent">When you use Promethean Guardian to take damage for an ally, the creature that dealt that damage has disadvantage on attack rolls against creatures other than you until the start of your next turn.</p>
 		</description>
 		<sheet>
-			<description>Pain tempers you rather than breaking you. At 6th level, when you take damage from a creature within 5 feet, you gain one of the following benefits (your choice): You gain temporary hit points equal to your proficiency bonus The next weapon attack you hit before the end of your next turn deals additional damage equal to your proficiency bonus You can gain only one benefit per turn from this feature. In addition you have advantage on saving throws against exhaustion When you use Promethean Guardian to take damage for an ally, the creature that dealt that damage has disadvantage on attack rolls against creatures other than you until the start of your next turn.</description>
+			<description>When you take damage from a creature within 5 ft, choose one benefit (once per turn): temporary hit points equal to your proficiency bonus, or the next weapon attack you hit with before the end of your next turn deals extra damage equal to your proficiency bonus. You have advantage on saving throws against exhaustion. When you use Promethean Guardian to take damage for an ally, the creature that dealt it has disadvantage on attack rolls against creatures other than you until the start of your next turn.</description>
 		</sheet>
 	</element>
 	<element name="Tempered in Flame" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_TEMPERED_IN_FLAME">
@@ -67,7 +67,7 @@
 			<p class="indent">All Temper stacks are lost at the end of your turn if you did not take damage since the start of your last turn.</p>
 		</description>
 		<sheet>
-			<description>Also at 6th level, the first time each round you take damage from a hostile creature, you gain 1 Temper stack (maximum equal to proficiency bonus). When you hit with a weapon attack, you may expend any number of Temper stacks to deal an additional 1d8 fire damage per stack. If you expend 3 stacks, you also gain temporary hit points equal to your proficiency bonus. All Temper stacks are lost at the end of your turn if you did not take damage since the start of your last turn.</description>
+			<description>The first time each round you take damage from a hostile creature, you gain 1 Temper stack (maximum equal to your proficiency bonus). When you hit with a weapon attack, expend any number of stacks to deal 1d8 extra fire damage per stack; expending 3 also gives you temporary hit points equal to your proficiency bonus. All stacks are lost at the end of your turn if you took no damage since the start of your last turn.</description>
 		</sheet>
 	</element>
 	<element name="Oath of the Forge" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_OATH_OF_THE_FORGE">
@@ -81,7 +81,7 @@
 			<p class="indent">While Oath of the Forge is active, when you take damage from a creature within 5 feet, that creature takes fire damage equal to your proficiency bonus.</p>
 		</description>
 		<sheet action="Bonus Action" usage="{{oath of the forge:count}}/Long Rest">
-			<description>A Salamandersʼ defining moment: standing when retreat would be smarter. At 10th level, as a bonus action, you may swear an Oath of the Forge, choosing one ally you can see within 15 feet. Until the start of your next turn: Damage dealt to the chosen ally is redirected to you (before resistances) You have resistance to all damage taken this way While this oath is active, your movement speed is reduced to 0 If you end the turn with more than half your hit points, you suffer fire damage equal to your proficiency bonus as the oath burns hotter than necessary. You may use this feature a number of times equal to your proficiency bonus, regaining all uses on a long rest. While Oath of the Forge is active, when you take damage from a creature within 5 feet, that creature takes fire damage equal to your proficiency bonus.</description>
+			<description>Choose an ally you can see within 15 ft. Until the start of your next turn, damage dealt to them is redirected to you (before resistances), you have resistance to all damage taken this way, your speed is 0, and a creature within 5 ft that damages you takes fire damage equal to your proficiency bonus. If you end the turn with more than half your hit points, you take fire damage equal to your proficiency bonus. Uses equal your proficiency bonus; all return on a long rest.</description>
 		</sheet>
 		<rules>
 			<stat name="oath of the forge:count" value="proficiency" />
@@ -96,7 +96,7 @@
 			<p class="indent">Once you use this feature, you cannot use it again until you finish a <strong>long rest</strong>.</p>
 		</description>
 		<sheet usage="{{unbreakable flame:count}}/Long Rest">
-			<description>At 14th level, your endurance becomes legendary. When you would be reduced to 0 hit points, you may instead drop to 1 hit point and immediately ignite with inner fire until the end of your next turn. While ignited: You gain resistance to all damage Creatures of your choice within 5 feet take fire damage equal to your proficiency bonus at the start of their turns You cannot be knocked prone or restrained When a creature damages you with a melee attack, it takes fire damage equal to your proficiency bonus. Once you use this feature, you cannot use it again until you finish a long rest.</description>
+			<description>When you would be reduced to 0 hit points, you instead drop to 1 hit point and ignite until the end of your next turn. While ignited: resistance to all damage; creatures of your choice within 5 ft take fire damage equal to your proficiency bonus at the start of their turns; you can't be knocked prone or restrained; a creature that damages you with a melee attack takes fire damage equal to your proficiency bonus.</description>
 		</sheet>
 		<rules>
 			<stat name="unbreakable flame:count" value="1" />
@@ -111,7 +111,7 @@
 			<p class="indent">Once per long rest, if you would die outright, you instead stabilize at 1 hit point and gain resistance to one damage type of your choice until this feature is used again.</p>
 		</description>
 		<sheet>
-			<description>At 18th level, at the start of combat, choose any number of allies within 20 feet. For 1 minute: The first time each chosen ally would take damage each round, reduce that damage by your proficiency bonus If a chosen ally would be reduced to 0 hit points, you may use your reaction to have them drop to 1 hit point instead, and you take fire damage equal to twice your proficiency bonus This fire damage ignores resistance. Once per long rest, if you would die outright, you instead stabilize at 1 hit point and gain resistance to one damage type of your choice until this feature is used again.</description>
+			<description>At the start of combat, choose any number of allies within 20 ft. For 1 minute, the first time each round each chosen ally would take damage, reduce it by your proficiency bonus. If a chosen ally would be reduced to 0 hit points, you can use your reaction to have them drop to 1 hit point instead, and you take fire damage equal to twice your proficiency bonus (ignores resistance). Once per long rest, if you would die outright, you instead stabilize at 1 hit point and gain resistance to one damage type of your choice until this feature is used again.</description>
 		</sheet>
 	</element>
 </elements>
