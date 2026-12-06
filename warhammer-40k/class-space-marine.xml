@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Space Marine</name>
+		<description>The Space Marine class.</description>
+		<update version="0.0.1">
+			<file name="class-space-marine.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/class-space-marine.xml" />
+		</update>
+	</info>
+	<element name="Space Marine" type="Class" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_SPACE_MARINE">
+		<description>
+			<p>A Space Marine is a gene-forged shock trooper clad in sacred war-plate, trained to dominate the battlefield through discipline, pressure, and relentless advance.</p>
+			<h5 class="caption">HOW TO PLAY SPACE MARINES</h5>
+			<p class="indent">Space Marines are elite warriors designed to dominate the battlefield through discipline, aggression, and relentless pressure. Whether charging into melee, holding the line against overwhelming odds, or executing precise tactical maneuvers, a Space Marine is rarely passive.</p>
+			<p class="indent">Your abilities reward decisive action and intelligent positioning. Many of your features become more effective when you maintain tempo, eliminate priority targets, or commit resources at the right moment.</p>
+			<p class="indent">A Space Marine is not simply durable, they are <strong>inevitable</strong>.</p>
+			<h5 class="caption">CORE PLAY PATTERN</h5>
+			<p class="indent">Most Space Marines follow a rhythm:</p>
+			<p class="indent"><strong>Apply pressure - control positioning - spend resources for decisive impact</strong></p>
+			<p class="indent">You are strongest when actively engaging the enemy. Waiting or hesitating often reduces the value of your abilities.</p>
+			<p class="indent">Your Doctrine Points allow you to adapt to the needs of each encounter:</p>
+			<ul><li>increase offensive output when an enemy must fall quickly</li><li>improve survivability when holding ground</li><li>reposition to maintain pressure</li><li>protect allies at critical moments</li></ul>
+			<p class="indent">Choosing when to commit resources is often more important than choosing where to spend them.</p>
+			<h5 class="caption">CHOOSING A CHAPTER</h5>
+			<p class="indent">Each Chapter emphasizes a different aspect of the Space Marine role.</p>
+			<p class="indent">Some Chapters focus on relentless offense, others on battlefield control, survivability, or tactical flexibility.</p>
+			<p class="indent">Your choice of Chapter determines how you express the core Space Marine playstyle.</p>
+			<p class="indent">No Chapter changes your role as an elite warrior, but each changes how you achieve victory.</p>
+			<h3>CLASS FEATURES</h3>
+			<h5 class="caption">HIT DICE</h5>
+			<ul><li>1d10 per Space Marine level</li></ul>
+			<h5 class="caption">HIT POINTS</h5>
+			<ul><li>Hit Points at 1st Level: 10 + your Constitution modifier</li><li>Hit Points at Higher Levels: 1d10 (or 6) + your Constitution modifier per Space Marine level after 1st</li></ul>
+			<h5 class="caption">PROFICIENCIES</h5>
+			<ul><li><strong>Armor:</strong> All armor</li><li><strong>Weapons:</strong> All simple and martial weapons</li><li><strong>Tools:</strong> None</li><li><strong>Saving Throws:</strong> Strength, Constitution</li><li><strong>Skills:</strong> Choose three from Athletics, Intimidation, Perception, Survival, Insight, Investigation</li></ul>
+			<h5 class="caption">THE SPACE MARINE</h5>
+			<table class="class-features">
+				<thead><tr><td>Level</td><td>Proficiency Bonus</td><td class="left">Features</td></tr></thead>
+				<tr><td>1st</td><td>+2</td><td class="left">Transhuman Initiate, Combat Doctrine, Chapter feature</td></tr>
+				<tr><td>2nd</td><td>+2</td><td class="left">Doctrine Points, Doctrine Options</td></tr>
+				<tr><td>3rd</td><td>+2</td><td class="left">Gene Wrought Resilience</td></tr>
+				<tr><td>4th</td><td>+2</td><td class="left">Ability Score Improvement</td></tr>
+				<tr><td>5th</td><td>+3</td><td class="left">Extra Attack</td></tr>
+				<tr><td>6th</td><td>+3</td><td class="left">Tactical Conditioning, Chapter feature</td></tr>
+				<tr><td>7th</td><td>+3</td><td class="left">Doctrine Escalation I</td></tr>
+				<tr><td>8th</td><td>+3</td><td class="left">—</td></tr>
+				<tr><td>9th</td><td>+4</td><td class="left">Relentless Advance</td></tr>
+				<tr><td>10th</td><td>+4</td><td class="left">Chapter feature</td></tr>
+				<tr><td>11th</td><td>+4</td><td class="left">—</td></tr>
+				<tr><td>12th</td><td>+4</td><td class="left">—</td></tr>
+				<tr><td>13th</td><td>+5</td><td class="left">Doctrine Escalation II</td></tr>
+				<tr><td>14th</td><td>+5</td><td class="left">Chapter feature</td></tr>
+				<tr><td>15th</td><td>+5</td><td class="left">Unyielding Physiology</td></tr>
+				<tr><td>16th</td><td>+5</td><td class="left">—</td></tr>
+				<tr><td>17th</td><td>+6</td><td class="left">Doctrine Escalation III</td></tr>
+				<tr><td>18th</td><td>+6</td><td class="left">Chapter feature</td></tr>
+				<tr><td>19th</td><td>+6</td><td class="left">—</td></tr>
+				<tr><td>20th</td><td>+6</td><td class="left">Angel of War</td></tr>
+			</table>
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_TRANSHUMAN_INITIATE" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_COMBAT_DOCTRINE" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_POINTS" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_GENE_WROUGHT_RESILIENCE" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_EXTRA_ATTACK" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_TACTICAL_CONDITIONING" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_ESCALATION_I" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_RELENTLESS_ADVANCE" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_ESCALATION_II" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_UNYIELDING_PHYSIOLOGY" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_ESCALATION_III" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ANGEL_OF_WAR" />
+			<div element="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_OPTIONS" />
+		</description>
+		<sheet display="false">
+			<description>A Space Marine is a gene-forged shock trooper clad in sacred war-plate, trained to dominate the battlefield through discipline, pressure, and relentless advance.</description>
+		</sheet>
+		<setters>
+			<set name="short">A Space Marine is a gene-forged shock trooper clad in sacred war-plate, trained to dominate the battlefield through discipline, pressure, and relentless advance.</set>
+			<set name="hd">d10</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_STRENGTH" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+			<select type="Proficiency" name="Skill Proficiency (Space Marine)" supports="ID_PROFICIENCY_SKILL_ATHLETICS||ID_PROFICIENCY_SKILL_INTIMIDATION||ID_PROFICIENCY_SKILL_PERCEPTION||ID_PROFICIENCY_SKILL_SURVIVAL||ID_PROFICIENCY_SKILL_INSIGHT||ID_PROFICIENCY_SKILL_INVESTIGATION" number="3" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_TRANSHUMAN_INITIATE" level="1" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_COMBAT_DOCTRINE" level="1" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_POINTS" level="2" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_GENE_WROUGHT_RESILIENCE" level="3" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_EXTRA_ATTACK" level="5" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_TACTICAL_CONDITIONING" level="6" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_ESCALATION_I" level="7" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_RELENTLESS_ADVANCE" level="9" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_ESCALATION_II" level="13" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_UNYIELDING_PHYSIOLOGY" level="15" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_ESCALATION_III" level="17" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ANGEL_OF_WAR" level="20" />
+			<grant type="Class Feature" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_OPTIONS" level="2" />
+		</rules>
+	</element>
+	<element name="Transhuman Initiate" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_TRANSHUMAN_INITIATE">
+		<description>
+			<p>At 1st level, you undergo the final stages of transhuman conditioning and induction into your Chapter.</p>
+			<p class="indent">Your enhanced physiology and war-plate training grant the following benefits:</p>
+			<p class="indent">While wearing heavy armor:</p>
+			<ul><li>Your speed is not reduced (if you do not meet the Strength prerequisites)</li><li>You ignore disadvantage on Dexterity (Stealth) checks imposed by armor</li></ul>
+			<p class="indent">Heavy armor worn by you is considered <strong>integrated</strong>. While you are conscious, it cannot be forcibly removed.</p>
+		</description>
+		<sheet>
+			<description>At 1st level, you undergo the final stages of transhuman conditioning and induction into your Chapter. Your enhanced physiology and war-plate training grant the following benefits: While wearing heavy armor: Your speed is not reduced (if you do not meet the Strength prerequisites) You ignore disadvantage on Dexterity (Stealth) checks imposed by armor Heavy armor worn by you is considered integrated. While you are conscious, it cannot be forcibly removed.</description>
+		</sheet>
+	</element>
+	<element name="Combat Doctrine" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_COMBAT_DOCTRINE">
+		<description>
+			<p>Also at 1st level, you are trained in battlefield doctrines that allow you to exert control, pressure, and precision beyond that of ordinary warriors.</p>
+			<p class="indent">Your Combat Doctrine grants you access to special tactical maneuvers fueled by <strong>Doctrine Points</strong> once you gain them.</p>
+			<p class="indent">In addition, your Combat Doctrine immediately grants you a <strong>Chapter Doctrine feature</strong>, determined by the Chapter you choose at 1st level.</p>
+			<p class="indent"><strong>Chapter Selection:</strong> Choose a Space Marine Chapter. Your Chapter provides features at levels 1, 6, 10, 14, and 18.</p>
+		</description>
+		<sheet>
+			<description>Also at 1st level, you are trained in battlefield doctrines that allow you to exert control, pressure, and precision beyond that of ordinary warriors. Your Combat Doctrine grants you access to special tactical maneuvers fueled by Doctrine Points once you gain them. In addition, your Combat Doctrine immediately grants you a Chapter Doctrine feature, determined by the Chapter you choose at 1st level. Chapter Selection: Choose a Space Marine Chapter. Your Chapter provides features at levels 1, 6, 10, 14, and 18.</description>
+		</sheet>
+		<rules>
+			<select type="Archetype" name="Space Marine Chapter" supports="Space Marine Chapter" level="1" />
+		</rules>
+	</element>
+	<element name="Doctrine Points" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_POINTS">
+		<description>
+			<p>At 2nd level, you learn to actively apply your Combat Doctrine in battle.</p>
+			<p class="indent">You gain a pool of <strong>Doctrine Points</strong>, representing tactical discipline and combat authority. Your maximum number of Doctrine Points equals <strong>your proficiency bonus + your Constitution modifier</strong> (minimum of 2). You regain DP as follows:</p>
+			<ul><li>All expended Doctrine Points when you finish a long rest</li><li>Half your expended Doctrine Points (rounded down) when you finish a short rest</li><li>1 Doctrine Point once per round when a hostile creature you damaged since the start of your last turn is reduced to 0 hit points</li></ul>
+			<p class="indent">You expend Doctrine Points to fuel <strong>Doctrine Options</strong>, detailed at the end of the class.</p>
+		</description>
+		<sheet usage="{{doctrine points:count}}/Long Rest">
+			<description>At 2nd level, you learn to actively apply your Combat Doctrine in battle. You gain a pool of Doctrine Points, representing tactical discipline and combat authority. Your maximum number of Doctrine Points equals your proficiency bonus + your Constitution modifier (minimum of 2). You regain DP as follows: All expended Doctrine Points when you finish a long rest Half your expended Doctrine Points (rounded down) when you finish a short rest 1 Doctrine Point once per round when a hostile creature you damaged since the start of your last turn is reduced to 0 hit points You expend Doctrine Points to fuel Doctrine Options, detailed at the end of the class.</description>
+		</sheet>
+		<rules>
+			<stat name="doctrine points:count" value="proficiency" />
+			<stat name="doctrine points:count" value="constitution:modifier" />
+		</rules>
+	</element>
+	<element name="Gene Wrought Resilience" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_GENE_WROUGHT_RESILIENCE">
+		<description>
+			<p>At 3rd level, your physiology resists weakness that would fell lesser warriors. You gain the following benefits:</p>
+			<ul><li>You have advantage on saving throws against being charmed or frightened</li><li>You cannot be magically put to sleep</li><li>Once per short rest, when you would be reduced to 0 hit points, you instead drop to <strong>1 hit point</strong></li></ul>
+		</description>
+		<sheet usage="{{gene wrought resilience:count}}/Short Rest">
+			<description>At 3rd level, your physiology resists weakness that would fell lesser warriors. You gain the following benefits: You have advantage on saving throws against being charmed or frightened You cannot be magically put to sleep Once per short rest, when you would be reduced to 0 hit points, you instead drop to 1 hit point</description>
+		</sheet>
+		<rules>
+			<stat name="gene wrought resilience:count" value="1" />
+		</rules>
+	</element>
+	<element name="Ability Score Improvement" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.</p>
+		</description>
+		<sheet>
+			<description>When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Improvement Option (Space Marine 4)" supports="Improvement Option,Space Marine,4" level="4" />
+			<select type="Class Feature" name="Improvement Option (Space Marine 8)" supports="Improvement Option,Space Marine,8" level="8" />
+			<select type="Class Feature" name="Improvement Option (Space Marine 12)" supports="Improvement Option,Space Marine,12" level="12" />
+			<select type="Class Feature" name="Improvement Option (Space Marine 16)" supports="Improvement Option,Space Marine,16" level="16" />
+			<select type="Class Feature" name="Improvement Option (Space Marine 19)" supports="Improvement Option,Space Marine,19" level="19" />
+		</rules>
+	</element>
+	<element name="Extra Attack" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_EXTRA_ATTACK">
+		<description>
+			<p>Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.</p>
+			<p class="indent">The number of attacks increases to three when you reach 11th level in this class</p>
+		</description>
+		<sheet>
+			<description>Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn. The number of attacks increases to three when you reach 11th level in this class</description>
+		</sheet>
+		<rules>
+			<stat name="extra attack:count" value="2" level="5" bonus="extra attack" />
+			<stat name="extra attack:count" value="3" level="11" bonus="extra attack" />
+		</rules>
+	</element>
+	<element name="Tactical Conditioning" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_TACTICAL_CONDITIONING">
+		<description>
+			<p>At 6th level, when you finish a short or long rest, choose one Tactical Conditioning option from the following:</p>
+			<ul><li><strong>Bastion:</strong> You gain a +1 bonus to AC</li><li><strong>Assault:</strong> Your movement speed increases by 10 feet</li><li><strong>Bulwark:</strong> You gain a +1 bonus to all saving throws</li></ul>
+			<p class="indent">You can change your choice whenever you finish a rest.</p>
+		</description>
+		<sheet>
+			<description>At 6th level, when you finish a short or long rest, choose one Tactical Conditioning option from the following: Bastion: You gain a +1 bonus to AC Assault: Your movement speed increases by 10 feet Bulwark: You gain a +1 bonus to all saving throws You can change your choice whenever you finish a rest.</description>
+		</sheet>
+	</element>
+	<element name="Doctrine Escalation I" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_ESCALATION_I">
+		<description>
+			<p>At 7th level, your Combat Doctrine improves:</p>
+			<ul><li>Tactical Surge damage increases to <strong>1d10</strong></li><li>Armor Lock reduces damage by <strong>2d10 + your Constitution modifier</strong></li><li>Suppressive Advance also imposes disadvantage on Dexterity saving throws until the end of the targetʼs next turn.</li></ul>
+		</description>
+		<sheet>
+			<description>At 7th level, your Combat Doctrine improves: Tactical Surge damage increases to 1d10 Armor Lock reduces damage by 2d10 + your Constitution modifier Suppressive Advance also imposes disadvantage on Dexterity saving throws until the end of the targetʼs next turn.</description>
+		</sheet>
+	</element>
+	<element name="Relentless Advance" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_RELENTLESS_ADVANCE">
+		<description>
+			<p>Starting at 9th level, you gain the following benefits:</p>
+			<ul><li>Opportunity attacks against you are made at disadvantage</li><li>If you move at least 10 feet on your turn, the first weapon attack that hits that turn deals an additional <strong>1d8 damage</strong></li></ul>
+		</description>
+		<sheet>
+			<description>Starting at 9th level, you gain the following benefits: Opportunity attacks against you are made at disadvantage If you move at least 10 feet on your turn, the first weapon attack that hits that turn deals an additional 1d8 damage</description>
+		</sheet>
+	</element>
+	<element name="Doctrine Escalation II" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_ESCALATION_II">
+		<description>
+			<p>At 13th level, your doctrine becomes more lethal:</p>
+			<ul><li>Tactical Surge damage increases to <strong>1d12</strong></li><li>When you use Overcommit, you may spend 4 Doctrine Points instead of 3 to make two additional weapon attacks instead of one.</li><li>Tactical Reposition allows you to move up to <strong>your full speed</strong></li></ul>
+		</description>
+		<sheet>
+			<description>At 13th level, your doctrine becomes more lethal: Tactical Surge damage increases to 1d12 When you use Overcommit, you may spend 4 Doctrine Points instead of 3 to make two additional weapon attacks instead of one. Tactical Reposition allows you to move up to your full speed</description>
+		</sheet>
+	</element>
+	<element name="Unyielding Physiology" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_UNYIELDING_PHYSIOLOGY">
+		<description>
+			<p>At 15th level, your physical prowess reaches the peaks of human perfection. You gain the following benefits:</p>
+			<ul><li>You gain resistance to bludgeoning, piercing, and slashing damage</li><li>Once per long rest, at the start of your turn, you may end one condition affecting you</li></ul>
+		</description>
+		<sheet usage="{{unyielding physiology:count}}/Long Rest">
+			<description>At 15th level, your physical prowess reaches the peaks of human perfection. You gain the following benefits: You gain resistance to bludgeoning, piercing, and slashing damage Once per long rest, at the start of your turn, you may end one condition affecting you</description>
+		</sheet>
+		<rules>
+			<stat name="unyielding physiology:count" value="1" />
+		</rules>
+	</element>
+	<element name="Doctrine Escalation III" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_ESCALATION_III">
+		<description>
+			<p>At 17th level, your doctrine reaches its apex, granting you the following improvements:</p>
+			<ul><li>Armor Lock can be used <strong>once per round without expending Doctrine Points</strong></li><li>Suppressive Advance can be used as a <strong>bonus action</strong></li></ul>
+		</description>
+		<sheet>
+			<description>At 17th level, your doctrine reaches its apex, granting you the following improvements: Armor Lock can be used once per round without expending Doctrine Points Suppressive Advance can be used as a bonus action</description>
+		</sheet>
+	</element>
+	<element name="Angel of War" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ANGEL_OF_WAR">
+		<description>
+			<p>At 20th level, you are a living instrument of war.</p>
+			<ul><li>At the start of combat, you regain <strong>2 Doctrine Points</strong></li><li>Whenever you expend a Doctrine Point, roll a d6. On a 6, the point is not expended</li><li>You are immune to being charmed, frightened, or stunned</li></ul>
+		</description>
+		<sheet>
+			<description>At 20th level, you are a living instrument of war. At the start of combat, you regain 2 Doctrine Points Whenever you expend a Doctrine Point, roll a d6. On a 6, the point is not expended You are immune to being charmed, frightened, or stunned</description>
+		</sheet>
+	</element>
+	<element name="Doctrine Options" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_DOCTRINE_OPTIONS">
+		<description>
+			<p>You gain access to the following options when you have Doctrine Points available. Unless stated otherwise, you can use only one Doctrine option per turn.</p>
+			<h5 class="caption">TACTICAL SURGE</h5>
+			<p class="indent">When you hit with a weapon attack for 1 DP you apply disciplined follow-through to the strike. Choose one effect:</p>
+			<ul><li>The attack deals an additional <strong>1d8 damage</strong> of the weaponʼs type</li><li>The target must succeed on a Strength saving throw or be <strong>pushed 10 feet</strong></li><li>The targetʼs speed becomes <strong>0</strong> until the start of your next turn</li></ul>
+			<h5 class="caption">ARMOR LOCK</h5>
+			<p class="indent">When you take damage, for 1 DP, as a reaction, you brace and lock your armorʼs servos, reducing the damage by <strong>1d10 + your Constitution modifier</strong>.</p>
+			<h5 class="caption">CONTROLLED STRIKE</h5>
+			<p class="indent">When you miss with a weapon attack, if you use 2 DP, you reroll the attack roll and must use the new result.</p>
+			<h5 class="caption">TACTICAL REPOSITION</h5>
+			<p class="indent">As a bonus action by expending 1 DP, you move up to <strong>half your speed</strong>. This movement <strong>provokes opportunity attacks. However, the first opportunity attack</strong> made against you during this movement is made at <strong>disadvantage</strong></p>
+			<h5 class="caption">SUPPRESSIVE ADVANCE</h5>
+			<p class="indent">As an action expending 2 DP, you project overwhelming threat while advancing or holding ground. Choose one of the following areas originating from you:</p>
+			<ul><li>A <strong>20-foot cone</strong></li><li>A <strong>30-foot-long, 5-foot-wide line</strong></li></ul>
+			<p class="indent">Creatures of your choice in the area must make a Wisdom saving throw. <strong>On a failure:</strong></p>
+			<ul><li>Their speed is halved until the end of their next turn</li><li>They have disadvantage on the first attack roll they make before then</li></ul>
+			<h5 class="caption">OVERCOMMIT</h5>
+			<p class="indent">When you take the Attack action for 3 DP, you push beyond safe engagement limits.</p>
+			<ul><li>You make <strong>one additional weapon attack</strong></li><li>Until the start of your next turn, attack rolls against you have <strong>advantage</strong></li></ul>
+		</description>
+		<sheet>
+			<description>You gain access to the following options when you have Doctrine Points available. Unless stated otherwise, you can use only one Doctrine option per turn. Tactical Surge When you hit with a weapon attack for 1 DP you apply disciplined follow-through to the strike. Choose one effect: The attack deals an additional 1d8 damage of the weaponʼs type The target must succeed on a Strength saving throw or be pushed 10 feet The targetʼs speed becomes 0 until the start of your next turn Armor Lock When you take damage, for 1 DP, as a reaction, you brace and lock your armorʼs servos, reducing the damage by 1d10 + your Constitution modifier. Controlled Strike When you miss with a weapon attack, if you use 2 DP, you reroll the attack roll and must use the new result. Tactical Reposition As a bonus action by expending 1 DP, you move up to half your speed. This movement provokes opportunity attacks. However, the first opportunity attack made against you during this movement is made at disadvantage Suppressive Advance As an action expending 2 DP, you project overwhelming threat while advancing or holding ground. Choose one of the following areas originating from you: A 20-foot cone A 30-foot-long, 5-foot-wide line Creatures of your choice in the area must make a Wisdom saving throw. On a failure: Their speed is halved until the end of their next turn They have disadvantage on the first attack roll they make before then Overcommit When you take the Attack action for 3 DP, you push beyond safe engagement limits. You make one additional weapon attack Until the start of your next turn, attack rolls against you have advantage</description>
+		</sheet>
+	</element>
+	<element name="Ability Score Improvement" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ASI_4">
+		<compendium display="false" />
+		<supports>Improvement Option, Space Marine, 4</supports>
+		<requirements>ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT</requirements>
+		<description>
+			<p>You can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Level 4)" supports="Ability Score Improvement,Class" number="2" />
+		</rules>
+	</element>
+	<element name="Feat" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_FEAT_4">
+		<compendium display="false" />
+		<supports>Improvement Option, Space Marine, 4</supports>
+		<requirements>ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT,ID_INTERNAL_OPTION_ALLOW_FEATS</requirements>
+		<description>
+			<p>Select a feat of your choice.</p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select name="Feat (Level 4)" type="Feat" />
+		</rules>
+	</element>
+	<element name="Ability Score Improvement" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ASI_8">
+		<compendium display="false" />
+		<supports>Improvement Option, Space Marine, 8</supports>
+		<requirements>ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT</requirements>
+		<description>
+			<p>You can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Level 8)" supports="Ability Score Improvement,Class" number="2" />
+		</rules>
+	</element>
+	<element name="Feat" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_FEAT_8">
+		<compendium display="false" />
+		<supports>Improvement Option, Space Marine, 8</supports>
+		<requirements>ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT,ID_INTERNAL_OPTION_ALLOW_FEATS</requirements>
+		<description>
+			<p>Select a feat of your choice.</p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select name="Feat (Level 8)" type="Feat" />
+		</rules>
+	</element>
+	<element name="Ability Score Improvement" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ASI_12">
+		<compendium display="false" />
+		<supports>Improvement Option, Space Marine, 12</supports>
+		<requirements>ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT</requirements>
+		<description>
+			<p>You can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Level 12)" supports="Ability Score Improvement,Class" number="2" />
+		</rules>
+	</element>
+	<element name="Feat" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_FEAT_12">
+		<compendium display="false" />
+		<supports>Improvement Option, Space Marine, 12</supports>
+		<requirements>ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT,ID_INTERNAL_OPTION_ALLOW_FEATS</requirements>
+		<description>
+			<p>Select a feat of your choice.</p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select name="Feat (Level 12)" type="Feat" />
+		</rules>
+	</element>
+	<element name="Ability Score Improvement" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ASI_16">
+		<compendium display="false" />
+		<supports>Improvement Option, Space Marine, 16</supports>
+		<requirements>ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT</requirements>
+		<description>
+			<p>You can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Level 16)" supports="Ability Score Improvement,Class" number="2" />
+		</rules>
+	</element>
+	<element name="Feat" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_FEAT_16">
+		<compendium display="false" />
+		<supports>Improvement Option, Space Marine, 16</supports>
+		<requirements>ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT,ID_INTERNAL_OPTION_ALLOW_FEATS</requirements>
+		<description>
+			<p>Select a feat of your choice.</p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select name="Feat (Level 16)" type="Feat" />
+		</rules>
+	</element>
+	<element name="Ability Score Improvement" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ASI_19">
+		<compendium display="false" />
+		<supports>Improvement Option, Space Marine, 19</supports>
+		<requirements>ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT</requirements>
+		<description>
+			<p>You can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Level 19)" supports="Ability Score Improvement,Class" number="2" />
+		</rules>
+	</element>
+	<element name="Feat" type="Class Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_FEAT_19">
+		<compendium display="false" />
+		<supports>Improvement Option, Space Marine, 19</supports>
+		<requirements>ID_DUALINK_WH40K_CLASS_FEATURE_SPACE_MARINE_ABILITY_SCORE_IMPROVEMENT,ID_INTERNAL_OPTION_ALLOW_FEATS</requirements>
+		<description>
+			<p>Select a feat of your choice.</p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select name="Feat (Level 19)" type="Feat" />
+		</rules>
+	</element>
+</elements>

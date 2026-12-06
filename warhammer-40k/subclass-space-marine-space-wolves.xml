@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Space Marine Chapter: Space Wolves</name>
+		<update version="0.0.1">
+			<file name="subclass-space-marine-space-wolves.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-space-wolves.xml" />
+		</update>
+	</info>
+	<element name="Space Wolves" type="Archetype" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_SPACE_MARINE_SPACE_WOLVES">
+		<supports>Space Marine Chapter</supports>
+		<description>
+			<p><em>Space Marine Chapter</em></p>
+			<p>For Russ and the Allfather!</p>
+			<p class="indent">Space Wolves fight as predators, not soldiers. They read weakness, isolate prey, and pursue relentlessly. Their strength comes from instinct, speed, and savage coordination—once marked, a foe does not escape.</p>
+			<p class="indent">Primary Role: Hunter Duelist</p>
+			<p class="indent">Playstyle Tags: Marking, Momentum Scaling, Pursuit Pressure, Melee Control</p>
+			<p class="indent">Complexity: Medium</p>
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_HUNTERS_MARK" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_KILLERS_INSTINCT" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_RELENTLESS_PURSUIT" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_FERAL_INSTINCTS" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_PACK_TACTICS" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_ALPHA_OF_THE_PACK" />
+		</description>
+		<sheet display="false">
+			<description></description>
+		</sheet>
+		<rules>
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_HUNTERS_MARK" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_KILLERS_INSTINCT" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_RELENTLESS_PURSUIT" level="6" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_FERAL_INSTINCTS" level="10" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_PACK_TACTICS" level="14" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_ALPHA_OF_THE_PACK" level="18" />
+		</rules>
+	</element>
+	<element name="Hunterʼs Mark" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_HUNTERS_MARK">
+		<description>
+			<p>At 1st level you learn to single out prey and bring it down.</p>
+			<p class="indent">As a <strong>bonus action</strong>, you may mark one creature you can see within <strong>60 feet</strong> as your <strong>Prey</strong>.</p>
+			<ul><li>The mark lasts for <strong>1 minute</strong>, until the creature drops to 0 hit points, or until you mark a new creature</li><li>You can have only <strong>one Prey</strong> at a time</li></ul>
+			<p class="indent">While a creature is your Prey:</p>
+			<ul><li>You have advantage on <strong>Wisdom (Perception)</strong> and <strong>Wisdom (Survival)</strong> checks to track or locate it</li><li>Your movement speed increases by <strong>10 feet</strong> while moving toward your Prey</li><li>Once per turn, when you hit your Prey with a weapon attack, you deal additional damage equal to <strong>your proficiency bonus</strong></li></ul>
+			<p class="indent">In addition, when your Prey is reduced to 0 hit points, you immediately regain <strong>1 Doctrine Point</strong>.</p>
+			<p class="indent">Each time you hit your Prey on your turn, you gain 1 Hunt stack (max Proficiency Bonus +1). Hunt stacks reset if your Prey drops to 0 HP or if you end a turn without hitting it.</p>
+			<p class="indent">You may expend all Hunt stacks when you hit your Prey to:</p>
+			<ul><li>Deal damage per stack equal to your proficiency bonus. This attack will no longer grant you a Hunt Stack.</li><li>Knock it prone, unless they succeed on a Strength Saving Throw (DC = 8 + Proficiency + Wisdom) (2 stacks).</li><li>Force it to make a Constitution save or be frightened until the end of next turn (3 stacks).</li></ul>
+		</description>
+		<sheet>
+			<description>At 1st level you learn to single out prey and bring it down. As a bonus action, you may mark one creature you can see within 60 feet as your Prey. The mark lasts for 1 minute, until the creature drops to 0 hit points, or until you mark a new creature You can have only one Prey at a time While a creature is your Prey: You have advantage on Wisdom (Perception) and Wisdom (Survival) checks to track or locate it Your movement speed increases by 10 feet while moving toward your Prey Once per turn, when you hit your Prey with a weapon attack, you deal additional damage equal to your proficiency bonus In addition, when your Prey is reduced to 0 hit points, you immediately regain 1 Doctrine Point. Each time you hit your Prey on your turn, you gain 1 Hunt stack (max Proficiency Bonus +1). Hunt stacks reset if your Prey drops to 0 HP or if you end a turn without hitting it. You may expend all Hunt stacks when you hit your Prey to: Deal damage per stack equal to your proficiency bonus. This attack will no longer grant you a Hunt Stack. Knock it prone, unless they succeed on a Strength Saving Throw (DC = 8 + Proficiency + Wisdom) (2 stacks). Force it to make a Constitution save or be frightened until the end of next turn (3 stacks). Save DC: {{hunt save dc}}.</description>
+		</sheet>
+		<rules>
+			<stat name="hunt save dc" value="8" />
+			<stat name="hunt save dc" value="proficiency" />
+			<stat name="hunt save dc" value="wisdom:modifier" bonus="hunt save dc ability" />
+		</rules>
+	</element>
+	<element name="Killerʼs Instinct" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_KILLERS_INSTINCT">
+		<description>
+			<p>Also at 1st level you gain a Killerʼs Instinct. When you expend 3 Hunt stacks on an attack, you gain advantage on the next weapon attack you make against your Prey before the end of your next turn.</p>
+			<p class="indent">If this attack hits, you gain 1 Doctrine Point.</p>
+		</description>
+		<sheet>
+			<description>Also at 1st level you gain a Killerʼs Instinct. When you expend 3 Hunt stacks on an attack, you gain advantage on the next weapon attack you make against your Prey before the end of your next turn. If this attack hits, you gain 1 Doctrine Point.</description>
+		</sheet>
+	</element>
+	<element name="Relentless Pursuit" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_RELENTLESS_PURSUIT">
+		<description>
+			<p>You do not allow prey to disengage or escape. At 6th level, while a creature is your Prey:</p>
+			<ul><li>Opportunity attacks you make against it are made <strong>with advantage</strong></li><li>If your Prey moves out of your reach, you may move up to <strong>10 feet</strong> as part of the same reaction, following it</li></ul>
+			<p class="indent">In addition, when your Prey ends its turn farther than 30 feet from you, you may expend <strong>1 Doctrine Point</strong> to immediately move up to <strong>half your speed</strong> toward it (no action required).</p>
+			<p class="indent">If two or more allies are adjacent to your Prey, your Hunt stacks do not reset unless you do not hit it for 2 consecutive turns.</p>
+		</description>
+		<sheet>
+			<description>You do not allow prey to disengage or escape. At 6th level, while a creature is your Prey: Opportunity attacks you make against it are made with advantage If your Prey moves out of your reach, you may move up to 10 feet as part of the same reaction, following it In addition, when your Prey ends its turn farther than 30 feet from you, you may expend 1 Doctrine Point to immediately move up to half your speed toward it (no action required). If two or more allies are adjacent to your Prey, your Hunt stacks do not reset unless you do not hit it for 2 consecutive turns.</description>
+		</sheet>
+	</element>
+	<element name="Feral Instincts" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_FERAL_INSTINCTS">
+		<description>
+			<p>Your battle instincts override hesitation. At 10th level you gain the following features:</p>
+			<ul><li>You have <strong>advantage on initiative rolls</strong></li><li>On the <strong>first round of combat</strong>, you have advantage on melee attacks</li><li>If you move at least <strong>15 feet</strong> toward a hostile creature on your turn, opportunity attacks against you are made at <strong>disadvantage</strong> until the end of that turn</li></ul>
+			<p class="indent">In addition, when you roll initiative, you may immediately move up to half your speed toward a hostile creature you can see.</p>
+		</description>
+		<sheet>
+			<description>Your battle instincts override hesitation. At 10th level you gain the following features: You have advantage on initiative rolls On the first round of combat, you have advantage on melee attacks If you move at least 15 feet toward a hostile creature on your turn, opportunity attacks against you are made at disadvantage until the end of that turn In addition, when you roll initiative, you may immediately move up to half your speed toward a hostile creature you can see.</description>
+		</sheet>
+	</element>
+	<element name="Pack Tactics" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_PACK_TACTICS">
+		<description>
+			<p>Space Wolves are never truly alone.</p>
+			<p class="indent">At 14th level, while you are within <strong>5 feet of at least one ally</strong>, and your Prey is also within 5 feet of you or that ally:</p>
+			<ul><li>You have advantage on melee attack rolls against your Prey</li><li>When you hit your Prey, one ally within 5 feet of it may use their reaction to move <strong>5 feet</strong> or make a <strong>single weapon attack</strong></li></ul>
+			<p class="indent">In addition, when you mark a new Prey, you may choose one ally. That ally also benefits from the movement speed bonus toward the Prey.</p>
+		</description>
+		<sheet>
+			<description>Space Wolves are never truly alone. At 14th level, while you are within 5 feet of at least one ally, and your Prey is also within 5 feet of you or that ally: You have advantage on melee attack rolls against your Prey When you hit your Prey, one ally within 5 feet of it may use their reaction to move 5 feet or make a single weapon attack In addition, when you mark a new Prey, you may choose one ally. That ally also benefits from the movement speed bonus toward the Prey.</description>
+		</sheet>
+	</element>
+	<element name="Alpha of the Pack" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SPACE_WOLVES_ALPHA_OF_THE_PACK">
+		<description>
+			<p>You are no longer just a hunter, you are the packʼs axis. Starting at 18th level, at the start of combat, you may immediately mark a creature you can see as your Prey (no action required).</p>
+			<p class="indent">While your Prey is alive:</p>
+			<ul><li>You and allies within <strong>10 feet</strong> of you gain a <strong>+2 bonus to damage rolls</strong> against it</li><li>Your movement speed cannot be reduced below <strong>half</strong> while moving toward your Prey</li><li>When your Prey is reduced to 0 hit points, you and allies within 10 feet may immediately move up to <strong>half your speed</strong> without provoking opportunity attacks</li></ul>
+			<p class="indent">Once per long rest, when you would be reduced to 0 hit points while your Prey is alive, you instead drop to <strong>1 hit point</strong> and may immediately move up to your speed toward your Prey and make one weapon attack.</p>
+		</description>
+		<sheet usage="{{alpha of the pack:count}}/Long Rest">
+			<description>You are no longer just a hunter, you are the packʼs axis. Starting at 18th level, at the start of combat, you may immediately mark a creature you can see as your Prey (no action required). While your Prey is alive: You and allies within 10 feet of you gain a +2 bonus to damage rolls against it Your movement speed cannot be reduced below half while moving toward your Prey When your Prey is reduced to 0 hit points, you and allies within 10 feet may immediately move up to half your speed without provoking opportunity attacks Once per long rest, when you would be reduced to 0 hit points while your Prey is alive, you instead drop to 1 hit point and may immediately move up to your speed toward your Prey and make one weapon attack.</description>
+		</sheet>
+		<rules>
+			<stat name="alpha of the pack:count" value="1" />
+		</rules>
+	</element>
+</elements>

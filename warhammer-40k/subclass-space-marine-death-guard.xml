@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Space Marine Chapter: Death Guard</name>
+		<update version="0.0.1">
+			<file name="subclass-space-marine-death-guard.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-death-guard.xml" />
+		</update>
+	</info>
+	<element name="Death Guard" type="Archetype" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_SPACE_MARINE_DEATH_GUARD">
+		<supports>Space Marine Chapter</supports>
+		<description>
+			<p><em>Space Marine Chapter</em></p>
+			<p>Embrace the gifts of Nurgle!</p>
+			<p class="indent">Death Guard do not surge forward in fury. They advance like a spreading plague: slow, suffocating, and impossible to purge. Where other Chaos Legions escalate through violence, Death Guard escalate through inevitability.</p>
+			<p class="indent">Primary Role: Attrition Tank</p>
+			<p class="indent">Playstyle Tags: Passive Damage Aura, Debuff Pressure, Durability Scaling, Battlefield Corruption</p>
+			<p class="indent">Complexity: Medium</p>
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_CHAOS_CHAPTER_RULES" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_AURA_OF_CONTAGION" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_INEXORABLE_ADVANCE" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_BLESSED_ROT" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_UNCLEAN_RESILIENCE" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_HARBINGER_OF_DECAY" />
+		</description>
+		<sheet display="false">
+			<description></description>
+		</sheet>
+		<rules>
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_CHAOS_CHAPTER_RULES" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_AURA_OF_CONTAGION" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_INEXORABLE_ADVANCE" level="6" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_BLESSED_ROT" level="10" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_UNCLEAN_RESILIENCE" level="14" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_HARBINGER_OF_DECAY" level="18" />
+		</rules>
+	</element>
+	<element name="Chaos Chapter Rules" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_CHAOS_CHAPTER_RULES">
+		<description>
+			<h5 class="caption">RAGE POINTS (RP)</h5>
+			<p class="indent">All Chaos Space Marine Chapters replace <strong>Doctrine Points (DP)</strong> with <strong>Rage Points (RP)</strong>.</p>
+			<h5 class="caption">RAGE POINTS</h5>
+			<h5 class="caption">MAXIMUM RAGE</h5>
+			<p class="indent">You have a maximum number of Rage Points equal to:</p>
+			<ul><li>Proficiency Bonus + Constitution modifier (minimum 2)</li></ul>
+			<h5 class="caption">GAINING RAGE</h5>
+			<p class="indent">You gain Rage Points when:</p>
+			<ul><li>You reduce a creature to 0 hit points (1 RP)</li><li>You take damage from a hostile creature (1 RP, once per round)</li><li>You begin your turn with a hostile creature within 5 feet of you (1 RP)</li></ul>
+			<p class="indent">Chaos feeds on violence, not precision.</p>
+			<h5 class="caption">LOSING RAGE</h5>
+			<p class="indent">At the end of your turn:</p>
+			<ul><li>If you did not deal damage to a hostile creature, you lose 1 RP.</li><li>If no hostile creatures are visible to you, you lose 2 RP.</li></ul>
+			<p class="indent">Rage decays without conflict.</p>
+			<h5 class="caption">UNIVERSAL CHAOS OPTIONS</h5>
+			<h5 class="caption">BLOOD SURGE (1 RP)</h5>
+			<p class="indent">When you hit with a weapon attack:</p>
+			<ul><li>Add 1d8 damage.</li><li>If you are below half your hit points, increase this to 1d10.</li></ul>
+			<h5 class="caption">BRUTAL ADVANCE (1 RP)</h5>
+			<p class="indent">After hitting a creature:</p>
+			<ul><li>You may move up to 10 feet toward another hostile creature.</li><li>This movement may provoke opportunity attacks.</li></ul>
+			<h5 class="caption">IGNORE PAIN (1 RP, REACTION)</h5>
+			<p class="indent">When you take damage:</p>
+			<ul><li>Reduce the damage by 1d10 + Constitution modifier.</li><li>You cannot take reactions until the start of your next turn.</li></ul>
+			<h5 class="caption">FRENZIED ASSAULT (2 RP)</h5>
+			<p class="indent">When you take the Attack action:</p>
+			<ul><li>Make one additional weapon attack.</li><li>Until the start of your next turn, attack rolls against you have advantage.</li></ul>
+			<h5 class="caption">SAVAGE BREAK (1 RP)</h5>
+			<p class="indent">When you hit a creature with a melee attack:</p>
+			<ul><li>The target must succeed on a Strength saving throw or be knocked prone.</li><li>If the target is already prone, it takes additional damage equal to your proficiency bonus.</li></ul>
+			<h5 class="caption">GORE-FUELED VIGOR (1 RP)</h5>
+			<p class="indent">When you reduce a creature to 0 hit points:</p>
+			<ul><li>Gain temporary hit points equal to your proficiency bonus.</li><li>Immediately gain 1 RP (this stacks with the normal RP gain).</li></ul>
+			<h5 class="caption">RECKLESS MOMENTUM (2 RP)</h5>
+			<p class="indent">When you move at least 15 feet toward a hostile creature:</p>
+			<ul><li>Your next melee attack deals additional damage equal to your proficiency bonus.</li><li>Attack rolls against you have advantage until the start of your next turn.</li></ul>
+			<h5 class="caption">RAGE ESCALATION</h5>
+			<p class="indent">Chaos begins accelerating. At Level 7:</p>
+			<ul><li>Blood Surge becomes <strong>1d10</strong></li><li>Ignore Pain becomes <strong>2d10 + Con</strong></li><li>When you reduce a creature to 0 HP, you may move 10 feet (no action)</li><li>If you begin your turn with 3+ RP, your speed increases by 10 feet</li></ul>
+			<h5 class="caption">RAGE ESCALATION II</h5>
+			<p class="indent">Chaos turns into sustained pressure. At Level 13:</p>
+			<ul><li>Frenzied Assault grants <strong>two additional attacks</strong></li><li>Savage Break can be used <strong>once per turn without spending RP</strong></li><li>Gore-Fueled Vigor grants temp HP equal to <strong>2 × PB</strong></li><li>If you begin your turn with 4+ RP, you gain advantage on Strength saves</li></ul>
+			<h5 class="caption">RAGE APOTHEOSIS</h5>
+			<p class="indent">Chaos becomes unstable mythic force. At Level 17:</p>
+			<ul><li>Once per short rest, when you would drop to 0 hit points while you have Rage Points, you drop to 1 hit point instead.</li><li>Blood Surge can be used once per turn without RP.</li><li>When you spend 3+ RP in a single turn, you gain resistance to B/P/S until your next turn.</li><li>If you begin your turn at maximum RP, you regain 1 RP at end of turn if you dealt damage.</li></ul>
+		</description>
+		<sheet>
+			<description>Rage Points (RP) All Chaos Space Marine Chapters replace Doctrine Points (DP) with Rage Points (RP). Rage Points Maximum Rage You have a maximum number of Rage Points equal to: Proficiency Bonus + Constitution modifier (minimum 2) Gaining Rage You gain Rage Points when: You reduce a creature to 0 hit points (1 RP) You take damage from a hostile creature (1 RP, once per round) You begin your turn with a hostile creature within 5 feet of you (1 RP) Chaos feeds on violence, not precision. Losing Rage At the end of your turn: If you did not deal damage to a hostile creature, you lose 1 RP. If no hostile creatures are visible to you, you lose 2 RP. Rage decays without conflict. Universal Chaos Options Blood Surge (1 RP) When you hit with a weapon attack: Add 1d8 damage. If you are below half your hit points, increase this to 1d10. Brutal Advance (1 RP) After hitting a creature: You may move up to 10 feet toward another hostile creature. This movement may provoke opportunity attacks. Ignore Pain (1 RP, Reaction) When you take damage: Reduce the damage by 1d10 + Constitution modifier. You cannot take reactions until the start of your next turn. Frenzied Assault (2 RP) When you take the Attack action: Make one additional weapon attack. Until the start of your next turn, attack rolls against you have advantage. Savage Break (1 RP) When you hit a creature with a melee attack: The target must succeed on a Strength saving throw or be knocked prone. If the target is already prone, it takes additional damage equal to your proficiency bonus. Gore-Fueled Vigor (1 RP) When you reduce a creature to 0 hit points: Gain temporary hit points equal to your proficiency bonus. Immediately gain 1 RP (this stacks with the normal RP gain). Reckless Momentum (2 RP) When you move at least 15 feet toward a hostile creature: Your next melee attack deals additional damage equal to your proficiency bonus. Attack rolls against you have advantage until the start of your next turn. Rage Escalation Chaos begins accelerating. At Level 7: Blood Surge becomes 1d10 Ignore Pain becomes 2d10 + Con When you reduce a creature to 0 HP, you may move 10 feet (no action) If you begin your turn with 3+ RP, your speed increases by 10 feet Rage Escalation II Chaos turns into sustained pressure. At Level 13: Frenzied Assault grants two additional attacks Savage Break can be used once per turn without spending RP Gore-Fueled Vigor grants temp HP equal to 2 × PB If you begin your turn with 4+ RP, you gain advantage on Strength saves Rage Apotheosis Chaos becomes unstable mythic force. At Level 17: Once per short rest, when you would drop to 0 hit points while you have Rage Points, you drop to 1 hit point instead. Blood Surge can be used once per turn without RP. When you spend 3+ RP in a single turn, you gain resistance to B/P/S until your next turn. If you begin your turn at maximum RP, you regain 1 RP at end of turn if you dealt damage.</description>
+		</sheet>
+	</element>
+	<element name="Aura of Contagion" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_AURA_OF_CONTAGION">
+		<description>
+			<p>Starting at 1st level, you carry the rot of Nurgle into every engagement. Some of your Death Guard features require a saving throw. Your Contagion save DC equals 8 + your proficiency bonus + your Constitution modifier.</p>
+			<p class="indent">You gain the following benefits:</p>
+			<ul><li>A hostile creature that starts its turn within 5 feet of you has its speed reduced by 10 feet until the end of that turn.</li><li>When a creature hits you with a melee attack, it takes necrotic damage equal to your proficiency bonus.</li></ul>
+			<p class="indent">In addition, once you gain Rage Points at 2nd level, when you use Ignore Pain, you regain hit points equal to your Constitution modifier.</p>
+		</description>
+		<sheet>
+			<description>Starting at 1st level, you carry the rot of Nurgle into every engagement. Some of your Death Guard features require a saving throw. Your Contagion save DC equals 8 + your proficiency bonus + your Constitution modifier. You gain the following benefits: A hostile creature that starts its turn within 5 feet of you has its speed reduced by 10 feet until the end of that turn. When a creature hits you with a melee attack, it takes necrotic damage equal to your proficiency bonus. In addition, once you gain Rage Points at 2nd level, when you use Ignore Pain, you regain hit points equal to your Constitution modifier. Save DC: {{contagion save dc}}.</description>
+		</sheet>
+		<rules>
+			<stat name="contagion save dc" value="8" />
+			<stat name="contagion save dc" value="proficiency" />
+			<stat name="contagion save dc" value="constitution:modifier" bonus="contagion save dc ability" />
+		</rules>
+	</element>
+	<element name="Inexorable Advance" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_INEXORABLE_ADVANCE">
+		<description>
+			<p>Starting at 6th level, you do not rush. You arrive. While you have 3 or more Rage Points:</p>
+			<ul><li>Your speed cannot be reduced below 20 feet.</li><li>You have advantage on saving throws against being knocked prone, restrained, or moved against your will.</li><li>When you move at least 10 feet toward a hostile creature, difficult terrain does not cost extra movement.</li></ul>
+			<p class="indent">In addition:</p>
+			<ul><li>When you reduce a creature to 0 hit points, you may force one creature within 10 feet of it to make a Constitution saving throw against your Contagion save DC. On a failed save, it has disadvantage on its next attack roll.</li><li>Once per turn, when your Rage Points increase to 4 or more, you may force one creature you can see within 10 feet of you to make a Constitution saving throw against your Contagion save DC. On a failed save, it is poisoned until the end of its next turn.</li></ul>
+		</description>
+		<sheet>
+			<description>Starting at 6th level, you do not rush. You arrive. While you have 3 or more Rage Points: Your speed cannot be reduced below 20 feet. You have advantage on saving throws against being knocked prone, restrained, or moved against your will. When you move at least 10 feet toward a hostile creature, difficult terrain does not cost extra movement. In addition: When you reduce a creature to 0 hit points, you may force one creature within 10 feet of it to make a Constitution saving throw against your Contagion save DC. On a failed save, it has disadvantage on its next attack roll. Once per turn, when your Rage Points increase to 4 or more, you may force one creature you can see within 10 feet of you to make a Constitution saving throw against your Contagion save DC. On a failed save, it is poisoned until the end of its next turn.</description>
+		</sheet>
+	</element>
+	<element name="Blessed Rot" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_BLESSED_ROT">
+		<description>
+			<p>Starting at 10th level, your presence weakens enemies over time. When a hostile creature starts its turn within 5 feet of you and you have at least 2 Rage Points:</p>
+			<ul><li>It takes necrotic damage equal to your proficiency bonus.</li><li>Its hit point maximum is reduced by the same amount until it finishes a long rest.</li></ul>
+			<p class="indent">This reduction cannot reduce a creature below half its normal maximum.</p>
+			<p class="indent">Additionally:</p>
+			<ul><li>When you spend Rage Points, you may choose to regain 1 hit point per Rage Point spent.</li></ul>
+		</description>
+		<sheet>
+			<description>Starting at 10th level, your presence weakens enemies over time. When a hostile creature starts its turn within 5 feet of you and you have at least 2 Rage Points: It takes necrotic damage equal to your proficiency bonus. Its hit point maximum is reduced by the same amount until it finishes a long rest. This reduction cannot reduce a creature below half its normal maximum. Additionally: When you spend Rage Points, you may choose to regain 1 hit point per Rage Point spent.</description>
+		</sheet>
+	</element>
+	<element name="Unclean Resilience" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_UNCLEAN_RESILIENCE">
+		<description>
+			<p>Starting at 14th level, your body no longer responds normally to injury. While you have 4 or more Rage Points:</p>
+			<ul><li>You have resistance to necrotic damage and immunity to poison damage and the poisoned condition.</li><li>When you take damage, you may reduce it by your proficiency bonus (once per turn).</li></ul>
+		</description>
+		<sheet>
+			<description>Starting at 14th level, your body no longer responds normally to injury. While you have 4 or more Rage Points: You have resistance to necrotic damage and immunity to poison damage and the poisoned condition. When you take damage, you may reduce it by your proficiency bonus (once per turn).</description>
+		</sheet>
+	</element>
+	<element name="Harbinger of Decay" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_DEATH_GUARD_HARBINGER_OF_DECAY">
+		<description>
+			<p>Starting at 18th level, you are an epicenter of corruption. At the start of combat, you gain 2 Rage Points. While you have 5 or more Rage Points:</p>
+			<ul><li>Hostile creatures within 10 feet of you have disadvantage on Constitution saving throws.</li><li>When a hostile creature within 10 feet of you drops to 0 hit points, you regain 1 Rage Point.</li><li>You regain hit points equal to your proficiency bonus at the start of your turn.</li></ul>
+			<p class="indent">In addition, once per long rest, when you would be reduced to 0 hit points, you instead drop to 1 hit point and immediately regain Rage Points equal to your proficiency bonus.</p>
+		</description>
+		<sheet usage="{{harbinger of decay:count}}/Long Rest">
+			<description>Starting at 18th level, you are an epicenter of corruption. At the start of combat, you gain 2 Rage Points. While you have 5 or more Rage Points: Hostile creatures within 10 feet of you have disadvantage on Constitution saving throws. When a hostile creature within 10 feet of you drops to 0 hit points, you regain 1 Rage Point. You regain hit points equal to your proficiency bonus at the start of your turn. In addition, once per long rest, when you would be reduced to 0 hit points, you instead drop to 1 hit point and immediately regain Rage Points equal to your proficiency bonus.</description>
+		</sheet>
+		<rules>
+			<stat name="harbinger of decay:count" value="1" />
+		</rules>
+	</element>
+</elements>

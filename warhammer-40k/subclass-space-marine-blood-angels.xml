@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Space Marine Chapter: Blood Angels</name>
+		<update version="0.0.1">
+			<file name="subclass-space-marine-blood-angels.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-blood-angels.xml" />
+		</update>
+	</info>
+	<element name="Blood Angels" type="Archetype" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_SPACE_MARINE_BLOOD_ANGELS">
+		<supports>Space Marine Chapter</supports>
+		<description>
+			<p><em>Space Marine Chapter</em></p>
+			<p>For the Emperor and Sanguinius! Death! DEATH!</p>
+			<p class="indent">Blood Angels fight with terrifying speed and ferocity, but their strength is bought with blood and restraint constantly at risk. Each moment of unleashed fury pulls them closer to the Black Rage.</p>
+			<p class="indent">Primary Role: Assault Striker</p>
+			<p class="indent">Playstyle Tags: Momentum, Risk–Reward, Burst Damage, Aggression Scaling</p>
+			<p class="indent">Complexity: Medium</p>
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_RED_THIRST" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_SAVAGE_MOMENTUM" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_ANGELIC_ASSAULT" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_BLACK_RAGE" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_ANGEL_OF_SLAUGHTER" />
+		</description>
+		<sheet display="false">
+			<description></description>
+		</sheet>
+		<rules>
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_RED_THIRST" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_SAVAGE_MOMENTUM" level="6" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_ANGELIC_ASSAULT" level="10" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_BLACK_RAGE" level="14" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_ANGEL_OF_SLAUGHTER" level="18" />
+		</rules>
+	</element>
+	<element name="Red Thirst" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_RED_THIRST">
+		<description>
+			<p>At 1st level, your Chapterʼs curse manifests as volatile, escalating aggression. You gain access to <strong>Fury</strong> and <strong>Blood Backlash</strong>, as described below.</p>
+			<p class="indent">In addition, while you have Fury:</p>
+			<ul><li>You cannot take the <strong>Dodge</strong> action</li><li>You have disadvantage on <strong>Wisdom (Insight)</strong> checks</li></ul>
+			<h5 class="caption">FURY</h5>
+			<p class="indent">You gain <strong>Fury</strong> under the following conditions:</p>
+			<ul><li>When you hit a creature with a melee weapon attack on your turn, you gain <strong>1 Fury</strong></li><li>When you reduce a creature to 0 hit points, you gain <strong>1 Fury</strong></li></ul>
+			<p class="indent">You can have a maximum number of Fury equal to <strong>your proficiency bonus</strong>.</p>
+			<h5 class="caption">MAINTAINING FURY</h5>
+			<p class="indent">At the <strong>end of each of your turns</strong>, if you have Fury, you must hit a hostile creature with a melee attack this turn.</p>
+			<p class="indent">If you do not, you immediately <strong>lose all Fury</strong> and suffer the effects of <strong>Blood Backlash</strong> (see below).</p>
+			<h5 class="caption">BLOOD BACKLASH</h5>
+			<p class="indent">When you lose all Fury unwillingly, you suffer the Red Thirstʼs backlash:</p>
+			<ul><li>You take <strong>psychic damage equal to twice your proficiency bonus</strong></li><li>You have disadvantage on your <strong>next attack roll</strong> before the end of your next turn</li></ul>
+			<p class="indent">This damage <strong>cannot be reduced or prevented</strong>.</p>
+			<h5 class="caption">FURY BENEFITS</h5>
+			<p class="indent">While you have at least 1 Fury:</p>
+			<ul><li>Your movement speed increases by <strong>10 feet</strong></li><li>You have advantage on your <strong>first melee attack</strong> each turn</li><li>Your melee attacks deal additional damage equal to your Fury.</li></ul>
+		</description>
+		<sheet>
+			<description>At 1st level, your Chapterʼs curse manifests as volatile, escalating aggression. You gain access to Fury and Blood Backlash, as described below. In addition, while you have Fury: You cannot take the Dodge action You have disadvantage on Wisdom (Insight) checks Fury You gain Fury under the following conditions: When you hit a creature with a melee weapon attack on your turn, you gain 1 Fury When you reduce a creature to 0 hit points, you gain 1 Fury You can have a maximum number of Fury equal to your proficiency bonus. Maintaining Fury At the end of each of your turns, if you have Fury, you must hit a hostile creature with a melee attack this turn. If you do not, you immediately lose all Fury and suffer the effects of Blood Backlash (see below). Blood Backlash When you lose all Fury unwillingly, you suffer the Red Thirstʼs backlash: You take psychic damage equal to twice your proficiency bonus You have disadvantage on your next attack roll before the end of your next turn This damage cannot be reduced or prevented. Fury Benefits While you have at least 1 Fury: Your movement speed increases by 10 feet You have advantage on your first melee attack each turn Your melee attacks deal additional damage equal to your Fury.</description>
+		</sheet>
+	</element>
+	<element name="Savage Momentum" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_SAVAGE_MOMENTUM">
+		<description>
+			<p>At 6th level, your fury fuels motion, but failure is painful. While you have Fury:</p>
+			<ul><li>When you use <strong>Overcommit</strong>, you may spend <strong>1 Fury</strong> to ignore the advantage granted to attacks against you</li><li>When you hit a creature with a melee attack, you may move <strong>5 feet</strong> without provoking opportunity attacks</li></ul>
+			<p class="indent">In addition:</p>
+			<ul><li>When you suffer <strong>Blood Backlash</strong> less than 3 rounds after using <strong>Overcomit</strong>, hostile creatures have advantage on attack rolls against you until the start of your next turn</li></ul>
+		</description>
+		<sheet>
+			<description>At 6th level, your fury fuels motion, but failure is painful. While you have Fury: When you use Overcommit, you may spend 1 Fury to ignore the advantage granted to attacks against you When you hit a creature with a melee attack, you may move 5 feet without provoking opportunity attacks In addition: When you suffer Blood Backlash less than 3 rounds after using Overcomit, hostile creatures have advantage on attack rolls against you until the start of your next turn</description>
+		</sheet>
+	</element>
+	<element name="Angelic Assault" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_ANGELIC_ASSAULT">
+		<description>
+			<p>At 10th level, once per turn, when you hit a creature with a melee weapon attack while you have Fury, choose one effect:</p>
+			<ul><li><strong>Sundering Blow:</strong> Deal additional damage equal to <strong>your Fury</strong></li><li><strong>Driving Impact:</strong> The target must succeed on a Strength saving throw or be <strong>knocked prone</strong></li><li><strong>Relentless Pursuit:</strong> Move up to <strong>half your speed</strong> toward another hostile creature you can see</li></ul>
+		</description>
+		<sheet>
+			<description>At 10th level, once per turn, when you hit a creature with a melee weapon attack while you have Fury, choose one effect: Sundering Blow: Deal additional damage equal to your Fury Driving Impact: The target must succeed on a Strength saving throw or be knocked prone Relentless Pursuit: Move up to half your speed toward another hostile creature you can see</description>
+		</sheet>
+	</element>
+	<element name="Black Rage" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_BLACK_RAGE">
+		<description>
+			<p>At 14th level, you can enter a state of Black Rage. When you have <strong>maximum Fury</strong>, you may enter Black Rage as a bonus action. The state lasts for 1 minute or until you are incapacitated. While in Black Rage:</p>
+			<ul><li>You gain resistance to all damage except psychic</li><li>Your melee weapon attacks deal additional damage equal to <strong>your proficiency bonus</strong></li><li>You must move toward the nearest hostile creature you can see each turn if possible</li><li>You cannot take the Disengage action</li><li>You have disadvantage on all saving throws against charm and fear</li></ul>
+			<p class="indent">When Black Rage ends:</p>
+			<ul><li>You immediately lose all Fury</li><li>You gain <strong>one level of exhaustion</strong></li><li>You automatically suffer <strong>Blood Backlash</strong>, ignoring immunity or resistance</li></ul>
+			<p class="indent">You may enter Black Rage <strong>once per long rest</strong>.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{black rage:count}}/Long Rest">
+			<description>At 14th level, you can enter a state of Black Rage. When you have maximum Fury, you may enter Black Rage as a bonus action. The state lasts for 1 minute or until you are incapacitated. While in Black Rage: You gain resistance to all damage except psychic Your melee weapon attacks deal additional damage equal to your proficiency bonus You must move toward the nearest hostile creature you can see each turn if possible You cannot take the Disengage action You have disadvantage on all saving throws against charm and fear When Black Rage ends: You immediately lose all Fury You gain one level of exhaustion You automatically suffer Blood Backlash, ignoring immunity or resistance You may enter Black Rage once per long rest.</description>
+		</sheet>
+		<rules>
+			<stat name="black rage:count" value="1" />
+		</rules>
+	</element>
+	<element name="Angel of Slaughter" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLOOD_ANGELS_ANGEL_OF_SLAUGHTER">
+		<description>
+			<p>At 18th level, the Blood Angel is barely contained. While you have Fury you gain the following benefits:</p>
+			<ul><li>At the start of your turn, you regain <strong>1 Doctrine Point</strong></li><li>When you reduce a creature to 0 hit points, you may immediately make <strong>one melee weapon attack</strong> as a reaction</li></ul>
+			<p class="indent">In addition, once per combat:</p>
+			<p class="indent">When you would be reduced to 0 hit points while you have Fury, you may instead drop to <strong>1 hit point</strong>, retain all Fury, and immediately enter <strong>Black Rage</strong> (no action required). After this combat ends, you gain <strong>one level of exhaustion</strong>, even if Black Rage did not end naturally.</p>
+		</description>
+		<sheet>
+			<description>At 18th level, the Blood Angel is barely contained. While you have Fury you gain the following benefits: At the start of your turn, you regain 1 Doctrine Point When you reduce a creature to 0 hit points, you may immediately make one melee weapon attack as a reaction In addition, once per combat: When you would be reduced to 0 hit points while you have Fury, you may instead drop to 1 hit point, retain all Fury, and immediately enter Black Rage (no action required). After this combat ends, you gain one level of exhaustion, even if Black Rage did not end naturally.</description>
+		</sheet>
+	</element>
+</elements>

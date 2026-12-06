@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Space Marine Chapter: Grey Knights</name>
+		<update version="0.0.1">
+			<file name="subclass-space-marine-grey-knights.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-grey-knights.xml" />
+		</update>
+	</info>
+	<element name="Grey Knights" type="Archetype" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_SPACE_MARINE_GREY_KNIGHTS">
+		<supports>Space Marine Chapter</supports>
+		<description>
+			<p><em>Space Marine Chapter</em></p>
+			<p>We are the Hammer.</p>
+			<p class="indent">Grey Knights are psychic warriors forged to confront the horrors of the warp. Their minds are fortified through relentless discipline, their armor inscribed with protective wards, and their weapons attuned to the destruction of daemons. They channel psychic power through blade and thought alike, striking from unexpected quarters and banishing entities that have no place in the mortal world.</p>
+			<p class="indent"><strong>Primary Role:</strong> Psychic Martial Combatant</p>
+			<p class="indent"><strong>Playstyle Tags:</strong> Psychic Armament, Protective Wards, Teleportation, Anti-Daemon Control</p>
+			<p class="indent"><strong>Complexity:</strong> High</p>
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_SANCTIFIED_PSYKER" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_PSYCHIC_ARMAMENT" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_AEGIS_OF_TITAN" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_NEMESIS_DISCIPLINE" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_PURITY_INCARNATE" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_GRAND_MASTER_OF_TITAN" />
+		</description>
+		<sheet display="false">
+			<description></description>
+		</sheet>
+		<rules>
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_SANCTIFIED_PSYKER" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_PSYCHIC_ARMAMENT" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_AEGIS_OF_TITAN" level="6" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_NEMESIS_DISCIPLINE" level="10" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_PURITY_INCARNATE" level="14" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_GRAND_MASTER_OF_TITAN" level="18" />
+		</rules>
+	</element>
+	<element name="Sanctified Psyker" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_SANCTIFIED_PSYKER">
+		<description>
+			<p>At 1st level, your psychic training allows you to cast Grey Knights spells. Your powers support your martial discipline, providing protection, mobility, and the means to confront supernatural threats.</p>
+			<h5 class="caption">SPELLCASTING ABILITY</h5>
+			<p class="indent">Intelligence is your spellcasting ability for your Grey Knights spells. You use your Intelligence whenever a spell refers to your spellcasting ability.</p>
+			<p class="indent">You also use your Intelligence modifier when setting the saving throw DC for a Grey Knights spell you cast and when making an attack roll with one.</p>
+			<p class="indent"><strong>Spell save DC = 8 + your proficiency bonus + your Intelligence modifier</strong></p>
+			<p class="indent"><strong>Spell attack modifier = your proficiency bonus + your Intelligence modifier</strong></p>
+			<h5 class="caption">CANTRIPS</h5>
+			<p class="indent">You know two cantrips of your choice from the Grey Knights spell list. You learn one additional Grey Knights cantrip of your choice at 10th level.</p>
+			<h5 class="caption">SPELL SLOTS</h5>
+			<p class="indent">The Grey Knights Spellcasting table shows how many spell slots you have to cast your Grey Knights spells of 1st level and higher.</p>
+			<p class="indent">To cast one of these spells, you must expend a slot of the spellʼs level or higher. You regain all expended spell slots when you finish a long rest.</p>
+			<h5 class="caption">SPELLS KNOWN OF 1ST LEVEL AND HIGHER</h5>
+			<p class="indent">You know three 1st-level spells of your choice from the Grey Knights spell list.</p>
+			<p class="indent">The Spells Known column of the Grey Knights Spellcasting table shows when you learn additional spells. Each spell you learn must be of a level for which this subclass grants you spell slots.</p>
+			<p class="indent">Whenever you gain a level in this class, you can replace one Grey Knights spell you know with another spell from the Grey Knights spell list. The new spell must also be of a level for which this subclass grants you spell slots.</p>
+			<p class="indent">Spell slots gained through multiclassing do not allow you to learn higher-level Grey Knights spells than you could learn as a single-classed Space Marine of your level.</p>
+			<h5 class="caption">SPELLCASTING FOCUS</h5>
+			<p class="indent">You can use a holy symbol as a spellcasting focus for your Grey Knights spells.</p>
+			<p class="indent">You must otherwise provide the components required by each spell, including any material component that has a specified cost or is consumed by the spell. This feature does not remove the need for a free hand to perform somatic components.</p>
+			<h5 class="caption">RITUAL CASTING</h5>
+			<p class="indent">This feature does not grant ritual casting.</p>
+			<h5 class="caption">MULTICLASS SPELLCASTING</h5>
+			<p class="indent">If you have the Spellcasting feature from another class, add one-third of your Space Marine levels, rounded down, when determining your spell slots using the multiclass spellcasting rules.</p>
+			<h5 class="caption">GREY KNIGHTS SPELLCASTING</h5>
+			<table class="class-features">
+				<thead><tr><td>Space Marine Level</td><td>Cantrips Known</td><td>Spells Known</td><td>1st</td><td>2nd</td><td>3rd</td><td>4th</td></tr></thead>
+				<tr><td>1</td><td>2</td><td>3</td><td>1</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td>2</td><td>2</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td>3</td><td>2</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td>4</td><td>2</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td>5</td><td>2</td><td>5</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td>6</td><td>2</td><td>5</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
+				<tr><td>7</td><td>2</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td></tr>
+				<tr><td>8</td><td>2</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td></tr>
+				<tr><td>9</td><td>2</td><td>7</td><td>4</td><td>2</td><td>—</td><td>—</td></tr>
+				<tr><td>10</td><td>3</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td></tr>
+				<tr><td>11</td><td>3</td><td>8</td><td>4</td><td>3</td><td>—</td><td>—</td></tr>
+				<tr><td>12</td><td>3</td><td>8</td><td>4</td><td>3</td><td>—</td><td>—</td></tr>
+				<tr><td>13</td><td>3</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td></tr>
+				<tr><td>14</td><td>3</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td></tr>
+				<tr><td>15</td><td>3</td><td>10</td><td>4</td><td>3</td><td>2</td><td>—</td></tr>
+				<tr><td>16</td><td>3</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td></tr>
+				<tr><td>17</td><td>3</td><td>11</td><td>4</td><td>3</td><td>3</td><td>—</td></tr>
+				<tr><td>18</td><td>3</td><td>11</td><td>4</td><td>3</td><td>3</td><td>—</td></tr>
+				<tr><td>19</td><td>3</td><td>12</td><td>4</td><td>3</td><td>3</td><td>1</td></tr>
+				<tr><td>20</td><td>3</td><td>13</td><td>4</td><td>3</td><td>3</td><td>1</td></tr>
+			</table>
+			<h5 class="caption">GREY KNIGHTS SPELL LIST</h5>
+			<h5 class="caption">CANTRIPS</h5>
+			<ul><li>Blade Ward</li><li>Light</li><li>Mind Sliver</li><li>Sacred Flame</li><li>Thaumaturgy</li><li>Toll the Dead</li></ul>
+			<h5 class="caption">1ST-LEVEL SPELLS</h5>
+			<ul><li>Bless</li><li>Command</li><li>Compelled Duel</li><li>Detect Evil and Good</li><li>Detect Magic</li><li>Heroism</li><li>Magic Missile</li><li>Protection from Evil and Good</li><li>Sanctuary</li><li>Shield</li></ul>
+			<h5 class="caption">2ND-LEVEL SPELLS</h5>
+			<ul><li>Aid</li><li>Lesser Restoration</li><li>Magic Weapon</li><li>Misty Step</li><li>See Invisibility</li><li>Warding Bond</li><li>Zone of Truth</li></ul>
+			<h5 class="caption">3RD-LEVEL SPELLS</h5>
+			<ul><li>Counterspell</li><li>Dispel Magic</li><li>Magic Circle</li><li>Protection from Energy</li><li>Remove Curse</li><li>Revivify</li><li>Spirit Shroud</li></ul>
+			<h5 class="caption">4TH-LEVEL SPELLS</h5>
+			<ul><li>Aura of Purity</li><li>Banishment</li><li>Death Ward</li><li>Dimension Door</li><li>Freedom of Movement</li><li>Otilukeʼs Resilient Sphere</li></ul>
+		</description>
+		<sheet>
+			<description>At 1st level, your psychic training allows you to cast Grey Knights spells. Your powers support your martial discipline, providing protection, mobility, and the means to confront supernatural threats. Spellcasting Ability Intelligence is your spellcasting ability for your Grey Knights spells. You use your Intelligence whenever a spell refers to your spellcasting ability. You also use your Intelligence modifier when setting the saving throw DC for a Grey Knights spell you cast and when making an attack roll with one. Spell save DC = 8 + your proficiency bonus + your Intelligence modifier Spell attack modifier = your proficiency bonus + your Intelligence modifier Cantrips You know two cantrips of your choice from the Grey Knights spell list. You learn one additional Grey Knights cantrip of your choice at 10th level. Spell Slots The Grey Knights Spellcasting table shows how many spell slots you have to cast your Grey Knights spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spellʼs level or higher. You regain all expended spell slots when you finish a long rest. Spells Known of 1st Level and Higher You know three 1st-level spells of your choice from the Grey Knights spell list. The Spells Known column of the Grey Knights Spellcasting table shows when you learn additional spells. Each spell you learn must be of a level for which this subclass grants you spell slots. Whenever you gain a level in this class, you can replace one Grey Knights spell you know with another spell from the Grey Knights spell list. The new spell must also be of a level for which this subclass grants you spell slots. Spell slots gained through multiclassing do not allow you to learn higher-level Grey Knights spells than you could learn as a single-classed Space Marine of your level. Spellcasting Focus You can use a holy symbol as a spellcasting focus for your Grey Knights spells. You must otherwise provide the components required by each spell, including any material component that has a specified cost or is consumed by the spell. This feature does not remove the need for a free hand to perform somatic components. Ritual Casting This feature does not grant ritual casting. Multiclass Spellcasting If you have the Spellcasting feature from another class, add one-third of your Space Marine levels, rounded down, when determining your spell slots using the multiclass spellcasting rules. Grey Knights Spellcasting Grey Knights Spell List Cantrips Blade Ward Light Mind Sliver Sacred Flame Thaumaturgy Toll the Dead 1st-Level Spells Bless Command Compelled Duel Detect Evil and Good Detect Magic Heroism Magic Missile Protection from Evil and Good Sanctuary Shield 2nd-Level Spells Aid Lesser Restoration Magic Weapon Misty Step See Invisibility Warding Bond Zone of Truth 3rd-Level Spells Counterspell Dispel Magic Magic Circle Protection from Energy Remove Curse Revivify Spirit Shroud 4th-Level Spells Aura of Purity Banishment Death Ward Dimension Door Freedom of Movement Otilukeʼs Resilient Sphere</description>
+		</sheet>
+		<spellcasting name="Grey Knights" ability="Intelligence" allowReplace="true">
+			<list>(ID_PHB_SPELL_BLADE_WARD||ID_PHB_SPELL_LIGHT||ID_WOTC_TCOE_SPELL_MIND_SLIVER||ID_PHB_SPELL_SACRED_FLAME||ID_PHB_SPELL_THAUMATURGY||ID_XGTE_SPELL_TOLL_THE_DEAD||ID_PHB_SPELL_BLESS||ID_PHB_SPELL_COMMAND||ID_PHB_SPELL_COMPELLED_DUEL||ID_PHB_SPELL_DETECT_EVIL_AND_GOOD||ID_PHB_SPELL_DETECT_MAGIC||ID_PHB_SPELL_HEROISM||ID_PHB_SPELL_MAGIC_MISSILE||ID_PHB_SPELL_PROTECTION_FROM_EVIL_AND_GOOD||ID_PHB_SPELL_SANCTUARY||ID_PHB_SPELL_SHIELD||ID_PHB_SPELL_AID||ID_PHB_SPELL_LESSER_RESTORATION||ID_PHB_SPELL_MAGIC_WEAPON||ID_PHB_SPELL_MISTY_STEP||ID_PHB_SPELL_SEE_INVISIBILITY||ID_PHB_SPELL_WARDING_BOND||ID_PHB_SPELL_ZONE_OF_TRUTH||ID_PHB_SPELL_COUNTERSPELL||ID_PHB_SPELL_DISPEL_MAGIC||ID_PHB_SPELL_MAGIC_CIRCLE||ID_PHB_SPELL_PROTECTION_FROM_ENERGY||ID_PHB_SPELL_REMOVE_CURSE||ID_PHB_SPELL_REVIVIFY||ID_WOTC_TCOE_SPELL_SPIRIT_SHROUD||ID_PHB_SPELL_AURA_OF_PURITY||ID_PHB_SPELL_BANISHMENT||ID_PHB_SPELL_DEATH_WARD||ID_PHB_SPELL_DIMENSION_DOOR||ID_PHB_SPELL_FREEDOM_OF_MOVEMENT||ID_PHB_SPELL_OTILUKES_RESILIENT_SPHERE)</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS_SPELLCASTING_SLOTS_THIRD" requirements="ID_INTERNAL_GRANT_MULTICLASS" />
+			<stat name="grey knights:spellcasting:slots:1" value="1" level="1" />
+			<stat name="grey knights:spellcasting:slots:1" value="1" level="2" />
+			<stat name="grey knights:spellcasting:slots:1" value="1" level="4" />
+			<stat name="grey knights:spellcasting:slots:1" value="1" level="7" />
+			<stat name="grey knights:spellcasting:slots:2" value="2" level="7" />
+			<stat name="grey knights:spellcasting:slots:2" value="1" level="10" />
+			<stat name="grey knights:spellcasting:slots:3" value="2" level="13" />
+			<stat name="grey knights:spellcasting:slots:3" value="1" level="16" />
+			<stat name="grey knights:spellcasting:slots:4" value="1" level="19" />
+			<select type="Spell" name="Cantrip (Grey Knights)" supports="$(spellcasting:list), 0" level="1" number="2" spellcasting="Grey Knights" />
+			<select type="Spell" name="Cantrip (Grey Knights)" supports="$(spellcasting:list), 0" level="10" number="1" spellcasting="Grey Knights" />
+			<select type="Spell" name="Spell (Grey Knights)" supports="$(spellcasting:list), 1" level="1" number="3" spellcasting="Grey Knights" />
+			<select type="Spell" name="Spell (Grey Knights)" supports="$(spellcasting:list), $(spellcasting:slots)" level="3" spellcasting="Grey Knights" />
+			<select type="Spell" name="Spell (Grey Knights)" supports="$(spellcasting:list), $(spellcasting:slots)" level="5" spellcasting="Grey Knights" />
+			<select type="Spell" name="Spell (Grey Knights)" supports="$(spellcasting:list), $(spellcasting:slots)" level="7" spellcasting="Grey Knights" />
+			<select type="Spell" name="Spell (Grey Knights)" supports="$(spellcasting:list), $(spellcasting:slots)" level="9" spellcasting="Grey Knights" />
+			<select type="Spell" name="Spell (Grey Knights)" supports="$(spellcasting:list), $(spellcasting:slots)" level="11" spellcasting="Grey Knights" />
+			<select type="Spell" name="Spell (Grey Knights)" supports="$(spellcasting:list), $(spellcasting:slots)" level="13" spellcasting="Grey Knights" />
+			<select type="Spell" name="Spell (Grey Knights)" supports="$(spellcasting:list), $(spellcasting:slots)" level="15" spellcasting="Grey Knights" />
+			<select type="Spell" name="Spell (Grey Knights)" supports="$(spellcasting:list), $(spellcasting:slots)" level="17" spellcasting="Grey Knights" />
+			<select type="Spell" name="Spell (Grey Knights)" supports="$(spellcasting:list), $(spellcasting:slots)" level="19" spellcasting="Grey Knights" />
+			<select type="Spell" name="Spell (Grey Knights)" supports="$(spellcasting:list), $(spellcasting:slots)" level="20" spellcasting="Grey Knights" />
+		</rules>
+	</element>
+	<element name="Psychic Armament" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_PSYCHIC_ARMAMENT">
+		<description>
+			<p>Also at 1st level, you learn to channel psychic power through your melee weapons, turning each strike into an instrument of purification.</p>
+			<p class="indent">Once you gain the Doctrine Points feature at 2nd level, you gain the following additional Doctrine option.</p>
+			<h5 class="caption">NEMESIS STRIKE</h5>
+			<p class="indent">Once on each of your turns, when you hit a creature with a melee weapon attack, you can expend <strong>1 Doctrine Point</strong> to deal an additional <strong>1d8 radiant damage</strong>, plus your Intelligence modifier, with a minimum bonus of +1.</p>
+			<p class="indent">If the target is a fiend or aberration, the additional damage die becomes a <strong>d10</strong> instead of a d8.</p>
+			<p class="indent">Nemesis Strike counts as a Doctrine option for the purpose of your limit on using Doctrine options each turn.</p>
+			<p class="indent">You cannot apply both Nemesis Strike and Tactical Surge to the same attack.</p>
+		</description>
+		<sheet>
+			<description>Also at 1st level, you learn to channel psychic power through your melee weapons, turning each strike into an instrument of purification. Once you gain the Doctrine Points feature at 2nd level, you gain the following additional Doctrine option. Nemesis Strike Once on each of your turns, when you hit a creature with a melee weapon attack, you can expend 1 Doctrine Point to deal an additional 1d8 radiant damage, plus your Intelligence modifier, with a minimum bonus of +1. If the target is a fiend or aberration, the additional damage die becomes a d10 instead of a d8. Nemesis Strike counts as a Doctrine option for the purpose of your limit on using Doctrine options each turn. You cannot apply both Nemesis Strike and Tactical Surge to the same attack.</description>
+		</sheet>
+	</element>
+	<element name="Aegis of Titan" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_AEGIS_OF_TITAN">
+		<description>
+			<p>At 6th level, your psychic conditioning and protective wards shield you from hostile sorcery and assaults upon your mind.</p>
+			<p class="indent">You gain the following benefits:</p>
+			<ul><li>You have advantage on saving throws against spells.</li><li>You have resistance to psychic damage.</li></ul>
+		</description>
+		<sheet>
+			<description>At 6th level, your psychic conditioning and protective wards shield you from hostile sorcery and assaults upon your mind. You gain the following benefits: You have advantage on saving throws against spells. You have resistance to psychic damage.</description>
+		</sheet>
+	</element>
+	<element name="Nemesis Discipline" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_NEMESIS_DISCIPLINE">
+		<description>
+			<p>Starting at 10th level, you can channel a focused psychic strike through your weapon to cast a warp entity out of the battlefield.</p>
+			<p class="indent">Once on each of your turns, when you hit a fiend or aberration with a melee weapon attack, you can expend one use of this feature to force it to make a Charisma saving throw against your Grey Knights spell save DC.</p>
+			<p class="indent">Resolve this saving throw after the attackʼs damage.</p>
+			<p class="indent">On a failed save, the target is magically banished to a harmless demiplane, where it is incapacitated. The banishment lasts until the start of your next turn.</p>
+			<p class="indent">You must concentrate on this effect as though concentrating on a spell. If your concentration ends, the banishment ends immediately.</p>
+			<p class="indent">When the banishment ends, the creature returns to the space it left or the nearest unoccupied space if that space is occupied. It is then immune to your Nemesis Discipline for 1 minute.</p>
+			<p class="indent">On a successful save, the target is not banished and instead takes radiant damage equal to your proficiency bonus.</p>
+			<p class="indent">You can use this feature a number of times equal to your proficiency bonus. You regain all expended uses when you finish a long rest.</p>
+		</description>
+		<sheet usage="{{nemesis discipline:count}}/Long Rest">
+			<description>Starting at 10th level, you can channel a focused psychic strike through your weapon to cast a warp entity out of the battlefield. Once on each of your turns, when you hit a fiend or aberration with a melee weapon attack, you can expend one use of this feature to force it to make a Charisma saving throw against your Grey Knights spell save DC. Resolve this saving throw after the attackʼs damage. On a failed save, the target is magically banished to a harmless demiplane, where it is incapacitated. The banishment lasts until the start of your next turn. You must concentrate on this effect as though concentrating on a spell. If your concentration ends, the banishment ends immediately. When the banishment ends, the creature returns to the space it left or the nearest unoccupied space if that space is occupied. It is then immune to your Nemesis Discipline for 1 minute. On a successful save, the target is not banished and instead takes radiant damage equal to your proficiency bonus. You can use this feature a number of times equal to your proficiency bonus. You regain all expended uses when you finish a long rest.</description>
+		</sheet>
+		<rules>
+			<stat name="nemesis discipline:count" value="proficiency" />
+		</rules>
+	</element>
+	<element name="Purity Incarnate" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_PURITY_INCARNATE">
+		<description>
+			<p>At 14th level, your mastery of protective psychic disciplines sustains your body and fortifies your resolve.</p>
+			<p class="indent">You gain resistance to necrotic damage.</p>
+			<p class="indent">While you have at least <strong>2 Doctrine Points</strong>, you cannot be charmed or frightened. If you already have either condition when this protection becomes active, its effects are suppressed while you retain this protection, but its duration continues to elapse.</p>
+			<p class="indent">In addition, once on each of your turns, when you expend a spell slot to cast a Grey Knights spell of 2nd level or higher, you can gain temporary hit points equal to <strong>your proficiency bonus + your Intelligence modifier</strong>, with a minimum of 1 temporary hit point.</p>
+		</description>
+		<sheet>
+			<description>At 14th level, your mastery of protective psychic disciplines sustains your body and fortifies your resolve. You gain resistance to necrotic damage. While you have at least 2 Doctrine Points, you cannot be charmed or frightened. If you already have either condition when this protection becomes active, its effects are suppressed while you retain this protection, but its duration continues to elapse. In addition, once on each of your turns, when you expend a spell slot to cast a Grey Knights spell of 2nd level or higher, you can gain temporary hit points equal to your proficiency bonus + your Intelligence modifier, with a minimum of 1 temporary hit point.</description>
+		</sheet>
+	</element>
+	<element name="Grand Master of Titan" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_GREY_KNIGHTS_GRAND_MASTER_OF_TITAN">
+		<description>
+			<p>At 18th level, your psychic discipline reaches its apex. You enter battle with renewed focus, direct your powers with exceptional precision, and call upon a final ward when death approaches.</p>
+			<h5 class="caption">PSYCHIC READINESS</h5>
+			<p class="indent">When you roll initiative, if you have fewer than <strong>2 Doctrine Points</strong>, your current number of Doctrine Points becomes 2.</p>
+			<h5 class="caption">GRAND MASTERʼS DISCIPLINE</h5>
+			<p class="indent">When you cast a Grey Knights spell that requires one or more creatures to make a saving throw, you can expend <strong>2 Doctrine Points</strong> and choose one creature affected by that spell.</p>
+			<p class="indent">The chosen creature has disadvantage on the first saving throw it makes against that casting of the spell. You must choose the creature and expend the Doctrine Points before it rolls.</p>
+			<p class="indent">This benefit does not affect other creatures or subsequent saving throws against the spell.</p>
+			<p class="indent">You can use this benefit a number of times equal to your proficiency bonus. You regain all expended uses when you finish a long rest.</p>
+			<h5 class="caption">LAST WARD OF TITAN</h5>
+			<p class="indent">Once per long rest, when damage would reduce you to 0 hit points without killing you outright, you can instead drop to <strong>1 hit point</strong> and immediately cast one Grey Knights spell you know of <strong>3rd level or lower</strong>, without expending a spell slot.</p>
+			<p class="indent">The spell must normally have a casting time of one action or one bonus action. For this casting, it requires no action and is cast at its lowest level.</p>
+			<p class="indent">You must provide the spellʼs normal components, including any costly or consumed material components. The spell requires concentration if it normally does, and this casting otherwise follows the normal spellcasting rules.</p>
+			<p class="indent">If both this feature and Gene Wrought Resilience are available when you would drop to 0 hit points, you choose which feature to use. Using one does not expend the other.</p>
+		</description>
+		<sheet>
+			<description>At 18th level, your psychic discipline reaches its apex. You enter battle with renewed focus, direct your powers with exceptional precision, and call upon a final ward when death approaches. Psychic Readiness When you roll initiative, if you have fewer than 2 Doctrine Points, your current number of Doctrine Points becomes 2. Grand Masterʼs Discipline When you cast a Grey Knights spell that requires one or more creatures to make a saving throw, you can expend 2 Doctrine Points and choose one creature affected by that spell. The chosen creature has disadvantage on the first saving throw it makes against that casting of the spell. You must choose the creature and expend the Doctrine Points before it rolls. This benefit does not affect other creatures or subsequent saving throws against the spell. You can use this benefit a number of times equal to your proficiency bonus. You regain all expended uses when you finish a long rest. Last Ward of Titan Once per long rest, when damage would reduce you to 0 hit points without killing you outright, you can instead drop to 1 hit point and immediately cast one Grey Knights spell you know of 3rd level or lower, without expending a spell slot. The spell must normally have a casting time of one action or one bonus action. For this casting, it requires no action and is cast at its lowest level. You must provide the spellʼs normal components, including any costly or consumed material components. The spell requires concentration if it normally does, and this casting otherwise follows the normal spellcasting rules. If both this feature and Gene Wrought Resilience are available when you would drop to 0 hit points, you choose which feature to use. Using one does not expend the other.</description>
+		</sheet>
+	</element>
+</elements>

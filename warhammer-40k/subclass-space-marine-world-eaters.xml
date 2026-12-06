@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Space Marine Chapter: World Eaters</name>
+		<update version="0.0.1">
+			<file name="subclass-space-marine-world-eaters.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-world-eaters.xml" />
+		</update>
+	</info>
+	<element name="World Eaters" type="Archetype" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_SPACE_MARINE_WORLD_EATERS">
+		<supports>Space Marine Chapter</supports>
+		<description>
+			<p><em>Space Marine Chapter</em></p>
+			<p>Blood for the Blood God!</p>
+			<p class="indent">World Eaters do not manage Rage. They accelerate it. They are rewarded for staying at high Rage and pressured when they fail to sustain violence.</p>
+			<p class="indent">They are explosive, volatile, and dangerous.</p>
+			<p class="indent">Primary Role: Berserker Assault</p>
+			<p class="indent">Playstyle Tags: Rage Scaling, Aggressive Momentum, High Damage Output</p>
+			<p class="indent">Complexity: Medium</p>
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_CHAOS_CHAPTER_RULES" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_THE_BUTCHERS_NAILS" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_UNSTOPPABLE_ONSLAUGHT" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_BLOOD_MADNESS" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_SLAUGHTER_CASCADE" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_INCARNATE_OF_WAR" />
+		</description>
+		<sheet display="false">
+			<description></description>
+		</sheet>
+		<rules>
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_CHAOS_CHAPTER_RULES" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_THE_BUTCHERS_NAILS" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_UNSTOPPABLE_ONSLAUGHT" level="6" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_BLOOD_MADNESS" level="10" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_SLAUGHTER_CASCADE" level="14" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_INCARNATE_OF_WAR" level="18" />
+		</rules>
+	</element>
+	<element name="Chaos Chapter Rules" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_CHAOS_CHAPTER_RULES">
+		<description>
+			<h5 class="caption">RAGE POINTS (RP)</h5>
+			<p class="indent">All Chaos Space Marine Chapters replace <strong>Doctrine Points (DP)</strong> with <strong>Rage Points (RP)</strong>.</p>
+			<h5 class="caption">RAGE POINTS</h5>
+			<h5 class="caption">MAXIMUM RAGE</h5>
+			<p class="indent">You have a maximum number of Rage Points equal to:</p>
+			<ul><li>Proficiency Bonus + Constitution modifier (minimum 2)</li></ul>
+			<h5 class="caption">GAINING RAGE</h5>
+			<p class="indent">You gain Rage Points when:</p>
+			<ul><li>You reduce a creature to 0 hit points (1 RP)</li><li>You take damage from a hostile creature (1 RP, once per round)</li><li>You begin your turn with a hostile creature within 5 feet of you (1 RP)</li></ul>
+			<p class="indent">Chaos feeds on violence, not precision.</p>
+			<h5 class="caption">LOSING RAGE</h5>
+			<p class="indent">At the end of your turn:</p>
+			<ul><li>If you did not deal damage to a hostile creature, you lose 1 RP.</li><li>If no hostile creatures are visible to you, you lose 2 RP.</li></ul>
+			<p class="indent">Rage decays without conflict.</p>
+			<h5 class="caption">UNIVERSAL CHAOS OPTIONS</h5>
+			<h5 class="caption">BLOOD SURGE (1 RP)</h5>
+			<p class="indent">When you hit with a weapon attack:</p>
+			<ul><li>Add 1d8 damage.</li><li>If you are below half your hit points, increase this to 1d10.</li></ul>
+			<h5 class="caption">BRUTAL ADVANCE (1 RP)</h5>
+			<p class="indent">After hitting a creature:</p>
+			<ul><li>You may move up to 10 feet toward another hostile creature.</li><li>This movement may provoke opportunity attacks.</li></ul>
+			<h5 class="caption">IGNORE PAIN (1 RP, REACTION)</h5>
+			<p class="indent">When you take damage:</p>
+			<ul><li>Reduce the damage by 1d10 + Constitution modifier.</li><li>You cannot take reactions until the start of your next turn.</li></ul>
+			<h5 class="caption">FRENZIED ASSAULT (2 RP)</h5>
+			<p class="indent">When you take the Attack action:</p>
+			<ul><li>Make one additional weapon attack.</li><li>Until the start of your next turn, attack rolls against you have advantage.</li></ul>
+			<h5 class="caption">SAVAGE BREAK (1 RP)</h5>
+			<p class="indent">When you hit a creature with a melee attack:</p>
+			<ul><li>The target must succeed on a Strength saving throw or be knocked prone.</li><li>If the target is already prone, it takes additional damage equal to your proficiency bonus.</li></ul>
+			<h5 class="caption">GORE-FUELED VIGOR (1 RP)</h5>
+			<p class="indent">When you reduce a creature to 0 hit points:</p>
+			<ul><li>Gain temporary hit points equal to your proficiency bonus.</li><li>Immediately gain 1 RP (this stacks with the normal RP gain).</li></ul>
+			<h5 class="caption">RECKLESS MOMENTUM (2 RP)</h5>
+			<p class="indent">When you move at least 15 feet toward a hostile creature:</p>
+			<ul><li>Your next melee attack deals additional damage equal to your proficiency bonus.</li><li>Attack rolls against you have advantage until the start of your next turn.</li></ul>
+			<h5 class="caption">RAGE ESCALATION</h5>
+			<p class="indent">Chaos begins accelerating. At Level 7:</p>
+			<ul><li>Blood Surge becomes <strong>1d10</strong></li><li>Ignore Pain becomes <strong>2d10 + Con</strong></li><li>When you reduce a creature to 0 HP, you may move 10 feet (no action)</li><li>If you begin your turn with 3+ RP, your speed increases by 10 feet</li></ul>
+			<h5 class="caption">RAGE ESCALATION II</h5>
+			<p class="indent">Chaos turns into sustained pressure. At Level 13:</p>
+			<ul><li>Frenzied Assault grants <strong>two additional attacks</strong></li><li>Savage Break can be used <strong>once per turn without spending RP</strong></li><li>Gore-Fueled Vigor grants temp HP equal to <strong>2 × PB</strong></li><li>If you begin your turn with 4+ RP, you gain advantage on Strength saves</li></ul>
+			<h5 class="caption">RAGE APOTHEOSIS</h5>
+			<p class="indent">Chaos becomes unstable mythic force. At Level 17:</p>
+			<ul><li>Once per short rest, when you would drop to 0 hit points while you have Rage Points, you drop to 1 hit point instead.</li><li>Blood Surge can be used once per turn without RP.</li><li>When you spend 3+ RP in a single turn, you gain resistance to B/P/S until your next turn.</li><li>If you begin your turn at maximum RP, you regain 1 RP at end of turn if you dealt damage.</li></ul>
+		</description>
+		<sheet>
+			<description>Rage Points (RP) All Chaos Space Marine Chapters replace Doctrine Points (DP) with Rage Points (RP). Rage Points Maximum Rage You have a maximum number of Rage Points equal to: Proficiency Bonus + Constitution modifier (minimum 2) Gaining Rage You gain Rage Points when: You reduce a creature to 0 hit points (1 RP) You take damage from a hostile creature (1 RP, once per round) You begin your turn with a hostile creature within 5 feet of you (1 RP) Chaos feeds on violence, not precision. Losing Rage At the end of your turn: If you did not deal damage to a hostile creature, you lose 1 RP. If no hostile creatures are visible to you, you lose 2 RP. Rage decays without conflict. Universal Chaos Options Blood Surge (1 RP) When you hit with a weapon attack: Add 1d8 damage. If you are below half your hit points, increase this to 1d10. Brutal Advance (1 RP) After hitting a creature: You may move up to 10 feet toward another hostile creature. This movement may provoke opportunity attacks. Ignore Pain (1 RP, Reaction) When you take damage: Reduce the damage by 1d10 + Constitution modifier. You cannot take reactions until the start of your next turn. Frenzied Assault (2 RP) When you take the Attack action: Make one additional weapon attack. Until the start of your next turn, attack rolls against you have advantage. Savage Break (1 RP) When you hit a creature with a melee attack: The target must succeed on a Strength saving throw or be knocked prone. If the target is already prone, it takes additional damage equal to your proficiency bonus. Gore-Fueled Vigor (1 RP) When you reduce a creature to 0 hit points: Gain temporary hit points equal to your proficiency bonus. Immediately gain 1 RP (this stacks with the normal RP gain). Reckless Momentum (2 RP) When you move at least 15 feet toward a hostile creature: Your next melee attack deals additional damage equal to your proficiency bonus. Attack rolls against you have advantage until the start of your next turn. Rage Escalation Chaos begins accelerating. At Level 7: Blood Surge becomes 1d10 Ignore Pain becomes 2d10 + Con When you reduce a creature to 0 HP, you may move 10 feet (no action) If you begin your turn with 3+ RP, your speed increases by 10 feet Rage Escalation II Chaos turns into sustained pressure. At Level 13: Frenzied Assault grants two additional attacks Savage Break can be used once per turn without spending RP Gore-Fueled Vigor grants temp HP equal to 2 × PB If you begin your turn with 4+ RP, you gain advantage on Strength saves Rage Apotheosis Chaos becomes unstable mythic force. At Level 17: Once per short rest, when you would drop to 0 hit points while you have Rage Points, you drop to 1 hit point instead. Blood Surge can be used once per turn without RP. When you spend 3+ RP in a single turn, you gain resistance to B/P/S until your next turn. If you begin your turn at maximum RP, you regain 1 RP at end of turn if you dealt damage.</description>
+		</sheet>
+	</element>
+	<element name="The Butcher's Nails" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_THE_BUTCHERS_NAILS">
+		<description>
+			<p>Starting at 1st level, the implants in your skull demand slaughter. Once per turn, when you hit a creature with a melee weapon attack, it takes extra damage equal to your proficiency bonus if you took damage since the start of your last turn.</p>
+			<p class="indent">If you end your turn without having dealt damage to a hostile creature while a hostile creature is visible to you, you take psychic damage equal to your proficiency bonus. This damage cannot be reduced.</p>
+			<p class="indent">Starting at 2nd level, the Nails also feed your Rage:</p>
+			<ul><li>When you reduce a creature to 0 hit points, you gain 1 additional Rage Point.</li><li>When you take damage from a hostile creature, you gain 1 additional Rage Point (once per round).</li></ul>
+		</description>
+		<sheet>
+			<description>Starting at 1st level, the implants in your skull demand slaughter. Once per turn, when you hit a creature with a melee weapon attack, it takes extra damage equal to your proficiency bonus if you took damage since the start of your last turn. If you end your turn without having dealt damage to a hostile creature while a hostile creature is visible to you, you take psychic damage equal to your proficiency bonus. This damage cannot be reduced. Starting at 2nd level, the Nails also feed your Rage: When you reduce a creature to 0 hit points, you gain 1 additional Rage Point. When you take damage from a hostile creature, you gain 1 additional Rage Point (once per round).</description>
+		</sheet>
+	</element>
+	<element name="Unstoppable Onslaught" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_UNSTOPPABLE_ONSLAUGHT">
+		<description>
+			<p>Starting at 6th level, while you have 3 or more Rage Points:</p>
+			<ul><li>Your speed increases by 10 feet.</li><li>You have advantage on Strength checks and Strength saving throws.</li><li>When you use Reckless Momentum, it costs 1 Rage Point instead of 2.</li></ul>
+			<p class="indent">If you begin your turn with 0 Rage Points while hostile creatures are visible, you have disadvantage on the first attack roll you make that turn.</p>
+		</description>
+		<sheet>
+			<description>Starting at 6th level, while you have 3 or more Rage Points: Your speed increases by 10 feet. You have advantage on Strength checks and Strength saving throws. When you use Reckless Momentum, it costs 1 Rage Point instead of 2. If you begin your turn with 0 Rage Points while hostile creatures are visible, you have disadvantage on the first attack roll you make that turn.</description>
+		</sheet>
+	</element>
+	<element name="Blood Madness" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_BLOOD_MADNESS">
+		<description>
+			<p>Starting at 10th level, while you have 4 or more Rage Points:</p>
+			<ul><li>Your melee weapon attacks deal additional damage equal to your proficiency bonus.</li><li>When you reduce a creature to 0 hit points, you may make one additional melee weapon attack (once per turn).</li></ul>
+			<p class="indent">However, attack rolls against you have advantage.</p>
+		</description>
+		<sheet>
+			<description>Starting at 10th level, while you have 4 or more Rage Points: Your melee weapon attacks deal additional damage equal to your proficiency bonus. When you reduce a creature to 0 hit points, you may make one additional melee weapon attack (once per turn). However, attack rolls against you have advantage.</description>
+		</sheet>
+	</element>
+	<element name="Slaughter Cascade" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_SLAUGHTER_CASCADE">
+		<description>
+			<p>Starting at 14th level, when you spend 3 or more Rage Points in a single turn, you enter Slaughter Cascade until the start of your next turn. When you enter it, you gain temporary hit points equal to your proficiency bonus. While in this state, when you hit a creature with a melee attack, you may push it 5 feet.</p>
+			<p class="indent">If you haven't dealt damage to a creature by the end of your turn, you take psychic damage equal to twice your proficiency bonus. This damage cannot be reduced.</p>
+			<p class="indent">Slaughter rewards blood. Hesitation punishes.</p>
+		</description>
+		<sheet>
+			<description>Starting at 14th level, when you spend 3 or more Rage Points in a single turn, you enter Slaughter Cascade until the start of your next turn. When you enter it, you gain temporary hit points equal to your proficiency bonus. While in this state, when you hit a creature with a melee attack, you may push it 5 feet. If you haven't dealt damage to a creature by the end of your turn, you take psychic damage equal to twice your proficiency bonus. This damage cannot be reduced. Slaughter rewards blood. Hesitation punishes.</description>
+		</sheet>
+	</element>
+	<element name="Incarnate of War" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_WORLD_EATERS_INCARNATE_OF_WAR">
+		<description>
+			<p>Starting at 18th level, at the start of combat, you gain 3 Rage Points. While you have 5 or more Rage Points:</p>
+			<ul><li>You have resistance to all damage except psychic.</li><li>You cannot be charmed or frightened.</li><li>You can use Blood Surge one additional time each turn without spending Rage Points.</li></ul>
+			<p class="indent">If you end your turn with 0 Rage Points while hostile creatures are visible, you take psychic damage equal to twice your proficiency bonus. This damage cannot be reduced.</p>
+			<p class="indent">You are sustained by violence. Without it, the Nails tear at your mind.</p>
+		</description>
+		<sheet>
+			<description>Starting at 18th level, at the start of combat, you gain 3 Rage Points. While you have 5 or more Rage Points: You have resistance to all damage except psychic. You cannot be charmed or frightened. You can use Blood Surge one additional time each turn without spending Rage Points. If you end your turn with 0 Rage Points while hostile creatures are visible, you take psychic damage equal to twice your proficiency bonus. This damage cannot be reduced. You are sustained by violence. Without it, the Nails tear at your mind.</description>
+		</sheet>
+	</element>
+</elements>

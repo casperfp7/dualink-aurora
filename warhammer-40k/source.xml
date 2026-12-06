@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dualink: Warhammer 40K Source</name>
+		<update version="0.0.1">
+			<file name="source.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/source.xml" />
+		</update>
+	</info>
+	<element name="Dualink: Warhammer 40K" type="Source" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_SOURCE">
+		<description>
+			<p>Warhammer 40,000 player options by Dualink: the Space Marine class, its Chapters and Imperial subclasses. Unofficial fan content, not affiliated with or endorsed by Games Workshop.</p>
+		</description>
+		<setters>
+			<set name="abbreviation">DUAL40K</set>
+			<set name="url">https://du4l1nk.com</set>
+			<set name="author" abbreviation="DUAL" url="https://du4l1nk.com">Dualink</set>
+			<set name="official">false</set>
+			<set name="core">false</set>
+			<set name="supplement">true</set>
+			<set name="release">20261206</set>
+		</setters>
+	</element>
+</elements>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index>
+	<info>
+		<name>Dualink</name>
+		<description>Homebrew content by Dualink.</description>
+		<author url="https://du4l1nk.com">Dualink</author>
+		<update version="0.0.1">
+			<file name="dualink.index" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/dualink.index" />
+		</update>
+	</info>
+	<files>
+		<file name="warhammer-40k.index" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/warhammer-40k.index" />
+	</files>
+</index>

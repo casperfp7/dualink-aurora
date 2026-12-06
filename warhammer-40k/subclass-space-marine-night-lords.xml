@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Space Marine Chapter: Night Lords</name>
+		<update version="0.0.1">
+			<file name="subclass-space-marine-night-lords.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-night-lords.xml" />
+		</update>
+	</info>
+	<element name="Night Lords" type="Archetype" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_SPACE_MARINE_NIGHT_LORDS">
+		<supports>Space Marine Chapter</supports>
+		<description>
+			<p><em>Space Marine Chapter</em></p>
+			<p>We Have Come For You</p>
+			<p class="indent">The Night Lords wage war through terror. Their enemies do not simply fall in battle—they break. Panic spreads through the ranks as the Night Lords dismantle morale, turning fear into a weapon and despair into slaughter.</p>
+			<p class="indent">Primary Role: Fear Controller</p>
+			<p class="indent">Playstyle Tags: Morale Pressure, Debuff Application, Psychological Warfare</p>
+			<p class="indent">Complexity: Medium</p>
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_CHAOS_CHAPTER_RULES" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_TERROR_STRIKE" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_AURA_OF_DREAD" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_PUNISH_THE_WEAK" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_TERROR_UNBOUND" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_LIVING_NIGHTMARE" />
+		</description>
+		<sheet display="false">
+			<description></description>
+		</sheet>
+		<rules>
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_CHAOS_CHAPTER_RULES" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_TERROR_STRIKE" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_AURA_OF_DREAD" level="6" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_PUNISH_THE_WEAK" level="10" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_TERROR_UNBOUND" level="14" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_LIVING_NIGHTMARE" level="18" />
+		</rules>
+	</element>
+	<element name="Chaos Chapter Rules" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_CHAOS_CHAPTER_RULES">
+		<description>
+			<h5 class="caption">RAGE POINTS (RP)</h5>
+			<p class="indent">All Chaos Space Marine Chapters replace <strong>Doctrine Points (DP)</strong> with <strong>Rage Points (RP)</strong>.</p>
+			<h5 class="caption">RAGE POINTS</h5>
+			<h5 class="caption">MAXIMUM RAGE</h5>
+			<p class="indent">You have a maximum number of Rage Points equal to:</p>
+			<ul><li>Proficiency Bonus + Constitution modifier (minimum 2)</li></ul>
+			<h5 class="caption">GAINING RAGE</h5>
+			<p class="indent">You gain Rage Points when:</p>
+			<ul><li>You reduce a creature to 0 hit points (1 RP)</li><li>You take damage from a hostile creature (1 RP, once per round)</li><li>You begin your turn with a hostile creature within 5 feet of you (1 RP)</li></ul>
+			<p class="indent">Chaos feeds on violence, not precision.</p>
+			<h5 class="caption">LOSING RAGE</h5>
+			<p class="indent">At the end of your turn:</p>
+			<ul><li>If you did not deal damage to a hostile creature, you lose 1 RP.</li><li>If no hostile creatures are visible to you, you lose 2 RP.</li></ul>
+			<p class="indent">Rage decays without conflict.</p>
+			<h5 class="caption">UNIVERSAL CHAOS OPTIONS</h5>
+			<h5 class="caption">BLOOD SURGE (1 RP)</h5>
+			<p class="indent">When you hit with a weapon attack:</p>
+			<ul><li>Add 1d8 damage.</li><li>If you are below half your hit points, increase this to 1d10.</li></ul>
+			<h5 class="caption">BRUTAL ADVANCE (1 RP)</h5>
+			<p class="indent">After hitting a creature:</p>
+			<ul><li>You may move up to 10 feet toward another hostile creature.</li><li>This movement may provoke opportunity attacks.</li></ul>
+			<h5 class="caption">IGNORE PAIN (1 RP, REACTION)</h5>
+			<p class="indent">When you take damage:</p>
+			<ul><li>Reduce the damage by 1d10 + Constitution modifier.</li><li>You cannot take reactions until the start of your next turn.</li></ul>
+			<h5 class="caption">FRENZIED ASSAULT (2 RP)</h5>
+			<p class="indent">When you take the Attack action:</p>
+			<ul><li>Make one additional weapon attack.</li><li>Until the start of your next turn, attack rolls against you have advantage.</li></ul>
+			<h5 class="caption">SAVAGE BREAK (1 RP)</h5>
+			<p class="indent">When you hit a creature with a melee attack:</p>
+			<ul><li>The target must succeed on a Strength saving throw or be knocked prone.</li><li>If the target is already prone, it takes additional damage equal to your proficiency bonus.</li></ul>
+			<h5 class="caption">GORE-FUELED VIGOR (1 RP)</h5>
+			<p class="indent">When you reduce a creature to 0 hit points:</p>
+			<ul><li>Gain temporary hit points equal to your proficiency bonus.</li><li>Immediately gain 1 RP (this stacks with the normal RP gain).</li></ul>
+			<h5 class="caption">RECKLESS MOMENTUM (2 RP)</h5>
+			<p class="indent">When you move at least 15 feet toward a hostile creature:</p>
+			<ul><li>Your next melee attack deals additional damage equal to your proficiency bonus.</li><li>Attack rolls against you have advantage until the start of your next turn.</li></ul>
+			<h5 class="caption">RAGE ESCALATION</h5>
+			<p class="indent">Chaos begins accelerating. At Level 7:</p>
+			<ul><li>Blood Surge becomes <strong>1d10</strong></li><li>Ignore Pain becomes <strong>2d10 + Con</strong></li><li>When you reduce a creature to 0 HP, you may move 10 feet (no action)</li><li>If you begin your turn with 3+ RP, your speed increases by 10 feet</li></ul>
+			<h5 class="caption">RAGE ESCALATION II</h5>
+			<p class="indent">Chaos turns into sustained pressure. At Level 13:</p>
+			<ul><li>Frenzied Assault grants <strong>two additional attacks</strong></li><li>Savage Break can be used <strong>once per turn without spending RP</strong></li><li>Gore-Fueled Vigor grants temp HP equal to <strong>2 × PB</strong></li><li>If you begin your turn with 4+ RP, you gain advantage on Strength saves</li></ul>
+			<h5 class="caption">RAGE APOTHEOSIS</h5>
+			<p class="indent">Chaos becomes unstable mythic force. At Level 17:</p>
+			<ul><li>Once per short rest, when you would drop to 0 hit points while you have Rage Points, you drop to 1 hit point instead.</li><li>Blood Surge can be used once per turn without RP.</li><li>When you spend 3+ RP in a single turn, you gain resistance to B/P/S until your next turn.</li><li>If you begin your turn at maximum RP, you regain 1 RP at end of turn if you dealt damage.</li></ul>
+		</description>
+		<sheet>
+			<description>Rage Points (RP) All Chaos Space Marine Chapters replace Doctrine Points (DP) with Rage Points (RP). Rage Points Maximum Rage You have a maximum number of Rage Points equal to: Proficiency Bonus + Constitution modifier (minimum 2) Gaining Rage You gain Rage Points when: You reduce a creature to 0 hit points (1 RP) You take damage from a hostile creature (1 RP, once per round) You begin your turn with a hostile creature within 5 feet of you (1 RP) Chaos feeds on violence, not precision. Losing Rage At the end of your turn: If you did not deal damage to a hostile creature, you lose 1 RP. If no hostile creatures are visible to you, you lose 2 RP. Rage decays without conflict. Universal Chaos Options Blood Surge (1 RP) When you hit with a weapon attack: Add 1d8 damage. If you are below half your hit points, increase this to 1d10. Brutal Advance (1 RP) After hitting a creature: You may move up to 10 feet toward another hostile creature. This movement may provoke opportunity attacks. Ignore Pain (1 RP, Reaction) When you take damage: Reduce the damage by 1d10 + Constitution modifier. You cannot take reactions until the start of your next turn. Frenzied Assault (2 RP) When you take the Attack action: Make one additional weapon attack. Until the start of your next turn, attack rolls against you have advantage. Savage Break (1 RP) When you hit a creature with a melee attack: The target must succeed on a Strength saving throw or be knocked prone. If the target is already prone, it takes additional damage equal to your proficiency bonus. Gore-Fueled Vigor (1 RP) When you reduce a creature to 0 hit points: Gain temporary hit points equal to your proficiency bonus. Immediately gain 1 RP (this stacks with the normal RP gain). Reckless Momentum (2 RP) When you move at least 15 feet toward a hostile creature: Your next melee attack deals additional damage equal to your proficiency bonus. Attack rolls against you have advantage until the start of your next turn. Rage Escalation Chaos begins accelerating. At Level 7: Blood Surge becomes 1d10 Ignore Pain becomes 2d10 + Con When you reduce a creature to 0 HP, you may move 10 feet (no action) If you begin your turn with 3+ RP, your speed increases by 10 feet Rage Escalation II Chaos turns into sustained pressure. At Level 13: Frenzied Assault grants two additional attacks Savage Break can be used once per turn without spending RP Gore-Fueled Vigor grants temp HP equal to 2 × PB If you begin your turn with 4+ RP, you gain advantage on Strength saves Rage Apotheosis Chaos becomes unstable mythic force. At Level 17: Once per short rest, when you would drop to 0 hit points while you have Rage Points, you drop to 1 hit point instead. Blood Surge can be used once per turn without RP. When you spend 3+ RP in a single turn, you gain resistance to B/P/S until your next turn. If you begin your turn at maximum RP, you regain 1 RP at end of turn if you dealt damage.</description>
+		</sheet>
+	</element>
+	<element name="Terror Strike" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_TERROR_STRIKE">
+		<description>
+			<p>Starting at 1st level, your attacks spread dread among your enemies.</p>
+			<p class="indent">When you hit a creature with a weapon attack, it must succeed on a <strong>Wisdom saving throw</strong> or become <strong>frightened of you until the start of your next turn</strong>.</p>
+			<p class="indent">The saving throw DC equals <strong>8 + your proficiency bonus + your Strength or Dexterity modifier</strong> (your choice).</p>
+			<p class="indent">A creature that succeeds on this saving throw is immune to this feature until the start of your next turn.</p>
+		</description>
+		<sheet>
+			<description>Starting at 1st level, your attacks spread dread among your enemies. When you hit a creature with a weapon attack, it must succeed on a Wisdom saving throw or become frightened of you until the start of your next turn. The saving throw DC equals 8 + your proficiency bonus + your Strength or Dexterity modifier (your choice). A creature that succeeds on this saving throw is immune to this feature until the start of your next turn. Save DC: {{terror strike save dc}}.</description>
+		</sheet>
+		<rules>
+			<stat name="terror strike save dc" value="8" />
+			<stat name="terror strike save dc" value="proficiency" />
+			<stat name="terror strike save dc" value="strength:modifier" bonus="terror strike save dc ability" />
+			<stat name="terror strike save dc" value="dexterity:modifier" bonus="terror strike save dc ability" />
+		</rules>
+	</element>
+	<element name="Aura of Dread" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_AURA_OF_DREAD">
+		<description>
+			<p>Starting at 6th level, your presence amplifies fear on the battlefield.</p>
+			<p class="indent">Creatures within <strong>5 feet</strong> of you have <strong>disadvantage on saving throws against being frightened</strong>.</p>
+			<p class="indent">Additionally:</p>
+			<ul><li>When a creature within <strong>10 feet</strong> of you becomes frightened, its speed is reduced by <strong>10 feet</strong> until the end of its next turn.</li><li>When a creature within <strong>10 feet</strong> of you fails a saving throw against being frightened, you regain <strong>1 Rage Point</strong> (once per round).</li></ul>
+		</description>
+		<sheet>
+			<description>Starting at 6th level, your presence amplifies fear on the battlefield. Creatures within 5 feet of you have disadvantage on saving throws against being frightened. Additionally: When a creature within 10 feet of you becomes frightened, its speed is reduced by 10 feet until the end of its next turn. When a creature within 10 feet of you fails a saving throw against being frightened, you regain 1 Rage Point (once per round).</description>
+		</sheet>
+	</element>
+	<element name="Punish the Weak" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_PUNISH_THE_WEAK">
+		<description>
+			<p>Starting at 10th level, you instinctively target enemies already faltering.</p>
+			<p class="indent">Once per turn when you hit a creature with a weapon attack, if that creature is:</p>
+			<ul><li><strong>frightened</strong>,</li><li><strong>below half its hit point maximum</strong>, or</li><li><strong>has taken damage since the end of its last turn</strong>,</li></ul>
+			<p class="indent">the attack deals additional damage equal to <strong>twice your proficiency bonus</strong>.</p>
+			<p class="indent">Night Lords accelerate the collapse of morale.</p>
+		</description>
+		<sheet>
+			<description>Starting at 10th level, you instinctively target enemies already faltering. Once per turn when you hit a creature with a weapon attack, if that creature is: frightened, below half its hit point maximum, or has taken damage since the end of its last turn, the attack deals additional damage equal to twice your proficiency bonus. Night Lords accelerate the collapse of morale.</description>
+		</sheet>
+	</element>
+	<element name="Terror Unbound" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_TERROR_UNBOUND">
+		<description>
+			<p>Starting at 14th level, your presence shatters enemy coordination.</p>
+			<p class="indent">While you have <strong>2 or more Rage Points</strong>:</p>
+			<ul><li>Creatures frightened of you <strong>cannot take reactions</strong>.</li><li>Attack rolls against creatures frightened of you have <strong>advantage</strong>.</li></ul>
+			<p class="indent">Additionally when a frightened creature within <strong>10 feet</strong> of you drops to <strong>0 hit points</strong>, you gain <strong>1 Rage Point</strong>.</p>
+		</description>
+		<sheet>
+			<description>Starting at 14th level, your presence shatters enemy coordination. While you have 2 or more Rage Points: Creatures frightened of you cannot take reactions. Attack rolls against creatures frightened of you have advantage. Additionally when a frightened creature within 10 feet of you drops to 0 hit points, you gain 1 Rage Point.</description>
+		</sheet>
+	</element>
+	<element name="Living Nightmare" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_NIGHT_LORDS_LIVING_NIGHTMARE">
+		<description>
+			<p>Starting at 18th level, you become the embodiment of terror.</p>
+			<p class="indent">At the start of combat, you gain <strong>2 Rage Points</strong>.</p>
+			<p class="indent">During the first round of combat, each creature of your choice that can see you must succeed on a <strong>Wisdom saving throw</strong> or become <strong>frightened of you until the end of its next turn</strong>.</p>
+			<p class="indent">Additionally, when you would be reduced to <strong>0 hit points</strong>, if at least one creature is frightened of you, you instead drop to <strong>1 hit point</strong>. You then regain <strong>1d10 hit points for each creature frightened of you</strong>.</p>
+			<p class="indent">After this effect resolves, those creatures are <strong>no longer frightened of you</strong>.</p>
+			<p class="indent">Once you use this feature, you cannot use it again until you finish a <strong>long rest</strong>.</p>
+		</description>
+		<sheet usage="{{living nightmare:count}}/Long Rest">
+			<description>Starting at 18th level, you become the embodiment of terror. At the start of combat, you gain 2 Rage Points. During the first round of combat, each creature of your choice that can see you must succeed on a Wisdom saving throw or become frightened of you until the end of its next turn. Additionally, when you would be reduced to 0 hit points, if at least one creature is frightened of you, you instead drop to 1 hit point. You then regain 1d10 hit points for each creature frightened of you. After this effect resolves, those creatures are no longer frightened of you. Once you use this feature, you cannot use it again until you finish a long rest.</description>
+		</sheet>
+		<rules>
+			<stat name="living nightmare:count" value="1" />
+		</rules>
+	</element>
+</elements>

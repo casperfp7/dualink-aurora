@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Space Marine Chapter: Black Templars</name>
+		<update version="0.0.1">
+			<file name="subclass-space-marine-black-templars.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-black-templars.xml" />
+		</update>
+	</info>
+	<element name="Black Templars" type="Archetype" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_SPACE_MARINE_BLACK_TEMPLARS">
+		<supports>Space Marine Chapter</supports>
+		<description>
+			<p><em>Space Marine Chapter</em></p>
+			<p>No Pity. No Remorse. No Fear.</p>
+			<p class="indent">Black Templars wage eternal crusade. They do not adapt. They do not hesitate. They swear sacred vows before battle—and those vows bind their actions as much as their enemies.</p>
+			<p class="indent">Primary Role: Zealous Assault</p>
+			<p class="indent">Playstyle Tags: Anti-Psyker Pressure, Aggressive Scaling, Sustained Offense</p>
+			<p class="indent">Complexity: Low–Medium</p>
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_CRUSADERS_VOW" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_ZEALOUS_ONSLAUGHT" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_RIGHTEOUS_FURY" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_UNBREAKABLE_FAITH" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_ETERNAL_CRUSADE" />
+		</description>
+		<sheet display="false">
+			<description></description>
+		</sheet>
+		<rules>
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_CRUSADERS_VOW" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_ZEALOUS_ONSLAUGHT" level="6" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_RIGHTEOUS_FURY" level="10" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_UNBREAKABLE_FAITH" level="14" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_ETERNAL_CRUSADE" level="18" />
+		</rules>
+	</element>
+	<element name="Crusaderʼs Vow" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_CRUSADERS_VOW">
+		<description>
+			<p>At the start of combat, choose one <strong>Sacred Vow</strong>.</p>
+			<p class="indent">The Vow lasts until combat ends.</p>
+			<p class="indent">You cannot change your Vow during combat.</p>
+			<h5 class="caption">VOW OF THE RELENTLESS</h5>
+			<ul><li>Your movement speed increases by 10 feet</li><li>The first time you hit a creature each turn, you deal additional damage equal to your proficiency bonus</li></ul>
+			<p class="indent"><strong>Restriction:</strong></p>
+			<p class="indent">You cannot take the Disengage action.</p>
+			<h5 class="caption">VOW OF ABJURATION</h5>
+			<ul><li>You have advantage on saving throws against spells</li><li>When you succeed on a saving throw against a spell, you regain 1 Doctrine Point (once per round)</li></ul>
+			<p class="indent"><strong>Restriction:</strong></p>
+			<p class="indent">You cannot willingly end your turn farther from the nearest hostile creature than you began it.</p>
+			<h5 class="caption">VOW OF THE MARTYR</h5>
+			<ul><li>When you are below half your hit point maximum, you gain +2 AC</li><li>You have advantage on death saving throws</li></ul>
+			<p class="indent"><strong>Restriction:</strong></p>
+			<p class="indent">You cannot benefit from magical healing unless you expend 1 Doctrine Point.</p>
+			<h5 class="caption">ADDITIONAL VOWS</h5>
+			<p class="indent">You unlock Additional Vows at later levels.</p>
+			<h5 class="caption">VOW OF THE DUELIST</h5>
+			<p class="indent">Prerequisite: Level 5</p>
+			<ul><li>When you are within 5 feet of only one hostile creature, you gain:</li></ul>
+			<p class="indent">  - +1 to attack rolls</p>
+			<p class="indent">  - +1 AC</p>
+			<ul><li>Once per turn, when you hit that creature, you deal additional damage equal to your proficiency bonus.</li></ul>
+			<p class="indent"><strong>Restriction</strong></p>
+			<ul><li>If two or more hostile creatures are within 5 feet of you, your speed is reduced by 10 feet.</li></ul>
+			<h5 class="caption">VOW OF THE PURIFIER</h5>
+			<p class="indent">Prerequisite: Level 5</p>
+			<ul><li>When you deal damage, you may change the damage type to radiant.</li><li>Creatures you hit cannot benefit from invisibility until the start of your next turn.</li><li>You have advantage on saving throws against poison and disease.</li></ul>
+			<p class="indent"><strong>Restriction</strong></p>
+			<ul><li>You cannot take the Hide action.</li><li>You have disadvantage on Dexterity (Stealth) checks.</li></ul>
+			<h5 class="caption">VOW OF THE UNYIELDING</h5>
+			<p class="indent">Prerequisite: Level 5</p>
+			<ul><li>You have advantage on saving throws against being pushed, knocked prone, or restrained.</li><li>When a creature hits you with a melee attack, its speed is reduced by 10 feet until the end of its turn.</li></ul>
+			<p class="indent"><strong>Restriction</strong></p>
+			<ul><li>Your speed is reduced by 10 feet.</li><li>You cannot benefit from magical increases to your speed.</li></ul>
+			<h5 class="caption">VOW OF THE CONDEMNED</h5>
+			<p class="indent">Prerequisite: Level 10</p>
+			<p class="indent">At the start of combat, choose one creature you can see within 60 feet. That creature is your <strong>Condemned Foe</strong>.</p>
+			<ul><li>You gain a +1 bonus to attack rolls against your Condemned Foe.</li><li>Once per turn, when you hit your Condemned Foe, you deal additional damage equal to your proficiency bonus.</li><li>You have resistance to damage dealt by your Condemned Foe.</li></ul>
+			<p class="indent"><strong>Restriction</strong></p>
+			<ul><li>You cannot willingly end your turn farther from your Condemned Foe than you began it.</li><li>If your Condemned Foe is reduced to 0 hit points and you did not deal damage to it during that round, you take psychic damage equal to twice your proficiency bonus.</li></ul>
+			<h5 class="caption">VOW OF UNQUESTIONING FAITH</h5>
+			<p class="indent">Prerequisite: Level 14</p>
+			<ul><li>You have advantage on saving throws against being charmed, frightened, or stunned.</li><li>When you would fail a saving throw, you may choose to succeed instead (once per combat).</li><li>While you are below half your hit point maximum, your weapon attacks deal additional damage equal to your proficiency bonus.</li></ul>
+			<p class="indent"><strong>Restriction</strong></p>
+			<ul><li>You cannot willingly retreat from combat.</li><li>You cannot take the Dodge action.</li><li>You cannot benefit from magical healing unless you expend 1 Doctrine Point.</li></ul>
+		</description>
+		<sheet>
+			<description>At the start of combat, choose one Sacred Vow. The Vow lasts until combat ends. You cannot change your Vow during combat. Vow of the Relentless Your movement speed increases by 10 feet The first time you hit a creature each turn, you deal additional damage equal to your proficiency bonus Restriction: You cannot take the Disengage action. Vow of Abjuration You have advantage on saving throws against spells When you succeed on a saving throw against a spell, you regain 1 Doctrine Point (once per round) Restriction: You cannot willingly end your turn farther from the nearest hostile creature than you began it. Vow of the Martyr When you are below half your hit point maximum, you gain +2 AC You have advantage on death saving throws Restriction: You cannot benefit from magical healing unless you expend 1 Doctrine Point. Additional Vows You unlock Additional Vows at later levels. Vow of the Duelist Prerequisite: Level 5 When you are within 5 feet of only one hostile creature, you gain: - +1 to attack rolls - +1 AC Once per turn, when you hit that creature, you deal additional damage equal to your proficiency bonus. Restriction If two or more hostile creatures are within 5 feet of you, your speed is reduced by 10 feet. Vow of the Purifier Prerequisite: Level 5 When you deal damage, you may change the damage type to radiant. Creatures you hit cannot benefit from invisibility until the start of your next turn. You have advantage on saving throws against poison and disease. Restriction You cannot take the Hide action. You have disadvantage on Dexterity (Stealth) checks. Vow of the Unyielding Prerequisite: Level 5 You have advantage on saving throws against being pushed, knocked prone, or restrained. When a creature hits you with a melee attack, its speed is reduced by 10 feet until the end of its turn. Restriction Your speed is reduced by 10 feet. You cannot benefit from magical increases to your speed. Vow of the Condemned Prerequisite: Level 10 At the start of combat, choose one creature you can see within 60 feet. That creature is your Condemned Foe. You gain a +1 bonus to attack rolls against your Condemned Foe. Once per turn, when you hit your Condemned Foe, you deal additional damage equal to your proficiency bonus. You have resistance to damage dealt by your Condemned Foe. Restriction You cannot willingly end your turn farther from your Condemned Foe than you began it. If your Condemned Foe is reduced to 0 hit points and you did not deal damage to it during that round, you take psychic damage equal to twice your proficiency bonus. Vow of Unquestioning Faith Prerequisite: Level 14 You have advantage on saving throws against being charmed, frightened, or stunned. When you would fail a saving throw, you may choose to succeed instead (once per combat). While you are below half your hit point maximum, your weapon attacks deal additional damage equal to your proficiency bonus. Restriction You cannot willingly retreat from combat. You cannot take the Dodge action. You cannot benefit from magical healing unless you expend 1 Doctrine Point.</description>
+		</sheet>
+	</element>
+	<element name="Zealous Onslaught" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_ZEALOUS_ONSLAUGHT">
+		<description>
+			<p>Your conviction fuels reckless momentum.</p>
+			<p class="indent">When you reduce a creature to 0 hit points:</p>
+			<ul><li>You may immediately move up to half your speed</li><li>You may make one weapon attack as a bonus action</li></ul>
+			<p class="indent">In addition, while your Vow is active:</p>
+			<ul><li>You are immune to being frightened</li><li>You have advantage on saving throws against being charmed</li></ul>
+		</description>
+		<sheet>
+			<description>Your conviction fuels reckless momentum. When you reduce a creature to 0 hit points: You may immediately move up to half your speed You may make one weapon attack as a bonus action In addition, while your Vow is active: You are immune to being frightened You have advantage on saving throws against being charmed</description>
+		</sheet>
+	</element>
+	<element name="Righteous Fury" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_RIGHTEOUS_FURY">
+		<description>
+			<p>You punish the unworthy with terrifying force.</p>
+			<p class="indent">Once per turn, when you hit a creature that has cast a spell since the start of its last turn, you may:</p>
+			<ul><li>Treat the attack roll as a natural 20 for the purpose of determining whether it hits (not a critical hit), and</li><li>The creature cannot cast spells until the end of its next turn</li></ul>
+			<p class="indent">If the creature is concentrating on a spell, it automatically fails the concentration check.</p>
+			<p class="indent">If you use this feature, you cannot benefit from your Vowʼs damage bonus until the start of your next turn.</p>
+			<p class="indent">You may use this feature a number of times equal to your proficiency bonus per long rest.</p>
+		</description>
+		<sheet usage="{{righteous fury:count}}/Long Rest">
+			<description>You punish the unworthy with terrifying force. Once per turn, when you hit a creature that has cast a spell since the start of its last turn, you may: Treat the attack roll as a natural 20 for the purpose of determining whether it hits (not a critical hit), and The creature cannot cast spells until the end of its next turn If the creature is concentrating on a spell, it automatically fails the concentration check. If you use this feature, you cannot benefit from your Vowʼs damage bonus until the start of your next turn. You may use this feature a number of times equal to your proficiency bonus per long rest.</description>
+		</sheet>
+		<rules>
+			<stat name="righteous fury:count" value="proficiency" />
+		</rules>
+	</element>
+	<element name="Unbreakable Faith" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_UNBREAKABLE_FAITH">
+		<description>
+			<p>Your devotion shields you from sorcery and doubt.</p>
+			<ul><li>You have resistance to damage from spells</li><li>When a creature within 10 feet casts a spell, you may use your reaction and expend 1 Doctrine Point to make a weapon attack against that creature</li></ul>
+			<p class="indent">If this attack hits, the creature has disadvantage on the next saving throw it forces before the end of its next turn.</p>
+		</description>
+		<sheet>
+			<description>Your devotion shields you from sorcery and doubt. You have resistance to damage from spells When a creature within 10 feet casts a spell, you may use your reaction and expend 1 Doctrine Point to make a weapon attack against that creature If this attack hits, the creature has disadvantage on the next saving throw it forces before the end of its next turn.</description>
+		</sheet>
+	</element>
+	<element name="Eternal Crusade" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_BLACK_TEMPLARS_ETERNAL_CRUSADE">
+		<description>
+			<p>You are an avatar of holy wrath.</p>
+			<p class="indent">At the start of combat:</p>
+			<ul><li>You gain temporary hit points equal to twice your proficiency bonus</li><li>You may activate two Sacred Vows at once (you must obey both restrictions)</li></ul>
+			<p class="indent">Once per long rest, when you would be reduced to 0 hit points, you instead drop to 1 hit point and immediately take a full Attack action.</p>
+			<p class="indent">If you fail to reduce a creature to 0 hit points with this action, you suffer one level of exhaustion.</p>
+		</description>
+		<sheet usage="{{eternal crusade:count}}/Long Rest">
+			<description>You are an avatar of holy wrath. At the start of combat: You gain temporary hit points equal to twice your proficiency bonus You may activate two Sacred Vows at once (you must obey both restrictions) Once per long rest, when you would be reduced to 0 hit points, you instead drop to 1 hit point and immediately take a full Attack action. If you fail to reduce a creature to 0 hit points with this action, you suffer one level of exhaustion.</description>
+		</sheet>
+		<rules>
+			<stat name="eternal crusade:count" value="1" />
+		</rules>
+	</element>
+</elements>

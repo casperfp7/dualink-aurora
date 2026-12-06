@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Domain of the Purifying Flame</name>
+		<update version="0.0.1">
+			<file name="subclass-cleric-purifying-flame.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-cleric-purifying-flame.xml" />
+		</update>
+	</info>
+	<element name="Domain of the Purifying Flame" type="Archetype" source="Dualink: Warhammer 40K" id="ID_DUALINK_ARCHETYPE_CLERIC_PURIFYING_FLAME">
+		<supports>Divine Domain</supports>
+		<description>
+			<p><em>Ordo Hereticus</em></p>
+			<p class="indent">Clerics of the Domain of the Purifying Flame hunt witches, heretics, rogue psykers, and those corrupted by forbidden powers. They are inquisitors as much as warriors, extracting truth, suppressing unnatural abilities, and passing judgement upon those they find wanting.</p>
+			<p class="indent">To wield forbidden power before the Purifying Flame is to invite condemnation.</p>
+			<h5 class="caption">DOMAIN OF THE PURIFYING FLAME SPELLS</h5>
+			<table>
+				<thead>
+					<tr><td>Cleric Level</td><td>Spells</td></tr>
+				</thead>
+				<tr><td>1st</td><td><em>command, detect magic</em></td></tr>
+				<tr><td>3rd</td><td><em>see invisibility, zone of truth</em></td></tr>
+				<tr><td>5th</td><td><em>dispel magic, magic circle</em></td></tr>
+				<tr><td>7th</td><td><em>banishment, locate creature</em></td></tr>
+				<tr><td>9th</td><td><em>dispel evil and good, flame strike</em></td></tr>
+			</table>
+			<div element="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_INQUISITORIAL_AUTHORITY" />
+			<div element="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_CONDEMN_THE_HERETIC" />
+			<div element="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_CD_WITCHBANE" />
+			<div element="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_NO_SANCTUARY_FOR_THE_WITCH" />
+			<div element="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_DIVINE_STRIKE" />
+			<div element="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_FINAL_JUDGEMENT" />
+		</description>
+		<sheet display="false">
+			<description>Ordo Hereticus</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_COMMAND" level="1" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DETECT_MAGIC" level="1" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_SEE_INVISIBILITY" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_ZONE_OF_TRUTH" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DISPEL_MAGIC" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_MAGIC_CIRCLE" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_BANISHMENT" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_LOCATE_CREATURE" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DISPEL_EVIL_AND_GOOD" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_FLAME_STRIKE" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Archetype Feature" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_INQUISITORIAL_AUTHORITY" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_CONDEMN_THE_HERETIC" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_CD_WITCHBANE" level="2" />
+			<grant type="Archetype Feature" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_NO_SANCTUARY_FOR_THE_WITCH" level="6" />
+			<grant type="Archetype Feature" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_DIVINE_STRIKE" level="8" />
+			<grant type="Archetype Feature" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_FINAL_JUDGEMENT" level="17" />
+		</rules>
+	</element>
+	<element name="Inquisitorial Authority" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_INQUISITORIAL_AUTHORITY">
+		<description>
+			<p>You are trained to uncover corruption and extract the truth from those who would conceal it.</p>
+			<p class="indent">You gain proficiency in either Insight or Intimidation. If you are already proficient in the chosen skill, you instead gain expertise in it.</p>
+			<p class="indent">In addition, you have advantage on Wisdom (Insight) checks made to determine whether a creature is deliberately lying to you.</p>
+		</description>
+		<sheet>
+			<description>You are trained to uncover corruption and extract the truth from those who would conceal it. You gain proficiency in either Insight or Intimidation. If you are already proficient in the chosen skill, you instead gain expertise in it. In addition, you have advantage on Wisdom (Insight) checks made to determine whether a creature is deliberately lying to you.</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Inquisitorial Authority Skill" supports="Inquisitorial Authority Skill" />
+		</rules>
+	</element>
+	<element name="Insight" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_INQUISITORIAL_AUTHORITY_INSIGHT">
+		<supports>Inquisitorial Authority Skill</supports>
+		<compendium display="false" />
+		<description />
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_INSIGHT" />
+		</rules>
+	</element>
+	<element name="Intimidation" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_INQUISITORIAL_AUTHORITY_INTIMIDATION">
+		<supports>Inquisitorial Authority Skill</supports>
+		<compendium display="false" />
+		<description />
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_INTIMIDATION" />
+		</rules>
+	</element>
+	<element name="Condemn the Heretic" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_CONDEMN_THE_HERETIC">
+		<description>
+			<p>You pronounce judgement upon a creature and punish its use of forbidden power.</p>
+			<p class="indent">As a bonus action, choose one creature you can see within 60 feet of you. The creature is condemned for 1 minute. The condemnation ends early if you become incapacitated, you die, or you condemn another creature.</p>
+			<p class="indent">Once per turn, when your condemned creature casts a spell or uses a magical ability while you can see it, it takes radiant damage equal to your Wisdom modifier.</p>
+			<p class="indent">You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a long rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{condemn the heretic:count}}/Long Rest">
+			<description>You pronounce judgement upon a creature and punish its use of forbidden power. As a bonus action, choose one creature you can see within 60 feet of you. The creature is condemned for 1 minute. The condemnation ends early if you become incapacitated, you die, or you condemn another creature. Once per turn, when your condemned creature casts a spell or uses a magical ability while you can see it, it takes radiant damage equal to your Wisdom modifier. You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a long rest.</description>
+		</sheet>
+		<rules>
+			<stat name="condemn the heretic:count" value="1" bonus="condemn the heretic" />
+			<stat name="condemn the heretic:count" value="wisdom:modifier" bonus="condemn the heretic" />
+		</rules>
+	</element>
+	<element name="Channel Divinity: Witchbane" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_CD_WITCHBANE">
+		<description>
+			<p>You can use your Channel Divinity to scour away the concentration of those who wield forbidden powers.</p>
+			<p class="indent">As an action, you present your holy symbol and choose any number of creatures you can see within 30 feet of you that are concentrating on a spell or other magical effect.</p>
+			<p class="indent">Each chosen creature must make a Wisdom saving throw against your cleric spell save DC. On a failed save, it takes <strong>2d8 + your cleric level radiant damage</strong>, or half as much damage on a successful one.</p>
+			<p class="indent">After taking this damage, each creature that is still concentrating must make its Constitution saving throw to maintain concentration. A creature you have condemned makes this saving throw with disadvantage.</p>
+		</description>
+		<sheet alt="Witchbane" action="Action" usage="Channel Divinity">
+			<description>You can use your Channel Divinity to scour away the concentration of those who wield forbidden powers. As an action, you present your holy symbol and choose any number of creatures you can see within 30 feet of you that are concentrating on a spell or other magical effect. Each chosen creature must make a Wisdom saving throw against your cleric spell save DC. On a failed save, it takes 2d8 + your cleric level radiant damage, or half as much damage on a successful one. After taking this damage, each creature that is still concentrating must make its Constitution saving throw to maintain concentration. A creature you have condemned makes this saving throw with disadvantage.</description>
+		</sheet>
+		<rules>
+		</rules>
+	</element>
+	<element name="No Sanctuary for the Witch" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_NO_SANCTUARY_FOR_THE_WITCH">
+		<description>
+			<p>Your presence smothers forbidden powers before they can take form.</p>
+			<p class="indent">You always have the <em>counterspell</em> spell prepared. It counts as a cleric spell for you, and it doesn’t count against the number of cleric spells you can prepare.</p>
+			<p class="indent">In addition, when you cast <em>counterspell</em> against a creature you have condemned with Condemn the Heretic, you have advantage on any ability check you make as part of the spell.</p>
+		</description>
+		<sheet>
+			<description>Your presence smothers forbidden powers before they can take form. You always have the counterspell spell prepared. It counts as a cleric spell for you, and it doesn’t count against the number of cleric spells you can prepare. In addition, when you cast counterspell against a creature you have condemned with Condemn the Heretic, you have advantage on any ability check you make as part of the spell.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_COUNTERSPELL" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+	<element name="Divine Strike" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_DIVINE_STRIKE">
+		<description>
+			<p>You gain the ability to infuse your weapon strikes with purifying energy.</p>
+			<p class="indent">Once on each of your turns when you hit a creature with a weapon attack, you can cause the attack to deal an additional <strong>1d8 radiant damage</strong>.</p>
+			<p class="indent">When you reach 14th level, the extra damage increases to <strong>2d8</strong>.</p>
+			<p class="indent">When you use Divine Strike against a creature you have condemned, you can also change all damage dealt by that weapon attack to radiant damage.</p>
+		</description>
+		<sheet>
+			<description>You gain the ability to infuse your weapon strikes with purifying energy. Once on each of your turns when you hit a creature with a weapon attack, you can cause the attack to deal an additional 1d8 radiant damage. When you reach 14th level, the extra damage increases to 2d8. When you use Divine Strike against a creature you have condemned, you can also change all damage dealt by that weapon attack to radiant damage.</description>
+		</sheet>
+		<rules>
+		</rules>
+	</element>
+	<element name="Final Judgement" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_ARCHETYPE_FEATURE_CLERIC_PURIFYING_FLAME_FINAL_JUDGEMENT">
+		<description>
+			<p>Your condemnation becomes a sentence from which few heretics can escape.</p>
+			<p class="indent">While a creature is condemned by you:</p>
+			<ul><li>It cannot regain hit points.</li><li>You can see it if it is invisible and within 60 feet of you, provided it is not behind total cover.</li><li>The radiant damage from Condemn the Heretic becomes <strong>2d8 + your Wisdom modifier</strong>.</li><li>Once on each of your turns when you deal radiant damage to it while it has half its hit points or fewer, you deal an additional <strong>2d8 radiant damage</strong>.</li></ul>
+			<p class="indent">In addition, you gain the following use of your Channel Divinity.</p>
+			<p class="indent">### Absolution Through Fire</p>
+			<p class="indent">As an action, you present your holy symbol and expend a use of your Channel Divinity to pronounce final judgement upon a creature you have condemned within 60 feet of you.</p>
+			<p class="indent">The target must make a Wisdom saving throw against your cleric spell save DC. It takes <strong>8d10 radiant damage</strong> on a failed save, or half as much damage on a successful one.</p>
+			<p class="indent">If this damage reduces the creature to 0 hit points, its body is consumed by purifying flame. For the next 24 hours, the creature cannot be returned to life except by the <em>true resurrection</em> or <em>wish</em> spell.</p>
+			<p class="indent">Once a creature has been targeted by your Absolution Through Fire, it cannot be targeted by this feature again until you finish a long rest.</p>
+		</description>
+		<sheet>
+			<description>Your condemnation becomes a sentence from which few heretics can escape. While a creature is condemned by you: - It cannot regain hit points. - You can see it if it is invisible and within 60 feet of you, provided it is not behind total cover. - The radiant damage from Condemn the Heretic becomes 2d8 + your Wisdom modifier. - Once on each of your turns when you deal radiant damage to it while it has half its hit points or fewer, you deal an additional 2d8 radiant damage. In addition, you gain the following use of your Channel Divinity. ### Absolution Through Fire As an action, you present your holy symbol and expend a use of your Channel Divinity to pronounce final judgement upon a creature you have condemned within 60 feet of you. The target must make a Wisdom saving throw against your cleric spell save DC. It takes 8d10 radiant damage on a failed save, or half as much damage on a successful one. If this damage reduces the creature to 0 hit points, its body is consumed by purifying flame. For the next 24 hours, the creature cannot be returned to life except by the true resurrection or wish spell. Once a creature has been targeted by your Absolution Through Fire, it cannot be targeted by this feature again until you finish a long rest.</description>
+		</sheet>
+		<rules>
+		</rules>
+	</element>
+</elements>

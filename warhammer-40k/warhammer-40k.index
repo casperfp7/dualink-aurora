@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index>
+	<info>
+		<name>Dualink: Warhammer 40K</name>
+		<description>Warhammer 40K player options by Dualink.</description>
+		<author url="https://du4l1nk.com">Dualink</author>
+		<update version="0.0.1">
+			<file name="warhammer-40k.index" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/warhammer-40k.index" />
+		</update>
+	</info>
+	<files>
+		<file name="source.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/source.xml" />
+		<file name="class-space-marine.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/class-space-marine.xml" />
+		<file name="subclass-space-marine-blood-angels.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-blood-angels.xml" />
+		<file name="subclass-space-marine-space-wolves.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-space-wolves.xml" />
+		<file name="subclass-space-marine-salamanders.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-salamanders.xml" />
+		<file name="subclass-space-marine-dark-angels.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-dark-angels.xml" />
+		<file name="subclass-space-marine-black-templars.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-black-templars.xml" />
+		<file name="subclass-space-marine-grey-knights.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-grey-knights.xml" />
+		<file name="subclass-space-marine-world-eaters.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-world-eaters.xml" />
+		<file name="subclass-space-marine-death-guard.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-death-guard.xml" />
+		<file name="subclass-space-marine-night-lords.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-night-lords.xml" />
+		<file name="subclass-cleric-purifying-flame.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-cleric-purifying-flame.xml" />
+	</files>
+</index>

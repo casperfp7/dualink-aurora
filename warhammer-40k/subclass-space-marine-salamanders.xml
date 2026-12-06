@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Space Marine Chapter: Salamanders</name>
+		<update version="0.0.1">
+			<file name="subclass-space-marine-salamanders.xml" url="https://raw.githubusercontent.com/casperfp7/dualink-aurora/main/warhammer-40k/subclass-space-marine-salamanders.xml" />
+		</update>
+	</info>
+	<element name="Salamanders" type="Archetype" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_SPACE_MARINE_SALAMANDERS">
+		<supports>Space Marine Chapter</supports>
+		<description>
+			<p><em>Space Marine Chapter</em></p>
+			<p>Into the fires of battle, unto the Anvil of War!</p>
+			<p class="indent">Salamanders are defenders first and warriors second. They do not abandon the weak, and they do not retreat while others still stand. Their strength lies not in speed or fury, but in the willingness to endure pain so that others do not have to.</p>
+			<p class="indent">Primary Role: Protector Tank</p>
+			<p class="indent">Playstyle Tags: Damage Interception, Attrition Scaling, Defensive Support, Fire Synergy</p>
+			<p class="indent">Complexity: Medium</p>
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_PROMETHEAN_GUARDIAN" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_FORGE_HARDENED" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_TEMPERED_IN_FLAME" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_OATH_OF_THE_FORGE" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_UNBREAKABLE_FLAME" />
+			<div element="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_VULKANS_LEGACY" />
+		</description>
+		<sheet display="false">
+			<description></description>
+		</sheet>
+		<rules>
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_PROMETHEAN_GUARDIAN" level="1" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_FORGE_HARDENED" level="6" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_TEMPERED_IN_FLAME" level="6" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_OATH_OF_THE_FORGE" level="10" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_UNBREAKABLE_FLAME" level="14" />
+			<grant type="Archetype Feature" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_VULKANS_LEGACY" level="18" />
+		</rules>
+	</element>
+	<element name="Promethean Guardian" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_PROMETHEAN_GUARDIAN">
+		<description>
+			<p>You interpose yourself without hesitation.</p>
+			<p class="indent">At 1st level, when a creature you can see within <strong>10 feet</strong> of you takes damage, you may use your <strong>reaction</strong> to protect them.</p>
+			<ul><li>You reduce the damage taken by the creature by an amount equal to your <strong>proficiency bonus</strong></li><li>You take the remaining damage instead (this damage cannot be reduced or redirected)</li></ul>
+			<p class="indent">In addition:</p>
+			<ul><li>You have resistance to <strong>fire damage</strong></li><li>When you take fire damage, you regain <strong>hit point</strong> equal to your proficiency bonus divided by two, rounded up, for each hit die of damage.</li></ul>
+		</description>
+		<sheet>
+			<description>You interpose yourself without hesitation. At 1st level, when a creature you can see within 10 feet of you takes damage, you may use your reaction to protect them. You reduce the damage taken by the creature by an amount equal to your proficiency bonus You take the remaining damage instead (this damage cannot be reduced or redirected) In addition: You have resistance to fire damage When you take fire damage, you regain hit point equal to your proficiency bonus divided by two, rounded up, for each hit die of damage.</description>
+		</sheet>
+	</element>
+	<element name="Forge-Hardened" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_FORGE_HARDENED">
+		<description>
+			<p>Pain tempers you rather than breaking you.</p>
+			<p class="indent">At 6th level, when you take damage from a creature within <strong>5 feet</strong>, you gain one of the following benefits (your choice):</p>
+			<ul><li>You gain <strong>temporary hit points</strong> equal to your proficiency bonus</li><li>The next weapon attack you hit before the end of your next turn deals additional damage equal to your proficiency bonus</li></ul>
+			<p class="indent">You can gain only one benefit per turn from this feature.</p>
+			<p class="indent">In addition you have advantage on saving throws against <strong>exhaustion</strong></p>
+			<p class="indent">When you use Promethean Guardian to take damage for an ally, the creature that dealt that damage has disadvantage on attack rolls against creatures other than you until the start of your next turn.</p>
+		</description>
+		<sheet>
+			<description>Pain tempers you rather than breaking you. At 6th level, when you take damage from a creature within 5 feet, you gain one of the following benefits (your choice): You gain temporary hit points equal to your proficiency bonus The next weapon attack you hit before the end of your next turn deals additional damage equal to your proficiency bonus You can gain only one benefit per turn from this feature. In addition you have advantage on saving throws against exhaustion When you use Promethean Guardian to take damage for an ally, the creature that dealt that damage has disadvantage on attack rolls against creatures other than you until the start of your next turn.</description>
+		</sheet>
+	</element>
+	<element name="Tempered in Flame" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_TEMPERED_IN_FLAME">
+		<description>
+			<p>Also at 6th level, the first time each round you take damage from a hostile creature, you gain 1 Temper stack (maximum equal to proficiency bonus).</p>
+			<p class="indent">When you hit with a weapon attack, you may expend any number of Temper stacks to deal an additional 1d8 fire damage per stack.</p>
+			<p class="indent">If you expend 3 stacks, you also gain temporary hit points equal to your proficiency bonus.</p>
+			<p class="indent">All Temper stacks are lost at the end of your turn if you did not take damage since the start of your last turn.</p>
+		</description>
+		<sheet>
+			<description>Also at 6th level, the first time each round you take damage from a hostile creature, you gain 1 Temper stack (maximum equal to proficiency bonus). When you hit with a weapon attack, you may expend any number of Temper stacks to deal an additional 1d8 fire damage per stack. If you expend 3 stacks, you also gain temporary hit points equal to your proficiency bonus. All Temper stacks are lost at the end of your turn if you did not take damage since the start of your last turn.</description>
+		</sheet>
+	</element>
+	<element name="Oath of the Forge" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_OATH_OF_THE_FORGE">
+		<description>
+			<p>A Salamandersʼ defining moment: <strong>standing when retreat would be smarter.</strong></p>
+			<p class="indent">At 10th level, as a <strong>bonus action</strong>, you may swear an Oath of the Forge, choosing one ally you can see within <strong>15 feet</strong>.</p>
+			<p class="indent">Until the start of your next turn:</p>
+			<ul><li>Damage dealt to the chosen ally is <strong>redirected to you</strong> (before resistances)</li><li>You have resistance to all damage taken this way</li><li>While this oath is active, your movement speed is reduced to <strong>0</strong></li></ul>
+			<p class="indent">If you end the turn with more than half your hit points, you suffer <strong>fire damage equal to your proficiency bonus</strong> as the oath burns hotter than necessary.</p>
+			<p class="indent">You may use this feature a number of times equal to your <strong>proficiency bonus</strong>, regaining all uses on a long rest.</p>
+			<p class="indent">While Oath of the Forge is active, when you take damage from a creature within 5 feet, that creature takes fire damage equal to your proficiency bonus.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{oath of the forge:count}}/Long Rest">
+			<description>A Salamandersʼ defining moment: standing when retreat would be smarter. At 10th level, as a bonus action, you may swear an Oath of the Forge, choosing one ally you can see within 15 feet. Until the start of your next turn: Damage dealt to the chosen ally is redirected to you (before resistances) You have resistance to all damage taken this way While this oath is active, your movement speed is reduced to 0 If you end the turn with more than half your hit points, you suffer fire damage equal to your proficiency bonus as the oath burns hotter than necessary. You may use this feature a number of times equal to your proficiency bonus, regaining all uses on a long rest. While Oath of the Forge is active, when you take damage from a creature within 5 feet, that creature takes fire damage equal to your proficiency bonus.</description>
+		</sheet>
+		<rules>
+			<stat name="oath of the forge:count" value="proficiency" />
+		</rules>
+	</element>
+	<element name="Unbreakable Flame" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_UNBREAKABLE_FLAME">
+		<description>
+			<p>At 14th level, your endurance becomes legendary.</p>
+			<p class="indent">When you would be reduced to 0 hit points, you may instead drop to <strong>1 hit point</strong> and immediately ignite with inner fire until the end of your next turn.</p>
+			<p class="indent">While ignited:</p>
+			<ul><li>You gain resistance to <strong>all damage</strong></li><li>Creatures of your choice within <strong>5 feet</strong> take fire damage equal to your <strong>proficiency bonus</strong> at the start of their turns</li><li>You cannot be knocked prone or restrained</li><li>When a creature damages you with a melee attack, it takes fire damage equal to your proficiency bonus.</li></ul>
+			<p class="indent">Once you use this feature, you cannot use it again until you finish a <strong>long rest</strong>.</p>
+		</description>
+		<sheet usage="{{unbreakable flame:count}}/Long Rest">
+			<description>At 14th level, your endurance becomes legendary. When you would be reduced to 0 hit points, you may instead drop to 1 hit point and immediately ignite with inner fire until the end of your next turn. While ignited: You gain resistance to all damage Creatures of your choice within 5 feet take fire damage equal to your proficiency bonus at the start of their turns You cannot be knocked prone or restrained When a creature damages you with a melee attack, it takes fire damage equal to your proficiency bonus. Once you use this feature, you cannot use it again until you finish a long rest.</description>
+		</sheet>
+		<rules>
+			<stat name="unbreakable flame:count" value="1" />
+		</rules>
+	</element>
+	<element name="Vulkanʼs Legacy" type="Archetype Feature" source="Dualink: Warhammer 40K" id="ID_DUALINK_WH40K_ARCHETYPE_FEATURE_SPACE_MARINE_SALAMANDERS_VULKANS_LEGACY">
+		<description>
+			<p>At 18th level, at the start of combat, choose any number of allies within <strong>20 feet</strong>.</p>
+			<p class="indent">For 1 minute:</p>
+			<ul><li>The first time each chosen ally would take damage each round, reduce that damage by your <strong>proficiency bonus</strong></li><li>If a chosen ally would be reduced to 0 hit points, you may use your reaction to have them drop to <strong>1 hit point</strong> instead, and you take fire damage equal to <strong>twice your proficiency bonus</strong></li></ul>
+			<p class="indent">This fire damage ignores resistance.</p>
+			<p class="indent">Once per long rest, if you would die outright, you instead stabilize at 1 hit point and gain resistance to one damage type of your choice until this feature is used again.</p>
+		</description>
+		<sheet>
+			<description>At 18th level, at the start of combat, choose any number of allies within 20 feet. For 1 minute: The first time each chosen ally would take damage each round, reduce that damage by your proficiency bonus If a chosen ally would be reduced to 0 hit points, you may use your reaction to have them drop to 1 hit point instead, and you take fire damage equal to twice your proficiency bonus This fire damage ignores resistance. Once per long rest, if you would die outright, you instead stabilize at 1 hit point and gain resistance to one damage type of your choice until this feature is used again.</description>
+		</sheet>
+	</element>
+</elements>
